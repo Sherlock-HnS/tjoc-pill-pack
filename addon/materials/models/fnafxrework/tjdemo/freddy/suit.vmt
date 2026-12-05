@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjdemo/tex/freddy_suit_w"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongexponent" "18"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$halflambert" "0"
+	"$nocull" "1"
+}

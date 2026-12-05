@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjignst/metal"
+	"$bumpmap" "models/fnafxrework/tjignst/metal_n"
+	"$color2" "[0.55 0.55 0.55]"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongexponent" "32"
+	"$phongboost" "1.3"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$halflambert" "0"
+	"$nocull" "1"
+}

@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjdemo/tex/bonnie_suit_w"
+	"$color2" "[0.67 0.67 0.67]"
+	"$bumpmap" "models/fnafxrework/tjdemo/tex/bonnie_suit_n_w"
+
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongexponent" "18"
+	"$phongboost" "1"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$halflambert" "0"
+	"$alphatest" "1"
+	"$alphatestreference" "0.5"
+	"$nocull" "1"
+}

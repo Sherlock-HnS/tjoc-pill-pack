@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjignst/eyes_w"
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+	"$selfillummask" "models/fnafxrework/tjignst/eyes_w"
+	"$selfillumtint" "[3 3 3]"
+	"$halflambert" "0"
+	"$nocull" "1"
+}

@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjcrea/bendo_eyes"
+	"$bumpmap" "models/fnafxrework/tjcrea/bendo_n"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongexponent" "26"
+	"$phongboost" "1.1"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$selfillum" "1"
+	"$selfillummask" "models/fnafxrework/tjcrea/bendo_eglow"
+	"$selfillumtint" "[4 1 1]"
+	"$halflambert" "0"
+	"$nocull" "1"
+}

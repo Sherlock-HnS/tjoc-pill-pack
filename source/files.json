@@ -1,0 +1,1934 @@
+[
+    {
+        "path":  "lua/autorun/client/cl_tjoc_hud.lua",
+        "size":  23827,
+        "crc":  969340000,
+        "sha256":  "7588a20911791401d5c5a84a3ae872e89df78c1a71b11840d006a2a991309bed"
+    },
+    {
+        "path":  "lua/autorun/tjoc_pills_init.lua",
+        "size":  434,
+        "crc":  3111289028,
+        "sha256":  "ae0d4b0569b89d844707e69af059e9839e28b6b0d0e03c84a577f4bc79f7beec"
+    },
+    {
+        "path":  "lua/autorun/tjoc_surface_climb.lua",
+        "size":  14017,
+        "crc":  1287277031,
+        "sha256":  "f0435643df5a00e20876987b201f6071612818cd1660473a260b2c52e409e5b8"
+    },
+    {
+        "path":  "lua/tjoc_pills/pills.lua",
+        "size":  63793,
+        "crc":  1834866663,
+        "sha256":  "a760f5c7abb451a80ad99b6d81375ca7911d2bac5fbb9b5bac0d3c87715ad7d8"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_base.lua",
+        "size":  4659,
+        "crc":  867115685,
+        "sha256":  "8498185bfa717b3f779c43350141b117288612748d486d999dd719c3855b7dff"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_bonnie.lua",
+        "size":  564,
+        "crc":  1260132827,
+        "sha256":  "1d0a7b14aced454bcc4def10b98de24556e0227789eac791e86df71a2b46587d"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_chica.lua",
+        "size":  561,
+        "crc":  2400234525,
+        "sha256":  "f7961c36deaf1d00c1d2f4372c07053c9bb3e222fbba914d775cc4eac85528ca"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_creation.lua",
+        "size":  254,
+        "crc":  42328651,
+        "sha256":  "2ef30112f494077eed1d907362fa55b0a9ab7ef304accf81327cec7bff6d44fb"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_foxy.lua",
+        "size":  558,
+        "crc":  1285226069,
+        "sha256":  "8372a724ef71efe7206313702adcb2abb8e4468dfc8a75008571b294f9e31edf"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_freddy.lua",
+        "size":  564,
+        "crc":  1169037890,
+        "sha256":  "46601823173cc489ecb6aa84e5bc57f7c13051ff3094186fa6b625e6d771e728"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_innerfreddy.lua",
+        "size":  565,
+        "crc":  2951149331,
+        "sha256":  "8781c5cd5008c092063b65e4979df4d1431dc1241c1fe67ecbee3975a9d08e4a"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_phfoxy.lua",
+        "size":  574,
+        "crc":  1996249485,
+        "sha256":  "573c3a9b833f3a7b617bee679383acc2ef83fc0ffcfbfc72db30600f6bca2b01"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_phfreddy.lua",
+        "size":  580,
+        "crc":  21032096,
+        "sha256":  "8a83c53480fe610c02376a44c8be313e126f97db8dd18fd8ef3836deab9ec321"
+    },
+    {
+        "path":  "lua/weapons/tjoc_hands_springtrap.lua",
+        "size":  256,
+        "crc":  1369927332,
+        "sha256":  "ba4c10e753101d03db423d39502a5392f4cdff8c95ecee0f6084ec99884ff546"
+    },
+    {
+        "path":  "materials/icon/tjoc.png",
+        "size":  197676,
+        "crc":  1380303749,
+        "sha256":  "ddd23678a8833547d7dc8e4a509579303407527b608daa3e566f64b9f19cd11f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bendo.vtf",
+        "size":  2796424,
+        "crc":  546786462,
+        "sha256":  "058926db9e7f86d4a113501cbee0f5cdcb12b1b2484de51ed36269f31a57bdf2"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bendo_eglow.vtf",
+        "size":  2796424,
+        "crc":  289391721,
+        "sha256":  "11841f542d881e05b336ee144e7cfdd91514f9eca296d11abdb2cba69800f43a"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bendo_eyes.vtf",
+        "size":  2796424,
+        "crc":  116319129,
+        "sha256":  "8148b6b3a3ab8caa6cc93c03a2dce531407ff7dfd07e9cbbd99e033e6fd853a8"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bendo_glow.vtf",
+        "size":  699272,
+        "crc":  3535068427,
+        "sha256":  "d90acef5fb11df2207ad4ceea763f9ee58d1802680830888ec03e661ceed48ce"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bendo_n.vtf",
+        "size":  5592640,
+        "crc":  1522871846,
+        "sha256":  "d31564060abb3a10695afc9c6e6af2bb3d0cb132334917fcd38b8f81471a10ce"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bonnie.vtf",
+        "size":  699272,
+        "crc":  3789218689,
+        "sha256":  "7b73a32ba08520940aed4aa2ffc315129b6c4a864039e3d5ce5f90f9756589f2"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/bonnie_n.vtf",
+        "size":  1398336,
+        "crc":  1249951007,
+        "sha256":  "f58490e4f7eb6694c5025b342a8dd73d848014e351eb89c202a14ae34cdadfeb"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/chica.vtf",
+        "size":  699272,
+        "crc":  4028257631,
+        "sha256":  "5917112cae14c1d808444c73d79117b4c0e60b38b689de33759aa762037e6b2d"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/chica_n.vtf",
+        "size":  1398336,
+        "crc":  4269163818,
+        "sha256":  "3a5dbc801bd98170ed7825215624ca4d6294407b62eae2157b5e1f35e1b50e17"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_bendo.vmt",
+        "size":  384,
+        "crc":  2605642651,
+        "sha256":  "41e72889f08553d397fb9510e950196385d53aaf54e0548b4fd0d92e9fea7586"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_bonnie.vmt",
+        "size":  277,
+        "crc":  648506344,
+        "sha256":  "5445743946a038b7ed22512c621f62533e45bdbc8bc01f8726328595b630b357"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_chica.vmt",
+        "size":  275,
+        "crc":  4203577213,
+        "sha256":  "bbccad9ad133c717f2bc204907aaa8ba6224b68ea383885de00bac90c6187be7"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_endo.vmt",
+        "size":  273,
+        "crc":  546895044,
+        "sha256":  "b9af7ca7cf2d0f808de19f139dd51a701162a21e58a6baed41edf6573f6a893f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_fendo.vmt",
+        "size":  275,
+        "crc":  1150714166,
+        "sha256":  "6bd93beb7af7faaf349f9a7f304b03392e5854f2428e90741a2d55a6501aec04"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_freddy.vmt",
+        "size":  277,
+        "crc":  344633073,
+        "sha256":  "b0c7447294538f2d2cb46bf3ec643a7896c6564b18931c7673a3011273ff4d37"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/crea_xendo.vmt",
+        "size":  275,
+        "crc":  3537964874,
+        "sha256":  "5d99ceff4bf3697f758e1d88a807a4281092d21f6ce5008762e0468bea5592c5"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/endo.vtf",
+        "size":  2796424,
+        "crc":  412068008,
+        "sha256":  "242a354efab8ed9240b6f03b1e1c56263249b005bf2b266b3946b9b20f79e04f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/endo_n.vtf",
+        "size":  5592640,
+        "crc":  970788374,
+        "sha256":  "5bb067097e5709740f74b8ab0ebba529aa8ffdfc8e01b3640bf3eaeaa4a80cf1"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/fendo.vtf",
+        "size":  699272,
+        "crc":  4256184083,
+        "sha256":  "141976b787a1b54afd80229028a99bc405ac40948852d60eb00ef8f96a66f2fc"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/fendo_n.vtf",
+        "size":  1398336,
+        "crc":  3952780499,
+        "sha256":  "6da89191b081ef35f051342a30d876175f60a29bdcc0abf4306e4325f0d9344e"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/freddy.vtf",
+        "size":  699272,
+        "crc":  976385304,
+        "sha256":  "59fc084cac2f5131418c1119dca52a7ce8b0b1262b78c937ae5ca1fc0b8d1172"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/freddy_n.vtf",
+        "size":  1398336,
+        "crc":  3114066057,
+        "sha256":  "8d37c8f1a35751accd5c27067d5706b63a9d38c9df7d05de7bc94623ae31bc62"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/xendo.vtf",
+        "size":  699272,
+        "crc":  997174517,
+        "sha256":  "2a9df632fd1a6521bc1c8d535d85525c831c3236e207043da9359d6db5e82813"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjcrea/xendo_n.vtf",
+        "size":  1398336,
+        "crc":  1346962562,
+        "sha256":  "7ea2ceeb302b055a0532b193c91898a12070782555df87bec7a7fa33eb9433b9"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/bonnie/endo.vmt",
+        "size":  329,
+        "crc":  3697194496,
+        "sha256":  "cbb01386c1d09ab0acccbca93fa19edae8fcca62a7b4d2770cc872dd1e4d35f7"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/bonnie/eyes.vmt",
+        "size":  238,
+        "crc":  3616560725,
+        "sha256":  "b70c1949c44b5abc4637e99d43b688f1344110ba297f0c4d589207026cf4f8a9"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/bonnie/suit.vmt",
+        "size":  377,
+        "crc":  75393469,
+        "sha256":  "30b330dc193b2ccacc971447c4d196cc1df1e08250cf46cf9c31a00a79aef3c1"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/bonnie/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/chica/endo.vmt",
+        "size":  323,
+        "crc":  958455098,
+        "sha256":  "32d808cf8ff1075745a8b5f245db3ea70a290ad74e7be7927e315838485b2ecb"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/chica/eyes.vmt",
+        "size":  192,
+        "crc":  408983243,
+        "sha256":  "37d6806e8e623640f0ffaa4cc8deec073b1116b1cc603ec139a6686404f1af49"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/chica/suit.vmt",
+        "size":  326,
+        "crc":  3177904529,
+        "sha256":  "76f19ff6bff162b3beef524255da4b7adb5f706b6446b651077bef2d870c41c8"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/chica/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/cupcake/eyes.vmt",
+        "size":  192,
+        "crc":  408983243,
+        "sha256":  "37d6806e8e623640f0ffaa4cc8deec073b1116b1cc603ec139a6686404f1af49"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/cupcake/suit.vmt",
+        "size":  330,
+        "crc":  133999481,
+        "sha256":  "7e633b86e43cb254decc19227ce8e51c5949330f423a195c11d73cfb1d71bab9"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/foxy/endo.vmt",
+        "size":  432,
+        "crc":  230855152,
+        "sha256":  "f4ac2204010b3637d0957686752db0f5c95636cb89081a5afc7832d73cb541ea"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/foxy/eyes.vmt",
+        "size":  192,
+        "crc":  408983243,
+        "sha256":  "37d6806e8e623640f0ffaa4cc8deec073b1116b1cc603ec139a6686404f1af49"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/foxy/special.vmt",
+        "size":  330,
+        "crc":  656179837,
+        "sha256":  "e9aeb836fc88ae33284e275806239fc3c811299aab14c4e16ebfee4601f941da"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/foxy/suit.vmt",
+        "size":  324,
+        "crc":  2242665600,
+        "sha256":  "5081647e88b7a53c57a61787a748276899b89b89fd66144d4606d604bea1be1d"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/foxy/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/endo.vmt",
+        "size":  432,
+        "crc":  230855152,
+        "sha256":  "f4ac2204010b3637d0957686752db0f5c95636cb89081a5afc7832d73cb541ea"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/eyes.vmt",
+        "size":  192,
+        "crc":  408983243,
+        "sha256":  "37d6806e8e623640f0ffaa4cc8deec073b1116b1cc603ec139a6686404f1af49"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/freddy_plastic.vtf",
+        "size":  2952,
+        "crc":  946515274,
+        "sha256":  "b264d3d8132d14955a6907b36d427b4a65541095e8d92b05897c2a6c679776e0"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/plastic.vmt",
+        "size":  391,
+        "crc":  2066641643,
+        "sha256":  "d4fe27f6cd84e79a93c31a4372217a5764fedc06bf2e9942ecfb6069ec61043f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/suit.vmt",
+        "size":  237,
+        "crc":  3527799815,
+        "sha256":  "895d88690208c1b72956521f8a581432401c29843da9612884dc9b6ee345dd16"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/freddy/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/black.vmt",
+        "size":  264,
+        "crc":  2126033077,
+        "sha256":  "afa3c9543df04fdf4fef2949cd66ef1c19b94690bb163f06739818b38d85ce8f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/endo.vmt",
+        "size":  432,
+        "crc":  230855152,
+        "sha256":  "f4ac2204010b3637d0957686752db0f5c95636cb89081a5afc7832d73cb541ea"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/eyes.vmt",
+        "size":  192,
+        "crc":  408983243,
+        "sha256":  "37d6806e8e623640f0ffaa4cc8deec073b1116b1cc603ec139a6686404f1af49"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/innerfreddy_black.vtf",
+        "size":  2952,
+        "crc":  2452437634,
+        "sha256":  "3e5889847cbf69cf0d5c3ab52863c815e783c056b7f3fb355fe7b9b1c8865667"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/organic.vmt",
+        "size":  301,
+        "crc":  117948578,
+        "sha256":  "0f8996e7a433f57242342d55e3cb5dad7605cd0556ba071a566c3f317f2e654c"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/suit.vmt",
+        "size":  295,
+        "crc":  2147550803,
+        "sha256":  "57ab353235ab33998d214caf53bfce751d764e946382446c04f763217471ee29"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/innerfreddy/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_endo_glow.vtf",
+        "size":  699272,
+        "crc":  3438930785,
+        "sha256":  "4b17b869306722be051e1b44f6205f69bd8085680d87aadb96227cbd9d4ad6e7"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_endo_n_w.vtf",
+        "size":  1398336,
+        "crc":  3959060280,
+        "sha256":  "73043c7cae84d99e5783e4dfbf471419cc19be3c06b00d4c6489c452394337e1"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_endo_w.vtf",
+        "size":  699272,
+        "crc":  1910191085,
+        "sha256":  "b7f73313a52fc48c7a1ed48fadcefe44c2845ae2eaa189c89b12587fdfeb94a5"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_endo_w_eyes.vtf",
+        "size":  699272,
+        "crc":  131008209,
+        "sha256":  "2737b9db736604f96efc4acd85f656f7561936584aae6c175bd2e48c92130c0b"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_eyes_red.vtf",
+        "size":  174984,
+        "crc":  3567638180,
+        "sha256":  "fb6592ba0a09fc8c507a86b678c2e8cbcfc843eff7476dd9e8270efd25719eff"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_suit_n_w.vtf",
+        "size":  1398336,
+        "crc":  3314412766,
+        "sha256":  "fd21ce51a827d392c9e4a34f2567289d2bfdb49d18d832f7a5010929762bdf48"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/bonnie_suit_w.vtf",
+        "size":  1398336,
+        "crc":  4187736692,
+        "sha256":  "b51cbcbc19ce2a22a6276358aa23ac18453984a4b369c14e4540b5cb4d25bbe9"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/chica_endo_n_w.vtf",
+        "size":  1398336,
+        "crc":  1187694912,
+        "sha256":  "b6f5ca715f87565c08782bca4a0fd781a1af84cc623dd0751f900f2e10ce0e40"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/chica_endo_w.vtf",
+        "size":  699272,
+        "crc":  858355901,
+        "sha256":  "7c362ee1b4e8f9ca587338b8370c06fab003504f4d09ede580b2836aba5a6550"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/chica_suit_n_w.vtf",
+        "size":  1398336,
+        "crc":  3887744787,
+        "sha256":  "b4be6c925ba828b0d277d16a55392f01d50c703f644d9843950be3c3e47d8df6"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/chica_suit_w.vtf",
+        "size":  699272,
+        "crc":  4192609363,
+        "sha256":  "511526c75eb6167a291e6e75de9bb15bf90015fd7e321b9c7a72411efa609540"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/cupcake_suit_n_w.vtf",
+        "size":  1398336,
+        "crc":  13503966,
+        "sha256":  "6b2c166d2ad3d0f283d26a2aa7a4f13d8939b94d60fa5c955880102a42e2e677"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/cupcake_suit_w.vtf",
+        "size":  699272,
+        "crc":  1329475457,
+        "sha256":  "fcf4678cffdb169d366446be76be38ff8a707e16ac4a4ce0460d74b67b0ae9e9"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/eyes_w.vtf",
+        "size":  174984,
+        "crc":  71033353,
+        "sha256":  "859f732b902b559dd9197fe58c7db73b04f929c69ffd4e694f4b1d4f16cbf12d"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/foxy_special_n_w.vtf",
+        "size":  1398336,
+        "crc":  3225908814,
+        "sha256":  "84f684fa927a9ff5d6c3508756957432a0f0b0ef3d3485aced954b4395123ecf"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/foxy_special_w.vtf",
+        "size":  699272,
+        "crc":  2154110333,
+        "sha256":  "f4fb7c1c5f57852d124e23ad413b2f59430560891981cad993867f074e4a1546"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/foxy_suit_n_w.vtf",
+        "size":  1398336,
+        "crc":  2700413953,
+        "sha256":  "691a54d870ef4d64838a9a6b720dd5a31de4f44444e220684d9a1c6dee499cf0"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/foxy_suit_w.vtf",
+        "size":  699272,
+        "crc":  3057383946,
+        "sha256":  "ab4f86c71eb4f387768094a5c94d690808d23387d3215e19e8fdc507e12e3152"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/freddy_suit_w.vtf",
+        "size":  699272,
+        "crc":  3777802160,
+        "sha256":  "992ca7dc50862cf25dde5f0f99b8a25b2fd2d9e93fed701752a76b882312ceca"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/inner_organic_n_w.vtf",
+        "size":  1398336,
+        "crc":  918186783,
+        "sha256":  "3478a6ce0f9305dbad2e3268e2dd6a2f29bfaa57368203a4abf52a189bee42ca"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/inner_organic_w.vtf",
+        "size":  699272,
+        "crc":  4193813546,
+        "sha256":  "7c667e43d400ebd88eb78765056dc26d43f128a7636d5a1b5eb28406ff103844"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/inner_suit_n_w.vtf",
+        "size":  1398336,
+        "crc":  1693970093,
+        "sha256":  "f1e081f47de71905be2522d42a93575ae51e65f674a67b84a9cd71c919233c02"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/inner_suit_w.vtf",
+        "size":  699272,
+        "crc":  3947972157,
+        "sha256":  "bcd974cd9d262b39957a27d56288cd416d5663430f05157e5c60ed97756e07cd"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/metal_n_w.vtf",
+        "size":  1398336,
+        "crc":  201260093,
+        "sha256":  "0005589fcb465835e3deed98911b474be573eecf2912cbec22b64d12d8014d15"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/metal_w.vtf",
+        "size":  699272,
+        "crc":  3677506562,
+        "sha256":  "83c0e6914e13f125eb61821ac24b18b0abf3a9cf9ccfe1634be4412aa09776e6"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/plastic_suit_normal_n2.vtf",
+        "size":  1398336,
+        "crc":  3000772820,
+        "sha256":  "5f5ddc215cc8cfad52bf4ba2d5e5f8724abd11a5d7d56125cfb87a6080570829"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/plastic_suit_normal_n3.vtf",
+        "size":  1398336,
+        "crc":  1066266302,
+        "sha256":  "354bef7e681d32d9ecaa2510eba10bd5c7c63bd214838c157f01a964816f0b65"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/wires_n_w.vtf",
+        "size":  1398336,
+        "crc":  768108653,
+        "sha256":  "0c3ffac88de313c67a4f3293b8ea6a0b55fa5784ef3782b9b2b8e1bc71d3f917"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdemo/tex/wires_w.vtf",
+        "size":  43912,
+        "crc":  206558820,
+        "sha256":  "2bf71a3fc9833d8db5f72a4761cc20523a69674d7fd058125984dae8aa9aeaab"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/endo.vmt",
+        "size":  432,
+        "crc":  230855152,
+        "sha256":  "f4ac2204010b3637d0957686752db0f5c95636cb89081a5afc7832d73cb541ea"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/eyes.vmt",
+        "size":  252,
+        "crc":  495610427,
+        "sha256":  "9c40d133724d17980758dc8cec4340c708ddc608fb0bf0096091fc9364a0d053"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/special.vmt",
+        "size":  311,
+        "crc":  2308044326,
+        "sha256":  "95bfd305f6c141eb836460da5db46533714dde39e58acd9d0f54f88e053a79bf"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/special.vtf",
+        "size":  1398336,
+        "crc":  1056217078,
+        "sha256":  "7f77ace1f10d0e63740ee008813748dd4ffdf7e1bf8f1f24d14afc658ccfc45c"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/suit.vmt",
+        "size":  305,
+        "crc":  1030327500,
+        "sha256":  "bae4f611dd098ce7cc01610980376aa3a0082f6122d0e156b616b2a821a39ccb"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/suit.vtf",
+        "size":  1398336,
+        "crc":  2165529776,
+        "sha256":  "0fdca45ba5cab93784a5bb3f0c32a83f62f9da4d8e01ff5e6941d8d49dc5a289"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_foxy/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/endo.vmt",
+        "size":  432,
+        "crc":  230855152,
+        "sha256":  "f4ac2204010b3637d0957686752db0f5c95636cb89081a5afc7832d73cb541ea"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/eyes.vmt",
+        "size":  252,
+        "crc":  495610427,
+        "sha256":  "9c40d133724d17980758dc8cec4340c708ddc608fb0bf0096091fc9364a0d053"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/plastic.vmt",
+        "size":  389,
+        "crc":  1055551733,
+        "sha256":  "0dd24c1093abbeb25cb1fd303750cecb4ed0e2e956943025a94950cb89cc0d83"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/plastic.vtf",
+        "size":  1398336,
+        "crc":  3726987814,
+        "sha256":  "32a899b9435086fb58271727cbbaf96c426e416b3fef40e5ab48f920d4e702b2"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/suit.vmt",
+        "size":  249,
+        "crc":  3707036623,
+        "sha256":  "f0896bd935067e7c6d0afcb43f3cb818788d00ad8a7d46e4266a30a324308fcc"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/suit.vtf",
+        "size":  1398336,
+        "crc":  2766180697,
+        "sha256":  "7c5ccf9561fb8ace7aecc05d38d2888abbf41ba4afab959791546491949eccba"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjdeph_freddy/wires.vmt",
+        "size":  289,
+        "crc":  3772175413,
+        "sha256":  "cf0feba4ccd28fb2720b01264f42fea9af48c7a13661655e057fe634e32a6821"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/clear.vtf",
+        "size":  699272,
+        "crc":  1811794061,
+        "sha256":  "3060459020fd4766869f377d29ebbb2d6c00646a2d5b2e4f64a98f3e1f954991"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/eyes.vtf",
+        "size":  174984,
+        "crc":  3431954683,
+        "sha256":  "085193a30903d8f9382bd34450b96ec1e6152428a995bfa861290ca6e47390bc"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/eyes_w.vtf",
+        "size":  174984,
+        "crc":  2620355311,
+        "sha256":  "645d858e1e6eedf15dda22586ed791cfd7f63971efe62cac1b3f98370be96b9b"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_clear.vmt",
+        "size":  265,
+        "crc":  2734841310,
+        "sha256":  "6436b97a573ed681ca8bd54151c4aea69ad4a85db35290ef77121cfa7a55873f"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_eyes.vmt",
+        "size":  234,
+        "crc":  4106077203,
+        "sha256":  "182462c4b3faa4f38962a770fba25b8459b79a971bfe10a7d1e7ba81f879a8b5"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_metal.vmt",
+        "size":  307,
+        "crc":  2846026581,
+        "sha256":  "1b1653475da68dbb53c3ec4d87e5c32f1b6dff2b97bc55326ebc56a36ca0044b"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_organic.vmt",
+        "size":  311,
+        "crc":  3527548596,
+        "sha256":  "406001a9f44ad0847f8e3aab2155f384adedd4e88efa3dab2c2fbb65895adb58"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_plastic.vmt",
+        "size":  311,
+        "crc":  4161092479,
+        "sha256":  "71b1b94876cccec0d30beb90ca6e0a70a3524dc700764241c928b3ce732ebd17"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_suit.vmt",
+        "size":  305,
+        "crc":  61384851,
+        "sha256":  "deb38dd390baa330c453a3ec4e14829f7389a95bb7844e0a48aa34d7289a00a5"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/ignst_wires.vmt",
+        "size":  308,
+        "crc":  4286453070,
+        "sha256":  "0c25e1c3374981bab31f97d3c61a94b2bacc728a521acdc6f56219af6ea4a2c4"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/metal.vtf",
+        "size":  699272,
+        "crc":  2290833774,
+        "sha256":  "11013ca54b19b2f05ad0aa393c208d0e56f7f98bd902137c70fb1b6049ccff3a"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/metal_n.vtf",
+        "size":  1398336,
+        "crc":  1317375208,
+        "sha256":  "c3d741af1f2dd58f70c2653b7bf58701831d739a0640fef4850a5f0381988421"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/organic.vtf",
+        "size":  699272,
+        "crc":  1889141012,
+        "sha256":  "40e239aa8ba7f99dae923d115b6eb0a2bd30227c2c82dcbc860995eec6477965"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/organic_n.vtf",
+        "size":  1398336,
+        "crc":  249019691,
+        "sha256":  "44d205b88602e2af5e115291f41198881c0bdd79a55efa9dd0b2c18a650cfa07"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/plastic.vtf",
+        "size":  699272,
+        "crc":  3250213963,
+        "sha256":  "d588287dc28115abc24da9299821800b5fca092b84882b6bcce89d26c1136d2d"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/plastic_n.vtf",
+        "size":  1398336,
+        "crc":  1902344953,
+        "sha256":  "4deded87a6d3d1711e14a0b87123a594e065ab2f3cec7670eac2f56dc5a87763"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/suit.vtf",
+        "size":  2796424,
+        "crc":  3299689059,
+        "sha256":  "c5f2034e3f7557986d87e688b3a59c3228e88f27775e1abd0e8b9b2da11d6637"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/suit_n.vtf",
+        "size":  5592640,
+        "crc":  440824501,
+        "sha256":  "ad6246b621e45e11db2da6e81807768a8bc43b37a70996fbfca3e279cfbab8c7"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/wires.vtf",
+        "size":  174984,
+        "crc":  608394318,
+        "sha256":  "b060522bf781b846686f278bd1d795716c8c679e3b6556cd1b520a7fa53d7173"
+    },
+    {
+        "path":  "materials/models/fnafxrework/tjignst/wires_n.vtf",
+        "size":  1398336,
+        "crc":  4139430166,
+        "sha256":  "32a1b9367988dbf69b6fbc949767012647b972c221be4b52e51bf5f3256aae11"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedbonnie.png",
+        "size":  989668,
+        "crc":  2595461999,
+        "sha256":  "cd2225ee3e2b5f73830bed2d727649bc72d033630bc4ca1f79025b2d725415a0"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedchica.png",
+        "size":  1068837,
+        "crc":  3695346059,
+        "sha256":  "06e16e9ba18a1a75ae9327e1b5ec7056e830462f2a17e65f169d6312bc00ea3c"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedcupcake.png",
+        "size":  874043,
+        "crc":  2859078498,
+        "sha256":  "71da5f3f1bc89168c32a9c771d865e74e081ca0ef790a51891147922a75ebc1f"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedfoxy.png",
+        "size":  864280,
+        "crc":  3973769906,
+        "sha256":  "ef2820e51f8f02de21a517016f73ae06b7f4426c8902248c9460bb06beda510b"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedfreddy.png",
+        "size":  829029,
+        "crc":  2682340036,
+        "sha256":  "65a9c9d26d9462b308ef94de372a0e3bb31513daa01d2fb46786d27c4023122a"
+    },
+    {
+        "path":  "materials/pills/tjoc_ignitedspringtrap.png",
+        "size":  1217823,
+        "crc":  3258408909,
+        "sha256":  "c42428381be887700a83676d76ac2b47104e9427beca31d1e5ec60bf55c62f87"
+    },
+    {
+        "path":  "materials/pills/tjoc_innerfreddy.png",
+        "size":  1063499,
+        "crc":  782136593,
+        "sha256":  "6fa1f9f5a6fb38220073a92f47a979eee71be864d7347cd3b9c4a7df2c1e58e5"
+    },
+    {
+        "path":  "materials/pills/tjoc_phantasmagoricfoxy.png",
+        "size":  1220926,
+        "crc":  811592298,
+        "sha256":  "132e6f7aeec4a1ceec178b03204cea97fc47acac543c61c6b6d8215b0ff8abcb"
+    },
+    {
+        "path":  "materials/pills/tjoc_phantasmagoricfreddy.png",
+        "size":  1254594,
+        "crc":  988801986,
+        "sha256":  "586262eed196bafb5eae1da07969f72a799137f5e63fc47566969aa3851dc93a"
+    },
+    {
+        "path":  "materials/pills/tjoc_reignitedcreation.png",
+        "size":  1143014,
+        "crc":  2168539477,
+        "sha256":  "4d0946bfd0e2837fb8f467d778f638490f53529aa46cffe002ca1d9d459d155f"
+    },
+    {
+        "path":  "models/fnafxrework/tj_creation.dx80.vtx",
+        "size":  284550,
+        "crc":  2262039943,
+        "sha256":  "821fe469177fe3d70ca92b8817b6d5ad270ec83b7c68065f52bba63f6adeb738"
+    },
+    {
+        "path":  "models/fnafxrework/tj_creation.dx90.vtx",
+        "size":  284515,
+        "crc":  2219833422,
+        "sha256":  "3d9b30fc5f1ca3cb42e9eb0ae66799c49ac1a62c3496da13dc8dda69cda98f34"
+    },
+    {
+        "path":  "models/fnafxrework/tj_creation.mdl",
+        "size":  420316,
+        "crc":  2115161091,
+        "sha256":  "23b54eb438279e05daaabf7521ea516c78db458a2a48bcef5e97b2355e58c0e6"
+    },
+    {
+        "path":  "models/fnafxrework/tj_creation.vvd",
+        "size":  1210048,
+        "crc":  2118651009,
+        "sha256":  "e8c89cc74c9ea07b5cf3a43fb8142e05baedb29ce6d12a54f782ce36f5db3416"
+    },
+    {
+        "path":  "models/fnafxrework/tj_springtrap.dx80.vtx",
+        "size":  1035588,
+        "crc":  3750501995,
+        "sha256":  "6ee4ad1c23cfcbee54dc6a27d15b1006ef17899101458f6d29e3439499990efa"
+    },
+    {
+        "path":  "models/fnafxrework/tj_springtrap.dx90.vtx",
+        "size":  1035150,
+        "crc":  3967497275,
+        "sha256":  "06be47dce64fb09d5d767da16e4971a174bf99c1828541d503342505c97dc829"
+    },
+    {
+        "path":  "models/fnafxrework/tj_springtrap.mdl",
+        "size":  450608,
+        "crc":  1934267472,
+        "sha256":  "947004f75bfd6eafa3ca0afc86e966dd12dff1112714c1c4443f4c5fdf96188a"
+    },
+    {
+        "path":  "models/fnafxrework/tj_springtrap.vvd",
+        "size":  3999680,
+        "crc":  355962905,
+        "sha256":  "610e93aceff68e6610ed2bb55577c27bd4bb77499c7436ec868175c3a802cf3b"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_bonnie.dx80.vtx",
+        "size":  2156796,
+        "crc":  1096267619,
+        "sha256":  "0890d7363844143094347e14ae8cf044c3806707e6eab830bc6e2dfd3d59e354"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_bonnie.dx90.vtx",
+        "size":  2154592,
+        "crc":  3239403061,
+        "sha256":  "aa65727980d1c37732333d00de0adb20b04eaf202e20d59b2f7d97d8b21860ed"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_bonnie.mdl",
+        "size":  812076,
+        "crc":  2883326867,
+        "sha256":  "fbb601e557d04e45bbf5c4a7ac50d9d8b73a29ac0565ad5aff363d26dc984af6"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_bonnie.vvd",
+        "size":  7256000,
+        "crc":  3603044777,
+        "sha256":  "21b05bd0db8267d88f22cc186cd475d46aae9bdfdaf0fe85a8085a73cc9abb04"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_chica.dx80.vtx",
+        "size":  2086128,
+        "crc":  2053733697,
+        "sha256":  "8904155a6fdb00744f36ce9db93b2210809c983ebfbcf2f9caefe6481b578015"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_chica.dx90.vtx",
+        "size":  2084297,
+        "crc":  2760317322,
+        "sha256":  "5db29a6c16993037513b75b42a67594b2994136470f49b0d83f63e16f2796cac"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_chica.mdl",
+        "size":  699132,
+        "crc":  77559288,
+        "sha256":  "aec3a2223d0a1a1dbcd4968943d0a89eed648d4482e7a6b7d5917c3e02527e0c"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_chica.vvd",
+        "size":  7482176,
+        "crc":  3773454018,
+        "sha256":  "0c267ef86cd111e9cb65b196b7577888387af1a48cd4a4953d76137f731bf184"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_cupcake.dx80.vtx",
+        "size":  118549,
+        "crc":  3643872884,
+        "sha256":  "0b551b00e83f1539fcdbe64a1e8327ba40de90fc614ff5b48a9d42902e5299b7"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_cupcake.dx90.vtx",
+        "size":  118549,
+        "crc":  3448754736,
+        "sha256":  "191b443784d854a1b501695a2423fe4345a50b39028a27f581b85689c49db498"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_cupcake.mdl",
+        "size":  43328,
+        "crc":  2802676403,
+        "sha256":  "35e680f65bbfb27f58fca60efac1c6d34115c4bd25ebfc8970fffcc3e7030d41"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_cupcake.vvd",
+        "size":  380672,
+        "crc":  2235291228,
+        "sha256":  "8bdfc90af50541f222bcea1dabf1d1354548439b1c47e67b281f75e962b2c89f"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_foxy.dx80.vtx",
+        "size":  2240503,
+        "crc":  4106319909,
+        "sha256":  "f75d33de327712588be7bb9b1bd9cee645a35a49fbfde1493832738fb594aba8"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_foxy.dx90.vtx",
+        "size":  2238801,
+        "crc":  2926896126,
+        "sha256":  "944840af8963927751db6c7f889a88beef870fdf741b92e50b67402ab1b9328c"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_foxy.mdl",
+        "size":  984504,
+        "crc":  609673610,
+        "sha256":  "c9c505b314b8f9b13b05596759b359aa87677eba902511bc3f2b0c2f7340db57"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_foxy.vvd",
+        "size":  7609600,
+        "crc":  3708699460,
+        "sha256":  "7893ba65a47315a80a3f9b1faf023e762c34cdd0692f71de3cd2079791524858"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_freddy.dx80.vtx",
+        "size":  1710784,
+        "crc":  2085048172,
+        "sha256":  "2309bed707d70643f58c9cdb2ab045b051adc4dbb34bd12fa26a67c49530b3c0"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_freddy.dx90.vtx",
+        "size":  1709995,
+        "crc":  690480464,
+        "sha256":  "b4fdb1ff77b4e99c5dfa5b63d0813be8f5e2870a8866de1e27767fca9979bd2f"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_freddy.mdl",
+        "size":  876148,
+        "crc":  2279511457,
+        "sha256":  "674f2e2cb239272ea5376409a7d7130adcac32e9df19912ffbd305284148e503"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_freddy.vvd",
+        "size":  5828160,
+        "crc":  3867198450,
+        "sha256":  "7d4495e62d812c33d12c91b98538ca762b273b09e9ea50faaef2d87c5e243f71"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_innerfreddy.dx80.vtx",
+        "size":  2372959,
+        "crc":  1418719777,
+        "sha256":  "11f7f983cd94d14ac560f510b2bfd6d5f1afc3e7ce23129c72ed5de0c1a936e9"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_innerfreddy.dx90.vtx",
+        "size":  2371020,
+        "crc":  2901882710,
+        "sha256":  "aeb1a50c284c7614169ea21b98d73c658634db4a9f332a425dc3e4886aa11718"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_innerfreddy.mdl",
+        "size":  718868,
+        "crc":  446976378,
+        "sha256":  "584ca324abf42c3fc6c152a743489e71368bca39408e2ffc393376ea55a259fb"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_innerfreddy.vvd",
+        "size":  7936960,
+        "crc":  333859132,
+        "sha256":  "86be9a4878c15db9e3821ef8ff6ebe642fc192e83d6b7f113578113e513f4e7a"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfoxy.dx80.vtx",
+        "size":  2240503,
+        "crc":  4106319909,
+        "sha256":  "f75d33de327712588be7bb9b1bd9cee645a35a49fbfde1493832738fb594aba8"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfoxy.dx90.vtx",
+        "size":  2238801,
+        "crc":  2926896126,
+        "sha256":  "944840af8963927751db6c7f889a88beef870fdf741b92e50b67402ab1b9328c"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfoxy.mdl",
+        "size":  984504,
+        "crc":  1927526662,
+        "sha256":  "3241c7ecaa45eb9e2fb5667051828b672aad4ff8213f66efe00dd2c6c3e07252"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfoxy.vvd",
+        "size":  7609600,
+        "crc":  3708699460,
+        "sha256":  "7893ba65a47315a80a3f9b1faf023e762c34cdd0692f71de3cd2079791524858"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfreddy.dx80.vtx",
+        "size":  1710784,
+        "crc":  2085048172,
+        "sha256":  "2309bed707d70643f58c9cdb2ab045b051adc4dbb34bd12fa26a67c49530b3c0"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfreddy.dx90.vtx",
+        "size":  1709995,
+        "crc":  690480464,
+        "sha256":  "b4fdb1ff77b4e99c5dfa5b63d0813be8f5e2870a8866de1e27767fca9979bd2f"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfreddy.mdl",
+        "size":  876148,
+        "crc":  2228053559,
+        "sha256":  "5accf51a99ab23c8e716fa192ffdd44b069a0d3acca8fbd792fecf184d7e5c4b"
+    },
+    {
+        "path":  "models/fnafxrework/tjd_phfreddy.vvd",
+        "size":  5828160,
+        "crc":  3867198450,
+        "sha256":  "7d4495e62d812c33d12c91b98538ca762b273b09e9ea50faaef2d87c5e243f71"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_creation.dx80.vtx",
+        "size":  70882,
+        "crc":  1870306866,
+        "sha256":  "3aaad4d700f3fdff487144ef42e5a19ab60177d8eba09f2c08553a85654ce70a"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_creation.dx90.vtx",
+        "size":  70882,
+        "crc":  73765027,
+        "sha256":  "379cc4f4d3f136324c6996e526591990ec91ccd5a203fa4dd5c0bf0f6d5959ad"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_creation.mdl",
+        "size":  105612,
+        "crc":  3599489229,
+        "sha256":  "f4f3ebd6c289e114f52c6650a15efc7be09b63313eaa661af63573b699ecece0"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_creation.vvd",
+        "size":  305472,
+        "crc":  2245402154,
+        "sha256":  "ddf04b21c56b8d59b2de7450e698a6fc14ad9efa9fc4d9df5942cc8537f3ec2c"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_springtrap.dx80.vtx",
+        "size":  283263,
+        "crc":  133951812,
+        "sha256":  "452c839e74ab53ac84773183501ceef9d0305eca7ecf94f2b3e95cbb3d1aa4e7"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_springtrap.dx90.vtx",
+        "size":  283201,
+        "crc":  2036802462,
+        "sha256":  "324b16228ec9b18a901b7585e02de62a52bcb83f7eaf2b0f86ed16a0f27e5f60"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_springtrap.mdl",
+        "size":  229776,
+        "crc":  2236886434,
+        "sha256":  "2619d33548d4f8075183c7018e932c9e8c99bd49321c5cc33ff50c9b8d8f6572"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tj_springtrap.vvd",
+        "size":  1109440,
+        "crc":  1099003136,
+        "sha256":  "08a43b65d1c22ff66b130ee12d4ba3789634fe5a3d5f9f3646b50c71471df374"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_bonnie.dx80.vtx",
+        "size":  629637,
+        "crc":  1954517110,
+        "sha256":  "25d630d386e25bdfc8a79d482d7d4d1a8b1c84d07d89c0e66cdef230f7591816"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_bonnie.dx90.vtx",
+        "size":  629637,
+        "crc":  3685819127,
+        "sha256":  "392a2ef6f64371e82f59cb02d520f0da4644e13ef22ca5418403fe331e921431"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_bonnie.mdl",
+        "size":  47456,
+        "crc":  980598007,
+        "sha256":  "8f6d590925cf9e86ac698c8c03abe7655b9a55c083a1aba160954f736fedfb79"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_bonnie.vvd",
+        "size":  2092736,
+        "crc":  1227756,
+        "sha256":  "cc5291c98d83d807625e532ea1b502949ba04729212ea84e9130c3c02d15bfb7"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_chica.dx80.vtx",
+        "size":  619416,
+        "crc":  3461099112,
+        "sha256":  "07a3c41b993da6282d47814954ec22af99ee23fdd058d99ea6b4826a20cd5ce5"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_chica.dx90.vtx",
+        "size":  618521,
+        "crc":  1790846798,
+        "sha256":  "1b78ee29268af00ba104647ed790909751f3d44d0495120c9ca53f45564932b8"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_chica.mdl",
+        "size":  49836,
+        "crc":  526041625,
+        "sha256":  "99f9dace384f2b805d4f3c23fd16901c3941816aa88da3475ac27b3c2058a8f8"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_chica.vvd",
+        "size":  2292480,
+        "crc":  279439003,
+        "sha256":  "48581199837f7b982e5b33ecab172e1502c93ff1d9e3c0c7af9fb4e4024ce58a"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_foxy.dx80.vtx",
+        "size":  957220,
+        "crc":  2751321528,
+        "sha256":  "f9c939e60d2c738e389f09385f4112bbab9cc7aff5c156210cededef97fc7b85"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_foxy.dx90.vtx",
+        "size":  956756,
+        "crc":  3878885461,
+        "sha256":  "5b09a3835b1778496d6936879f07aeb8dc3056528c443a6b809a036370aae10e"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_foxy.mdl",
+        "size":  65380,
+        "crc":  1087961520,
+        "sha256":  "ca946c416e8156a409cd71d8168ea2344c3ee7c22f447c4799be5ac60a6b312a"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_foxy.vvd",
+        "size":  3251904,
+        "crc":  532931993,
+        "sha256":  "f0939eb00b9b3da5c02954e2dbb0aff7057f5efbbd6eb12e74c8ea5920b1b91f"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_freddy.dx80.vtx",
+        "size":  556701,
+        "crc":  3571378422,
+        "sha256":  "ff372200e7dc27273b813ace507e3955a548e9d3607758ca0062c39a61112ee1"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_freddy.dx90.vtx",
+        "size":  555896,
+        "crc":  3317532204,
+        "sha256":  "8e471bbfe4ae248f8b3f7bb3426fe14f76c66de7d9424ee10c7fc2316fc9fb43"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_freddy.mdl",
+        "size":  152280,
+        "crc":  739952478,
+        "sha256":  "6ffc519373b1ca048319b5487514aa096268684a1e1fd344157fc6a3fee552be"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_freddy.vvd",
+        "size":  1906176,
+        "crc":  479484521,
+        "sha256":  "09951a4ba0a226f37d4cb55cc0a2632ac235dc9e722294ea96c65484113dc1c5"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_innerfreddy.dx80.vtx",
+        "size":  692874,
+        "crc":  78590397,
+        "sha256":  "0b439a96c0351f75ffc9580c213f0c0bac4b5a341e80a37aa740de419148a43c"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_innerfreddy.dx90.vtx",
+        "size":  692874,
+        "crc":  3849192597,
+        "sha256":  "5832f4b3693135bcc8ed7695775915433ab153e953c3350d8b6caa36b324dcb6"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_innerfreddy.mdl",
+        "size":  45640,
+        "crc":  1164651174,
+        "sha256":  "a6f419c61f74835b95d362814791ca8ed6ec8d39f487613005141fafc74679c2"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_innerfreddy.vvd",
+        "size":  2362496,
+        "crc":  3749633547,
+        "sha256":  "0340745ae9f9bb57e5fd313f148b6d056560901238a0688f6c0566338e459935"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfoxy.dx80.vtx",
+        "size":  957220,
+        "crc":  2751321528,
+        "sha256":  "f9c939e60d2c738e389f09385f4112bbab9cc7aff5c156210cededef97fc7b85"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfoxy.dx90.vtx",
+        "size":  956756,
+        "crc":  3878885461,
+        "sha256":  "5b09a3835b1778496d6936879f07aeb8dc3056528c443a6b809a036370aae10e"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfoxy.mdl",
+        "size":  65380,
+        "crc":  3690467069,
+        "sha256":  "4fd76a2a9a6f51c9023e44b6f8f34eff2d285e23409d7dfcaa07d046c9018263"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfoxy.vvd",
+        "size":  3251904,
+        "crc":  532931993,
+        "sha256":  "f0939eb00b9b3da5c02954e2dbb0aff7057f5efbbd6eb12e74c8ea5920b1b91f"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfreddy.dx80.vtx",
+        "size":  556701,
+        "crc":  3571378422,
+        "sha256":  "ff372200e7dc27273b813ace507e3955a548e9d3607758ca0062c39a61112ee1"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfreddy.dx90.vtx",
+        "size":  555896,
+        "crc":  3317532204,
+        "sha256":  "8e471bbfe4ae248f8b3f7bb3426fe14f76c66de7d9424ee10c7fc2316fc9fb43"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfreddy.mdl",
+        "size":  152280,
+        "crc":  1297372200,
+        "sha256":  "f43588fb8e0e7e5b09a1d6ce921082eb7d1b7a862e75286390faea2905707ea0"
+    },
+    {
+        "path":  "models/fnafxrework/vm/tjd_phfreddy.vvd",
+        "size":  1906176,
+        "crc":  479484521,
+        "sha256":  "09951a4ba0a226f37d4cb55cc0a2632ac235dc9e722294ea96c65484113dc1c5"
+    },
+    {
+        "path":  "sound/fnaf2/2ventwalk1.mp3",
+        "size":  13333,
+        "crc":  3678332532,
+        "sha256":  "4908fc89f6b22b0acb53f5c9204267642003b646e1973e44ffb34cb9ad941d85"
+    },
+    {
+        "path":  "sound/fnaf2/2ventwalk2.mp3",
+        "size":  11244,
+        "crc":  2183266256,
+        "sha256":  "ad4665a25ca1bf63641c0c26c0b62610980b5e4bd122d70ee35d6e93b65d812b"
+    },
+    {
+        "path":  "sound/fnaf2/2ventwalk3.mp3",
+        "size":  9572,
+        "crc":  3447050936,
+        "sha256":  "3c0f7e2b08a7bd450398ff4b5b3b92161193c1054b996b61cc99484576291ca5"
+    },
+    {
+        "path":  "sound/fnaf2/2ventwalk4.mp3",
+        "size":  10408,
+        "crc":  1798588511,
+        "sha256":  "b55b0b0a456c550209fadbb75183419442bc034595a34c21c0ab76c0fa68ba96"
+    },
+    {
+        "path":  "sound/fnaf2/2ventwalk5.mp3",
+        "size":  12915,
+        "crc":  3665412107,
+        "sha256":  "aba5fd16356b714b27627251eff721bd85b60003a69906b18785202e0451846d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/animatronicmoan1.ogg",
+        "size":  46252,
+        "crc":  891089891,
+        "sha256":  "5eeca5c20e781a1912e42babd0e024883f6a942ea6535f08190a3be30eee82ab"
+    },
+    {
+        "path":  "sound/team-x/tjoc/animatronicmoan2.ogg",
+        "size":  27324,
+        "crc":  1815976324,
+        "sha256":  "79aeb7ac006930e1d042c1c4451b5e63e8adb55a842e2121d51ae70dedf2400d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/animatronicmoan3.ogg",
+        "size":  55644,
+        "crc":  501610185,
+        "sha256":  "e16e0f8cc479920491a3ac50c8b0ddcdcf1e8040f7cd1d361ef92afec8c6065c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/call - bonnie.ogg",
+        "size":  685253,
+        "crc":  2366119091,
+        "sha256":  "8067e21ae86ce52e993e0baded4aaa4ed1908611522aef654211fe5c2f76bd08"
+    },
+    {
+        "path":  "sound/team-x/tjoc/call - chica.ogg",
+        "size":  525098,
+        "crc":  2859764803,
+        "sha256":  "1d1bccfe37f35997f898894805df0fa8e80eb0ef1450cbfe40a1aadb0499ad35"
+    },
+    {
+        "path":  "sound/team-x/tjoc/call - freddy.ogg",
+        "size":  468781,
+        "crc":  2665296757,
+        "sha256":  "4e28e3c452619cc59764e15d4d5d0133ab4caff35bf82ea836608994ec80e966"
+    },
+    {
+        "path":  "sound/team-x/tjoc/call - main.ogg",
+        "size":  2011044,
+        "crc":  1092490464,
+        "sha256":  "e4b3c5824430bf0253017eec181cbc518c2a0e0e5fef52bd4f1bd2bf0f9cc25c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/chicaalert.wav",
+        "size":  491494,
+        "crc":  2562183639,
+        "sha256":  "c7b5b773194a8702d62b2bf4414f6d44c661f9e49c6b6336d2451af641ec4dda"
+    },
+    {
+        "path":  "sound/team-x/tjoc/creationgrowl1.mp3",
+        "size":  161260,
+        "crc":  606214495,
+        "sha256":  "f20b4eef6f3253766439783a0f15d556b44a61594b61f68c7b4834b5ba76f6cf"
+    },
+    {
+        "path":  "sound/team-x/tjoc/creationgrowl2.mp3",
+        "size":  211321,
+        "crc":  4185254582,
+        "sha256":  "6dc296be57ad205b42b9fcb5f554fcdeff146bc12a7c427509bb6a0c889784da"
+    },
+    {
+        "path":  "sound/team-x/tjoc/creationgrowl3.mp3",
+        "size":  294077,
+        "crc":  714781635,
+        "sha256":  "334a3846114e7dca0d0ac1c6df257ed08df6fd700384914dfe30aea8a2389eb2"
+    },
+    {
+        "path":  "sound/team-x/tjoc/footstep1.mp3",
+        "size":  23925,
+        "crc":  2166901020,
+        "sha256":  "0780e5619b3fd761d572f416976bd364b318861774610c2878bc60f1e91630c5"
+    },
+    {
+        "path":  "sound/team-x/tjoc/footstep2.mp3",
+        "size":  23928,
+        "crc":  2357301715,
+        "sha256":  "be5301106e967245220149869af8274b6f65d56073e2e12289fa7891ca7fb2f1"
+    },
+    {
+        "path":  "sound/team-x/tjoc/footstep3.mp3",
+        "size":  22985,
+        "crc":  548354691,
+        "sha256":  "43a99c9d6f7385837e9b8838397e9527a249de61e3234f5c31c423da9bfc7e0a"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxygrowl.ogg",
+        "size":  188607,
+        "crc":  375433720,
+        "sha256":  "305adae3917c526453a358822d1362bf22e3de21a2f46a97d667c2423584df3d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxyrunstep1.wav",
+        "size":  56794,
+        "crc":  204322837,
+        "sha256":  "0a0893bdd817eb25687533240473f74eec117ae22cf8a66b93ccfbfdacfdc34e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxyrunstep2.wav",
+        "size":  75694,
+        "crc":  3780625070,
+        "sha256":  "340879998ed8b929a652f843d58593cd10a85f8524a9262d8ba2e4b53d4ac11d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxyrunstep3.wav",
+        "size":  56794,
+        "crc":  3605961518,
+        "sha256":  "223fdb450632adec275246fbabeb24a1346bb47b3ae26c41d04929cc444e7db1"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxysnarl1.ogg",
+        "size":  40391,
+        "crc":  1495369370,
+        "sha256":  "5e8e79802f733d8a0989d95d479a68b48600a8d472c4a59510628cd5bf619d9e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxysnarl2.ogg",
+        "size":  26941,
+        "crc":  544134477,
+        "sha256":  "8dddf7aa63eadc2146f381c6fa0d282099613603bc092d81575b3f827ce741e1"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxystun.wav",
+        "size":  491494,
+        "crc":  856871443,
+        "sha256":  "8c7823b70cfc02f272b064c8c40ce2a1441306a536381b2e4b9608cffabf492f"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxywalk1.mp3",
+        "size":  19666,
+        "crc":  3418688513,
+        "sha256":  "31ccddf5a2f2f1709af925f974567337e37e3ce3bd56d7ca02b626785c53c9f2"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxywalk2.mp3",
+        "size":  18859,
+        "crc":  2114267387,
+        "sha256":  "1395aa41b983018ac70c67659f89542e36307d7b731dc41f6958f25fc03ee09e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxywalk3.mp3",
+        "size":  19865,
+        "crc":  1631835879,
+        "sha256":  "229846b6450dbfa0968d96272b95117e6c0e9013df5ddd539619a4c1323d8cc0"
+    },
+    {
+        "path":  "sound/team-x/tjoc/foxywalkstep.wav",
+        "size":  229470,
+        "crc":  1694940736,
+        "sha256":  "ed3ec25cb04aa016671bc8773dc7b06c8f583fca00664ca0ae9c44d0e196d227"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gfglitchout.mp3",
+        "size":  52951,
+        "crc":  1396319974,
+        "sha256":  "55104b9bb57488e1886f988b3b6d96e6d4e1a4b101986b564308110f79fb84cf"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gfjumpscare.mp3",
+        "size":  51853,
+        "crc":  442055873,
+        "sha256":  "66384e30d6222c7989b75e67145c91cf214dd44b81a3df4dfbfce3b63f0c2ee7"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gflaugh1.mp3",
+        "size":  37423,
+        "crc":  1869051660,
+        "sha256":  "7c3a2bc608aed6f196c87fcf6cd1c6b1dadad1a14d66de2e481e627370c2d1c0"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gflaugh2.mp3",
+        "size":  35490,
+        "crc":  1846747040,
+        "sha256":  "d0e95cafa02b94462cfd0a50521a2b8cac7668347d5ccdc59fcf2ea9feb5c51a"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gflaugh3.mp3",
+        "size":  27416,
+        "crc":  4228354793,
+        "sha256":  "f7bf9f6e30eaef9cc051cfe6b7795d6137e0cae10ea04e619b0f400ebfc72e3d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gfstep1.mp3",
+        "size":  27775,
+        "crc":  539176979,
+        "sha256":  "ec86a0c00f17e1d3bd26525ceb8a0d8a6ee26beb647d5c88b24c6f96709fd886"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gfstep2.mp3",
+        "size":  28220,
+        "crc":  561038007,
+        "sha256":  "e24108276140d174bedd06203271bc14674011f1d86709c47a5007fa38674aa5"
+    },
+    {
+        "path":  "sound/team-x/tjoc/gfstep3.mp3",
+        "size":  27725,
+        "crc":  804565522,
+        "sha256":  "7bab1cbe8ac6eb50f5dfbe64b67c5b005bd109dcd26697dd3d540e66ba7b250b"
+    },
+    {
+        "path":  "sound/team-x/tjoc/glitchout.mp3",
+        "size":  56038,
+        "crc":  853651776,
+        "sha256":  "25cbddda1428801d3cb7f111257a306101fe02bdb4757bd3cce647fd07a083d4"
+    },
+    {
+        "path":  "sound/team-x/tjoc/glitchout2.mp3",
+        "size":  14154,
+        "crc":  517748991,
+        "sha256":  "0793d3485800ec48e209914d31a7a72e6fdc420edd6344a26c45c6b8348ca0e7"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedrun1.ogg",
+        "size":  9566,
+        "crc":  2353022525,
+        "sha256":  "a30a398c2f563a7a6ba510f0f9e94a3f830dbf6e5d73a3fa71168e0cb6e7d8fe"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedrun2.ogg",
+        "size":  9614,
+        "crc":  3698878260,
+        "sha256":  "4e6ba04d045581362ad2bcd4eb51dabfa37673739f6bff13eafd6fa7aab81ada"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedrun3.ogg",
+        "size":  9172,
+        "crc":  1991592621,
+        "sha256":  "84744488f621c0a9a7e56bdde23c016d08305bb2437f30d148f6e096a640db4e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedstep1.ogg",
+        "size":  16517,
+        "crc":  1461066973,
+        "sha256":  "9368b7e1a3964cc7fdb3d961e74b5e4431d479537ae964cec39285f29bb8cefe"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedstep2.ogg",
+        "size":  17249,
+        "crc":  3267151750,
+        "sha256":  "3a9ed35ceca9d30a385361dc946056df7ce76d4e1967fa9a157aa0b876b421ed"
+    },
+    {
+        "path":  "sound/team-x/tjoc/ignitedstep3.ogg",
+        "size":  19222,
+        "crc":  673464411,
+        "sha256":  "3eea2f9401a12e2c79e8febd06fc14c8a630dccfc27246e08fa3df248cbe61a2"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscare.mp3",
+        "size":  25701,
+        "crc":  3529548967,
+        "sha256":  "19fb8a312caa5f4e18975d2696f14affaa72851974ca3ae456369201e44676fb"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscarebonnie.mp3",
+        "size":  39802,
+        "crc":  91920225,
+        "sha256":  "018e5662200cb3ede58e6906009b9964805ba6b44b7ab68bec5abc1bdf874588"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscarechica.wav",
+        "size":  327798,
+        "crc":  1797158797,
+        "sha256":  "a8c61a488aa664a477737a26ba26143ad6f9cd21016678afdb4a5afd94cf2a83"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscarefoxy.mp3",
+        "size":  94201,
+        "crc":  2056870858,
+        "sha256":  "f0adf1b4582025cb8e6f771ddb1b2e39d7e6adb108078147979d463e57cf1028"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscareshadowfreddy.mp3",
+        "size":  39664,
+        "crc":  676559894,
+        "sha256":  "2fb4dff0baf4df2fec4fb9fa3d90c459e0771d4e61d71d4fc65eeebdc1001df7"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscareshadowtrap.mp3",
+        "size":  119137,
+        "crc":  2913111598,
+        "sha256":  "81d0149c02dca1e8f4b7555f233abe7d155b289a0e33ec3e4be3063c7ea773e9"
+    },
+    {
+        "path":  "sound/team-x/tjoc/jumpscarespringtrap.wav",
+        "size":  308794,
+        "crc":  2027590821,
+        "sha256":  "18710d1a4e62ea92a64b9e290b3f4988cf1b297c33a6543fbae4f343fa5ed6b6"
+    },
+    {
+        "path":  "sound/team-x/tjoc/laugh1.mp3",
+        "size":  60297,
+        "crc":  648131274,
+        "sha256":  "c85c4f3ed0b73b73fb88f6e5b1c8f0d8ef03f3a8556acca6cbf663daf190e341"
+    },
+    {
+        "path":  "sound/team-x/tjoc/laugh2.mp3",
+        "size":  61172,
+        "crc":  33071026,
+        "sha256":  "b4e667342c2d700e3c7ef9b20a9934cdf848a88912f8a984f68809f594f88fbe"
+    },
+    {
+        "path":  "sound/team-x/tjoc/laugh3.mp3",
+        "size":  101265,
+        "crc":  1312878062,
+        "sha256":  "68a07b580e829884e26f42cdc800d394194faea1d0c5d16f89864e38a5157a36"
+    },
+    {
+        "path":  "sound/team-x/tjoc/laugh4.mp3",
+        "size":  84270,
+        "crc":  464194438,
+        "sha256":  "c403f064f75891071df9202b6a161fb7bbbc3ac214fad2bd2168db79686c3eb1"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantalert.mp3",
+        "size":  91261,
+        "crc":  1820319735,
+        "sha256":  "97dd25256ec107447fb57adac18106ce394b52655ea12bc633cfa3a044a0a33f"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantasglitchoutscream.mp3",
+        "size":  91962,
+        "crc":  215215237,
+        "sha256":  "c0b150ffa8191d2b12d4b621f4af3f3dd116aef968b5d72b09c026bcee78aaf0"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantaslaugh1.mp3",
+        "size":  103035,
+        "crc":  1699215427,
+        "sha256":  "c95f3851f9a1c3d40dce7e03e17fec631b3f8057dcdae02c54796635e2617c1e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantaslaugh2.mp3",
+        "size":  85801,
+        "crc":  584951,
+        "sha256":  "1e79fe2d48c8a9c4871af7767f51b7b501f8249da9b7f85091a8a14fed50f413"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantaslaugh3.mp3",
+        "size":  74168,
+        "crc":  2625191521,
+        "sha256":  "1fbc7d4664ffec686bdcd8af86fdb6079121d31612a326b540bfd226f2c4b4b5"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantbonniejumpscare.mp3",
+        "size":  44978,
+        "crc":  3125727304,
+        "sha256":  "c934ad5af1c68910e453f1e0c6e8268d1098e739cf3e0ef66b0220595d2783bd"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantchicajumpscare.mp3",
+        "size":  47128,
+        "crc":  4252753338,
+        "sha256":  "2efb1eb491d45f8a12f01d95b39945b6099383fb0a63922fc0b66b257e5e8164"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantfoxyjumpscare.mp3",
+        "size":  63087,
+        "crc":  3680411683,
+        "sha256":  "d59160e56db9b83ddfd7f18e3f0de1e323e1bdd11056f44afc06cf4cf1c955d4"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantfreddyjumpscare.mp3",
+        "size":  29956,
+        "crc":  1575042181,
+        "sha256":  "0b95abe1b8d149884576f3950a928d80fa0dfbc503a41d75de9ddb0e52adaf1b"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantglitchout1.mp3",
+        "size":  142040,
+        "crc":  1845380443,
+        "sha256":  "696fe7086e86fa300c1c7ddb182b5970af7712e8451e4b909c8a819e6b4ed6a5"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantglitchout2.mp3",
+        "size":  107128,
+        "crc":  3007772679,
+        "sha256":  "1d1952c675369053b1b370b81267dee0590f1cc28077961344779d834ecbdbdf"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantglitchout3.mp3",
+        "size":  80713,
+        "crc":  699406659,
+        "sha256":  "d5eed6fcdc4af1c3e89cf682a20b5b176b1c247d9dcf30eddedf2bc7e5a2a03a"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantglitchout4.mp3",
+        "size":  127902,
+        "crc":  3781085051,
+        "sha256":  "cb5180c7cf26ed5c83d31d9e5a93375a4550a711396e00f68a704381f885c3f3"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phantstun.mp3",
+        "size":  66838,
+        "crc":  15794057,
+        "sha256":  "d47b6fe4ef536568664a512a454fa46685abd49298d1a6708e7f7e094f8ade24"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phobiabonnielaugh1.mp3",
+        "size":  35736,
+        "crc":  1331827838,
+        "sha256":  "d60a7e0cfbcfb925f3090f984a520447891884d0e84fcc1ddbede63110436f4d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phobiabonnielaugh2.mp3",
+        "size":  40580,
+        "crc":  1112705788,
+        "sha256":  "806d3d24aeca305cdd05349950a8925815d54efd06267fda0f3bf76f84f99189"
+    },
+    {
+        "path":  "sound/team-x/tjoc/phobiabonnielaugh3.mp3",
+        "size":  26794,
+        "crc":  962124017,
+        "sha256":  "9eb21e4dc0c593636614af3b7295782ffca107d82a53423b554518ade86ed30d"
+    },
+    {
+        "path":  "sound/team-x/tjoc/reversedmusicbox1.mp3",
+        "size":  170393,
+        "crc":  2587776994,
+        "sha256":  "814c6239eb7d8f9736418a0502941c35c0907931abee77006c903802e3268590"
+    },
+    {
+        "path":  "sound/team-x/tjoc/reversedmusicbox2.mp3",
+        "size":  147743,
+        "crc":  648092549,
+        "sha256":  "2bf8c16c6bf1273a224f2a44d3cbd170c03e5bd13081c3ddd0502c1357b286d4"
+    },
+    {
+        "path":  "sound/team-x/tjoc/reversedmusicbox3.mp3",
+        "size":  326293,
+        "crc":  1136944724,
+        "sha256":  "5c21c78e20dd206b31010fcd72382964952938f1c939ee432e2af0e0136062c6"
+    },
+    {
+        "path":  "sound/team-x/tjoc/reversedmusicbox4.mp3",
+        "size":  294010,
+        "crc":  3653051192,
+        "sha256":  "beb3f8a21ebef19ec165c6fafa085f2542c08245919f76a2f04495cb1ecb026c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/robolaugh1.mp3",
+        "size":  52936,
+        "crc":  2079932461,
+        "sha256":  "47e125d18a9c78baa35d33767c6c227ce896dfd6d0b38accd037022f946d40f5"
+    },
+    {
+        "path":  "sound/team-x/tjoc/robolaugh2.mp3",
+        "size":  51001,
+        "crc":  2147524222,
+        "sha256":  "99f0959dea08b5d0e7995707fe677134d3c336f013eca3b5716053a69ceac7da"
+    },
+    {
+        "path":  "sound/team-x/tjoc/robolaugh3.mp3",
+        "size":  39910,
+        "crc":  2911429069,
+        "sha256":  "567d5599ef2069289c762dbd37d69a220eea56b7e92ec514f9b525ca404bf0fa"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softrun1.mp3",
+        "size":  6875,
+        "crc":  3521255653,
+        "sha256":  "c4cfe5a03cd6b52bd84740ca3310f53ead84c89347ed2f2ea28ace083ff7df9b"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softrun2.mp3",
+        "size":  6614,
+        "crc":  620571347,
+        "sha256":  "fbb5547cf412f730e91520ecd01d3800e2745222707cd15feaa9277eb049194e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softrun3.mp3",
+        "size":  7708,
+        "crc":  3722091455,
+        "sha256":  "2922c2074fc39a576e6d4d3ec48f34fc52da7a198baa22e48c2561647a271ab9"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softwalk1.mp3",
+        "size":  18985,
+        "crc":  3914223831,
+        "sha256":  "d90ddf5163d48af0a32d380fd2db5c2924ce0be8224495f51d9a1002224e1b0c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softwalk2.mp3",
+        "size":  18308,
+        "crc":  1494269320,
+        "sha256":  "a84b3a2b25d97755b391ff5dfe63aeeaf0ff145f27bc9265be0e1bbaf056bf9e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/softwalk3.mp3",
+        "size":  21298,
+        "crc":  3512083715,
+        "sha256":  "63a4a59e32d2702d21093bb7939a12942397afa1aa8ee5c05a6d1a2b191a7ef0"
+    },
+    {
+        "path":  "sound/team-x/tjoc/song - office.ogg",
+        "size":  352448,
+        "crc":  545189571,
+        "sha256":  "9b6d1ca7b76a293359af9410ce93f8d60930b2c0ead2da79ecc910de17d35838"
+    },
+    {
+        "path":  "sound/team-x/tjoc/springtrapbreathing.wav",
+        "size":  2573746,
+        "crc":  765341985,
+        "sha256":  "205189a41908f962e0c8175299a8dc05db6180ef663dbd2c7fa299c653db2f6a"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - attic.wav",
+        "size":  4838630,
+        "crc":  2827570371,
+        "sha256":  "f92144107acba8d66d01b263c27bbc79cebe8fa5776049631cb10e46b37b1915"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - base.wav",
+        "size":  4838594,
+        "crc":  387536279,
+        "sha256":  "58ef66e47f8a43c32ebfafca3dd591a9436c1d06a4d72100ca8974c127b44caf"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - basement.wav",
+        "size":  4838630,
+        "crc":  954248267,
+        "sha256":  "c9f2c607e7e592cf398b2be6ddcaed7402401123ddc79449b48d9215332407b9"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - bed room.wav",
+        "size":  4838630,
+        "crc":  2048890811,
+        "sha256":  "1fa212a6e5496d3e6aa24889a9c112436054e231a9ff8ebf5820606e8a9bb2d9"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - halloween.wav",
+        "size":  15512370,
+        "crc":  3114519677,
+        "sha256":  "24d81138fbebad261339362137fe8cecd92cfbd10bac58caaff4e38a3a8ebcf0"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - living room.wav",
+        "size":  4838630,
+        "crc":  3630269370,
+        "sha256":  "e1ea8a8f309ef8dc537f97f3fe098c789d09c87f52c54f3ff629634d81c79ff6"
+    },
+    {
+        "path":  "sound/team-x/tjoc/theme - office.wav",
+        "size":  4838630,
+        "crc":  3645604704,
+        "sha256":  "27b54082ec0042911690aef28c90baa0b088743416595f3dec09f92468f2f261"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent1.wav",
+        "size":  62770,
+        "crc":  607091033,
+        "sha256":  "32cdab21938a4843cf48384497a074378fa0132339e7568d825d2e818efa2838"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent10.wav",
+        "size":  83386,
+        "crc":  1430971318,
+        "sha256":  "8ec24eef5be8ab7b53cdfac1f3e7061ce4dd9c1cd38ef4c96f2f11b8deda83d9"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent2.wav",
+        "size":  32810,
+        "crc":  1313424855,
+        "sha256":  "7c1ecebc8d9d9ef4316b0795e47be0f05a58cda6f7ef85f66f774a462b920cfa"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent3.wav",
+        "size":  45444,
+        "crc":  841496314,
+        "sha256":  "23cb5a25d443dbf3e854e0e4d9f30d21520261cada1d6727c41e89ae54771059"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent4.wav",
+        "size":  32088,
+        "crc":  132299716,
+        "sha256":  "e7d1b2b8e848c06370d0bed2fcfe3ea03108f35631d0a44537e3825700e75956"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent5.wav",
+        "size":  62770,
+        "crc":  880915386,
+        "sha256":  "b91d2a10f86193b0f47b31f10a8fb66d4977e087a42991434256b205bc20502c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent6.wav",
+        "size":  31402,
+        "crc":  1294386551,
+        "sha256":  "95785d61112acbe0fc85674e30e46790f04725dd0907c0c2ccc6ee04b1e1b22c"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent7.wav",
+        "size":  52862,
+        "crc":  425825393,
+        "sha256":  "306575633145151be006698b72a4cd3740a6eccc5ecfc22f7cad9d33074ceb8e"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent8.wav",
+        "size":  43612,
+        "crc":  3006754747,
+        "sha256":  "51d8bacbf8389e29733c6faa96ff481d321098f54036ffa27020ae618cca04c1"
+    },
+    {
+        "path":  "sound/team-x/tjoc/vent9.wav",
+        "size":  39912,
+        "crc":  832046364,
+        "sha256":  "39680eca379062f91cfaf7d6e5d765b8cabcc8a075b748b262d968859ac4ddfd"
+    }
+]

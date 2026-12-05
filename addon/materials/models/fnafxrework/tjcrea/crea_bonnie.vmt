@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/fnafxrework/tjcrea/bonnie"
+	"$bumpmap" "models/fnafxrework/tjcrea/bonnie_n"
+	"$surfaceprop" "metal"
+	"$phong" "1"
+	"$phongexponent" "14"
+	"$phongboost" "0.6"
+	"$phongfresnelranges" "[0.2 0.6 1]"
+	"$halflambert" "0"
+	"$nocull" "1"
+}
