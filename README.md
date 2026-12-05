@@ -26,3 +26,5 @@ Secrets `STEAM_USER`, `STEAM_PASS`, `STEAM_SHARED_SECRET`. Primeira vez: rodar o
 `dry_run=false` e `create_new=true`, e salvar o ID no resumo como variável `WORKSHOP_ID`. Sem essa variável, push não publica.
 
 `addon/` é a raiz do addon. `source/files.json` registra os arquivos do pack original (caminho, tamanho e SHA-256).
+
+Teste com motor simulado: `tests/tjoc_test.lua` (usa o `sv_pillaudit.lua` do gamemode e o `bindHNSButtons` da base).

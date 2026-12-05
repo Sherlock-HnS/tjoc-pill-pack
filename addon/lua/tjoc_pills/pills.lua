@@ -4,22 +4,7 @@ AddCSLuaFile()
 pk_pills.packStart("TJOC Pills","TJOC Pills","icon/tjoc.png")
 
 if SERVER then
-	util.AddNetworkString("tjoc_abil")
 	util.AddNetworkString("tjoc_scream")
-
-	hook.Add("OnEntityCreated", "TJOC_PillInit", function(ent)
-		if ent:GetClass() ~= "pill_ent_costume" then return end
-		timer.Simple(0.1, function()
-			if not IsValid(ent) then return end
-			local oec = hook.GetTable().OnEntityCreated
-			if oec and oec.FUPPRCHECKINI then return end
-			local ply = ent:GetPillUser()
-			local ft = ent.formTable
-			if IsValid(ply) and pk_pills.getMappedEnt(ply) == ent and ft and ft.init and string.StartWith(ft.name or "", "TJOC_") then
-				ft.init(ply, ent)
-			end
-		end)
-	end)
 end
 
 -- игрок уже аниматроник (любой пилл): его не убиваем и не оглушаем
@@ -27,63 +12,29 @@ local function InPill(v)
 	return IsValid(pk_pills.getMappedEnt(v))
 end
 
--- ЗАМЕДЛЕНИЕ: если есть TFL_SlowMul (fnafpill) - он (общий учёт с остальными замедлениями), иначе своё:
--- множители по ключам перемножаются, скорость - через SetLaggedMovementValue (без рывков предсказания)
-local function SlowMul(v, key, mul, dur)
-	if TFL_SlowMul then return TFL_SlowMul(v, key, mul, dur) end
+-- Lentidão: um fator por motivo, vale o menor
+local function SetSlow(v, key, mul)
 	v.tjocSlow = v.tjocSlow or {}
-	v.tjocSlow[key] = { mul=mul, t=CurTime() + dur }
-	local function upd()
-		if not IsValid(v) then return end
-		local k, now, left = 1, CurTime(), false
-		for n, s in pairs(v.tjocSlow) do
-			if s.t > now and v:Alive() then k = k*s.mul left = true else v.tjocSlow[n] = nil end
-		end
-		v:SetLaggedMovementValue(k)
-		if not left then timer.Remove("TJOCSlow" .. v:EntIndex()) end
-	end
-	timer.Create("TJOCSlow" .. v:EntIndex(), 0.25, 0, upd)
-	upd()
+	v.tjocSlow[key] = mul
+	local low = 1
+	for _, m in pairs(v.tjocSlow) do low = math.min(low, m) end
+	v:SetLaggedMovementValue(low)
 end
 
--- СПОСОБНОСТИ НА ЭКРАНЕ: только буква клавиши в рамке (+ секунды перезарядки), без иконок.
--- slot 0 = очистить всё (новый пилл)
-local function Ability(ply, slot, letter, cd)
-	net.Start("tjoc_abil")
-		net.WriteUInt(slot, 4)
-		net.WriteString(letter or "")
-		net.WriteFloat(cd or 0)
-	net.Send(ply)
+-- Nas vítimas a lentidão é efeito da Kill API: respeita alvo válido e some na morte / respawn
+if SERVER then
+	hook.Add("Initialize", "TJOC_Effects", function()
+		if not SherlockHNS then return end
+		for name, mul in pairs({ tjoc_slow = 0.5, tjoc_daze = 0.1 }) do
+			SherlockHNS.RegisterEffect(name, {
+				OnStart = function(v) SetSlow(v, name, mul) end,
+				OnEnd = function(v) SetSlow(v, name, nil) end,
+			})
+		end
+	end)
 end
 
 if CLIENT then
-	surface.CreateFont("TJOCAbilFont", { font="Roboto", size=46, weight=800 })
-	surface.CreateFont("TJOCAbilCDFont", { font="Roboto", size=24, weight=700 })
-	surface.CreateFont("TJOCAbilFontS", { font="Roboto", size=26, weight=800 }) -- длинные подписи (SPACE)
-	local abil = {}
-	net.Receive("tjoc_abil", function()
-		local slot, letter, cd = net.ReadUInt(4), net.ReadString(), net.ReadFloat()
-		if slot == 0 then abil = {} return end
-		abil[slot] = { letter=letter, t=CurTime() + cd }
-	end)
-	hook.Add("HUDPaint", "TJOC_AbilHUD", function()
-		if not next(abil) then return end
-		-- не в пилле - не рисуем (не чистим: сообщение init может прийти раньше, чем костюм появится у клиента)
-		if not IsValid(pk_pills.getMappedEnt(LocalPlayer())) then return end
-		local now = CurTime()
-		for slot, a in pairs(abil) do
-			local x, y = 100 + 110*slot, ScrH() - 110
-			local left = a.t - now
-			draw.RoundedBox(8, x, y, 100, 100, Color(0, 0, 0, 170))
-			surface.SetDrawColor(255, 255, 255, left > 0 and 60 or 200)
-			surface.DrawOutlinedRect(x, y, 100, 100, 2)
-			draw.SimpleText(a.letter, #a.letter > 3 and "TJOCAbilFontS" or "TJOCAbilFont", x + 50, y + 50, Color(255, 255, 255, left > 0 and 70 or 230), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-			if left > 0 then
-				draw.SimpleText(math.ceil(left), "TJOCAbilCDFont", x + 50, y + 84, Color(255, 255, 255, 230), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-			end
-		end
-	end)
-
 	-- КРИК КЕКСА у жертвы: звон в ушах (DSP ставит сервер), тряска и размытие 8 с
 	local screamT = 0
 	net.Receive("tjoc_scream", function()
@@ -210,101 +161,71 @@ local function ClearStaleAnim(ent)
 	ent.anim, ent.animCycle, ent.animStart, ent.animFreeze = nil, nil, nil, nil
 end
 
-local function KillVictim(ply,ent,v)
-	if not v:IsPlayer() then
-		-- NPC / некстбот: урона с запасом, чтобы хватило и толстым
-		local dmg = DamageInfo()
-		dmg:SetDamage(math.max(999, v:Health() * 2))
-		dmg:SetDamageType(DMG_SLASH)
-		dmg:SetAttacker(ply)
-		dmg:SetInflictor(IsValid(ent) and ent or ply)
-		dmg:SetDamagePosition(v:WorldSpaceCenter())
-		v:TakeDamageInfo(dmg)
-		ent:PillSound("melee")
-		ent:PillAnim("scare",true)
-		return
-	end
-	v:TakeDamage(999, ply)
+local function KillVictim(ply, ent, v)
+	if not (SherlockHNS and SherlockHNS.Kill(v, ply, { reason = "tjoc", inflictor = ent })) then return end
 	ent:PillSound("melee")
-	ent:PillAnim("scare",true)
-	v:ConCommand( "pp_mat_overlay overlays/fivenights_static/none" )
-	timer.Simple( 1.5, function()
-		if !IsValid(v) then return end
-		v:ConCommand( "pp_mat_overlay overlays/fivenights_static/none" )
-		timer.Simple( 2, function()
-			if !IsValid(v) then return end
-			v:ConCommand( "pp_mat_overlay 0" )
-		end)
-	end)
+	ent:PillAnim("scare", true)
 end
 
-local function KillInCone(ply,ent,range)
-	if Stunned(ent) then return end
+-- players que a Kill API aceita
+local function Eligible(v, ply)
+	return v ~= ply and v:IsPlayer() and not InPill(v) and SherlockHNS ~= nil and SherlockHNS.CanTarget(v, ply)
+end
+
+-- no cone do olhar e sem parede no meio (olhos ou centro à vista)
+local function InCone(ply, ent, range)
+	local out = {}
 	local tr = ply:GetEyeTraceNoCursor()
-	for k, v in pairs ( ents.FindInCone( tr.StartPos - tr.Normal*50, tr.Normal, range, math.cos( math.rad( 10 ) ) ) ) do
-		if v != ply and v:Health() > 0 then
-			if (v:IsPlayer() and not InPill(v)) or v:IsNPC() or v:IsNextBot() then
-				KillVictim(ply,ent,v)
-			end
-		end
+	local function Open(to)
+		return not util.TraceLine({ start = ply:EyePos(), endpos = to, filter = { ply, ent }, mask = MASK_SOLID_BRUSHONLY }).Hit
+	end
+	for _, v in ipairs(ents.FindInCone(tr.StartPos - tr.Normal*50, tr.Normal, range, math.cos(math.rad(10)))) do
+		if Eligible(v, ply) and (Open(v:WorldSpaceCenter()) or Open(v:EyePos())) then out[#out + 1] = v end
+	end
+	return out
+end
+
+local function KillInCone(ply, ent, range)
+	if Stunned(ent) then return end
+	for _, v in ipairs(InCone(ply, ent, range)) do
+		KillVictim(ply, ent, v)
 	end
 end
 
 
-local BITE_DMG, BITE_SLOW = 20, 0.5
+-- mordida do cupcake: tira 20 de vida e deixa lento; só o golpe final mata
+local BITE_DMG = 20
 local function CakeBite(ply, ent, range)
 	if Stunned(ent) or (ent.tjdBiteT or 0) > CurTime() then return end
-	local tr = ply:GetEyeTraceNoCursor()
-	for _, v in ipairs(ents.FindInCone(tr.StartPos - tr.Normal*50, tr.Normal, range, math.cos(math.rad(10)))) do
-		if v ~= ply and (v:IsNPC() or v:IsNextBot()) and v:Health() > 0 then
-			-- NPC: просто урон укуса, без скримера и замедления
-			ent.tjdBiteT = CurTime() + 1.5
-			ent:PillSound("melee")
-			v:TakeDamage(BITE_DMG, ply, ent)
-			return
-		end
-		if v ~= ply and v:IsPlayer() and v:Alive() and not v.TFLScare and not InPill(v) then
-			local puppet = ent:GetPuppet()
-			local sid = IsValid(puppet) and puppet:LookupSequence("Jumpscare") or -1
-			local dur = math.Clamp(sid >= 0 and puppet:SequenceDuration(sid) or 1.5, 0.8, 4.5)
-			ent.tjdBiteT = CurTime() + dur + 1
-			ent:PillSound("melee")
+	local v = InCone(ply, ent, range)[1]
+	if not v then return end
 
-			local was = v.TFLScareDone
-			v.TFLScareDone = true
-			v:TakeDamage(BITE_DMG, ply, ent)
-			if IsValid(v) then v.TFLScareDone = was end
-			if not v:Alive() then return end
-			SlowMul(v, "tjdbite", BITE_SLOW, dur + 5)
-			return
-		end
+	local puppet = ent:GetPuppet()
+	local sid = IsValid(puppet) and puppet:LookupSequence("Jumpscare") or -1
+	local dur = math.Clamp(sid >= 0 and puppet:SequenceDuration(sid) or 1.5, 0.8, 4.5)
+	ent.tjdBiteT = CurTime() + dur + 1
+	ent:PillSound("melee")
+
+	if v:Health() <= BITE_DMG then
+		SherlockHNS.Kill(v, ply, { reason = "tjoc_bite", inflictor = ent })
+	else
+		v:SetHealth(v:Health() - BITE_DMG)
+		SherlockHNS.ApplyEffect(v, "tjoc_slow", dur + 5, ply)
 	end
 end
 
--- withNPC: заодно живые NPC / некстботы в радиусе
-local function Victims(pos, range, ply, withNPC)
+local function Victims(pos, range, ply)
 	local out = {}
 	for _, v in ipairs(player.GetAll()) do
-		if v ~= ply and v:Alive() and not InPill(v) and v:GetPos():Distance(pos) < range then
+		if Eligible(v, ply) and v:GetPos():Distance(pos) < range then
 			out[#out + 1] = v
-		end
-	end
-	if withNPC then
-		for _, v in ipairs(ents.FindInSphere(pos, range)) do
-			if (v:IsNPC() or v:IsNextBot()) and v:Health() > 0 then
-				out[#out + 1] = v
-			end
 		end
 	end
 	return out
 end
 
 -- КРИК (ПКМ, кекс): звон в ушах + тряска и размытие (tjoc_scream) и замедление тем, кто слышит в прямой видимости
-local SCREAM_CD = 25
 local function CakeScream(ply, ent)
-	if (ent.tjdAbilT or 0) > CurTime() then return end
-	ent.tjdAbilT = CurTime() + SCREAM_CD
-	Ability(ply, 2, "RMB", SCREAM_CD)
 	ent:PillAnim("special",true)
 	ent:EmitSound("Team-X/TJOC/PhantasGlitchOutScream.mp3", 115, 140, 1, CHAN_VOICE)
 	util.ScreenShake(ply:GetPos(), 6, 30, 1.5, 700)
@@ -315,18 +236,14 @@ local function CakeScream(ply, ent)
 			net.Start("tjoc_scream")
 			net.Send(v)
 			v:SetDSP(35, false) -- штатный звон в ушах (как после взрыва)
-			SlowMul(v, "tjdscream", 0.5, 6)
+			SherlockHNS.ApplyEffect(v, "tjoc_slow", 6, ply)
 		end
 	end
 end
 
--- РЫВОК: прыжок вперёд по взгляду (ПКМ, или ПРОБЕЛ при c.dashJump), перезарядка DASH_CD
-local DASH_CD = 3
--- mv: зов из moveMod (ПРОБЕЛ) - скорость через CMoveData, иначе ply:SetVelocity (ПКМ)
-local function Dash(ply, ent, kill, mv)
-	if (ent.tjdDashT or 0) > CurTime() or not ply:IsOnGround() or Stunned(ent) then return end
-	ent.tjdDashT = CurTime() + DASH_CD
-	if ent.formTable.tjdDashKey then Ability(ply, 3, ent.formTable.tjdDashKey, DASH_CD) end
+-- РЫВОК: прыжок вперёд по взгляду. Retorna false se não der (não gasta recarga)
+local function Dash(ply, ent, kill)
+	if not ply:IsOnGround() or Stunned(ent) then return false end
 	if not ent:PillSound("dash") then ent:PillSound("special") end -- свой звук рывка (Phant Foxy: крик)
 	local step = ent.formTable.tjdStep and ent.formTable.tjdStep.run
 	if step then ply:EmitSound(step) end -- толчок
@@ -338,12 +255,7 @@ local function Dash(ply, ent, kill, mv)
 	dir.z = 0
 	dir:Normalize()
 	local push = dir*750 + Vector(0,0,260)
-	if mv then
-		ply:SetGroundEntity(NULL) -- прыжка движка больше нет (IN_JUMP снят в moveMod): без этого трение на земле обнулило бы подброс
-		mv:SetVelocity(mv:GetVelocity() + push)
-	else
-		ply:SetVelocity(push)
-	end
+	ply:SetVelocity(push)
 	if kill then ent.tjdDashKill = CurTime() + 0.9; ent.tjdDashDir = dir end
 	if step then
 		timer.Simple(0.6, function() -- приземление
@@ -355,14 +267,12 @@ end
 -- ОГЛУШЕНИЕ (Ignited Foxy, ПРОБЕЛ: c.shakeJump, иначе ПКМ): тряска из офиса (g_foxy_office_shake), Фокси стоит на месте всю анимацию;
 -- в её конце - удар: всех впереди (по марионетке) в прямой видимости оглушает - звон, вспышка, тряска, почти стоят.
 -- Рык (shake + shakehit) и удар - в момент, когда Фокси резко вскидывает голову: кадры 137-139 из 158 (SHAKE_HIT доли длины)
-local SHAKE_CD, SHAKE_RANGE, SHAKE_TIME, SHAKE_SLOW, SHAKE_HIT = 20, 600, 3, 0.1, 0.865
+local SHAKE_RANGE, SHAKE_TIME, SHAKE_HIT = 600, 3, 0.865
 local function FoxyShake(ply, ent)
-	if (ent.tjdAbilT or 0) > CurTime() or not ply:IsOnGround() then return end
+	if Stunned(ent) or not ply:IsOnGround() then return false end
 	local puppet = ent:GetPuppet()
 	local sid = IsValid(puppet) and puppet:LookupSequence(ent.formTable.anims.default.stun or "") or -1
 	local dur = sid >= 0 and puppet:SequenceDuration(sid) or 5.3
-	ent.tjdAbilT = CurTime() + dur + SHAKE_CD
-	Ability(ply, 2, ent.formTable.tjdShakeJump and "SPACE" or "RMB", dur + SHAKE_CD)
 	ent:SetNW2Float("tjdStun", CurTime() + dur)
 	ent.tjdRamp = 0
 	ent:PillAnim("stun",true)
@@ -385,7 +295,7 @@ local function FoxyShake(ply, ent)
 					v:ScreenFade(SCREENFADE.IN, Color(255, 255, 255, 120), 0.8, 0.1)
 					v:ViewPunch(Angle(-14, math.random(-10, 10), math.random(-6, 6)))
 					util.ScreenShake(v:WorldSpaceCenter(), 12, 30, SHAKE_TIME, 64)
-					SlowMul(v, "tjdfoxyshake", SHAKE_SLOW, SHAKE_TIME)
+					SherlockHNS.ApplyEffect(v, "tjoc_daze", SHAKE_TIME, ply)
 				end
 			end
 		end
@@ -395,12 +305,11 @@ end
 -- ЧИКА (G): из пасти вырывается кекс (анимация Burst, 2.2 с), пустой костюм остаётся лежать, игрок становится кексом
 local CAKE_MODEL = "models/fnafxrework/tjd_cupcake.mdl"
 local function ChicaBurst(ply, ent)
-	if ent.tjdBursting or Stunned(ent) or not ply:IsOnGround() then return end
+	if ent.tjdBursting or Stunned(ent) or not ply:IsOnGround() then return false end
 	ent.tjdBursting = true
 	ent:SetNW2Float("tjdStun", CurTime() + 3)
 	ent:PillAnim("burst",true)
 	ent:EmitSound("Team-X/TJOC/PhantasGlitchOutScream.mp3", 100, 75, 1, CHAN_VOICE)
-	Ability(ply, 2, "G", 2.2)
 	local id = ent:EntIndex()
 	local yaw = Angle(0, ply:EyeAngles().y, 0)
 	local fwd = yaw:Forward()
@@ -467,7 +376,6 @@ local function ChicaBurst(ply, ent)
 		local ne = pk_pills.apply(ply, "TJOC_IgnitedCupcake")
 		if IsValid(ne) then
 			ne.locked = locked
-			ne.tjdBackT = CurTime() + 2 
 		end
 		ply.tjdChicaBody = body
 		ply:SetPos(pos)
@@ -481,16 +389,14 @@ end
 local CHICA_HULL_MIN, CHICA_HULL_MAX = Vector(-16,-16,0), Vector(16,16,72)
 local WAKE_TIME = 1.6 -- WakeUp: 48 кадров
 local function CakeBack(ply, ent)
-	if (ent.tjdBackT or 0) > CurTime() or Stunned(ent) then return end
+	if Stunned(ent) then return false end
 	local body = ply.tjdChicaBody
 	local pos = IsValid(body) and body:GetPos() or ply:GetPos()
 	local tr = util.TraceHull({ start=pos + Vector(0,0,2), endpos=pos + Vector(0,0,2), mins=CHICA_HULL_MIN, maxs=CHICA_HULL_MAX, filter={ ply, ent, ent:GetPuppet(), body }, mask=MASK_PLAYERSOLID })
 	if tr.StartSolid or tr.Hit then
 		ply:PrintMessage(HUD_PRINTCENTER, IsValid(body) and "Тело Чики загорожено" or "Здесь Чике не поместиться")
-		ent.tjdBackT = CurTime() + 0.5
-		return
+		return false
 	end
-	ent.tjdBackT = CurTime() + 2
 	local eye = IsValid(body) and Angle(0, body:GetAngles().y, 0) or ply:EyeAngles()
 	if IsValid(body) then body:Remove() end
 	ply.tjdChicaBody = nil
@@ -509,61 +415,7 @@ local function CakeBack(ply, ent)
 	end)
 end
 
--- ОСЛЕПЛЕНИЕ ФОНАРИКОМ (Freddy, Chica, Inner, Phantasmagoric Freddy): игрок светит фонариком в голову ~0.4 с ->
-local BLIND_RANGE, BLIND_TIME, BLIND_CD = 700, 3.5, 10
-local LEXI_SCREAM = "lexivex/tjoc/freddy_flashscream%d.wav" -- крик из TJOC-аддона GEOZEK/LexiVex, если он подключён
-
-local function BlindScream(ent)
-	local own = ent.formTable.tjdBlindSnd 
-	if own then
-		ent:EmitSound(own, 120, math.random(96,104), 1, CHAN_VOICE)
-		return
-	end
-	if ent.tjdLexi == nil then ent.tjdLexi = file.Exists("sound/" .. string.format(LEXI_SCREAM, 1), "GAME") end
-	local snd = ent.tjdLexi and string.format(LEXI_SCREAM, math.random(1,3)) or ent.formTable.tjdScream
-	ent:EmitSound(snd, 120, math.random(96,104), 1, CHAN_VOICE)
-end
-
-local function Blind(ply, ent)
-	ent.tjdLit = 0
-	ent.tjdBlindCD = CurTime() + BLIND_TIME + (ent.formTable.tjdBlindCDTime or BLIND_CD)
-	ent:SetNW2Float("tjdStun", CurTime() + BLIND_TIME)
-	ent.tjdRamp = 0
-	ent:PillAnim(ent.formTable.anims.default.blind and "blind" or "special", true)
-	BlindScream(ent)
-end
-
-local function Lit(ply, ent)
-	local head = ply:GetPos() + Vector(0,0,(ent.formTable.camera and ent.formTable.camera.offset.z or 64)*0.85)
-	for _, v in ipairs(player.GetAll()) do
-		if v ~= ply and v:Alive() and not InPill(v) and (v:FlashlightIsOn() or v.flenb or v:GetNWBool("TFLFl")) then
-			local d = head - v:EyePos()
-			if d:Length() < BLIND_RANGE and d:GetNormalized():Dot(v:GetAimVector()) > 0.9 then
-				local tr = util.TraceLine({ start=v:EyePos(), endpos=head, filter={ v, ply, ent, ent:GetPuppet() }, mask=MASK_SOLID_BRUSHONLY })
-				if not tr.Hit then return true end
-			end
-		end
-	end
-	return false
-end
-
 if SERVER then
-	local nextThink = 0
-	hook.Add("Think", "TJOC_DemoThink", function()
-		local now = CurTime()
-		if now < nextThink then return end
-		nextThink = now + 0.1
-		for _, ply in ipairs(player.GetAll()) do
-			local ent = pk_pills.getMappedEnt(ply)
-			if IsValid(ent) and ent.formTable and ent.formTable.tjdDemo then
-				if ent.formTable.tjdBlind and not ent.tjdBursting and (ent.tjdBlindCD or 0) < now and ply:Alive() then
-					ent.tjdLit = Lit(ply, ent) and (ent.tjdLit or 0) + 0.1 or 0
-					if ent.tjdLit >= 0.4 then Blind(ply, ent) end
-				end
-			end
-		end
-	end)
-
 	hook.Add("Think", "TJOC_DemoSteps", function()
 		for _, ply in ipairs(player.GetAll()) do
 			local ent = pk_pills.getMappedEnt(ply)
@@ -599,7 +451,10 @@ if SERVER then
 					-- обычный прыжок (~0.65 с, до -200 по z) без приседа, падение с высоты - с ним
 					if (air > 0.75 or v < -350) and (not ent.anim or ent.anim == "fall") then
 						if an.land then ent:PillAnim("land") end
-						SlowMul(ply, "tjocland", 0.4, 1)
+						SetSlow(ply, "land", 0.4)
+						timer.Create("TJOCLand" .. ply:EntIndex(), 1, 1, function()
+							if IsValid(ply) then SetSlow(ply, "land", nil) end
+						end)
 						-- грохот: сильнее и дальше слышно чем выше падали; рядом трясёт экран
 						local k = math.Clamp((-v - 250) / 450, 0, 1)
 						ply:EmitSound("TJOC.Land.Crash", 85 + 10 * k)
@@ -624,7 +479,7 @@ if SERVER then
 					ent.tjdDashKill = nil
 				else
 					local c = ply:WorldSpaceCenter()
-					for _, v in ipairs(Victims(c, DASH_HIT + 40, ply, true)) do
+					for _, v in ipairs(Victims(c, DASH_HIT + 40, ply)) do
 						local to = v:WorldSpaceCenter() - c
 						local flat = Vector(to.x, to.y, 0)
 						if flat:Length() < DASH_HIT and math.abs(to.z) < 72 and (flat:Length() < 24 or flat:GetNormalized():Dot(ent.tjdDashDir) > 0.3) then
@@ -642,19 +497,18 @@ if SERVER then
 		end
 	end)
 
+	-- G (Chica / cupcake): o roteador de pk_pills.bindHNSButtons chama a Abilities API
 	hook.Add("PlayerButtonDown", "TJOC_DemoKeys", function(ply, button)
 		local ent = pk_pills.getMappedEnt(ply)
-		if not IsValid(ent) or not ent.formTable or not ent.formTable.tjdDemo then return end
-		local ab = ent.formTable.tjdAbility
-		if ab == "burst" and button == KEY_G then ChicaBurst(ply, ent) end
-		if ent.formTable.tjdBack and button == KEY_G then CakeBack(ply, ent) end
+		if not SherlockHNS or not IsValid(ent) or not ent.formTable or not ent.formTable.tjdButtons then return end
+		ent.formTable.tjdButtons(ply, ent, button)
 	end)
 
 	hook.Add("KeyPress", "TJOC_DemoJumpSnd", function(ply, key)
 		if key ~= IN_JUMP then return end
 		local ent = pk_pills.getMappedEnt(ply)
 		if not IsValid(ent) or not ent.formTable or not ent.formTable.tjdDemo then return end
-		if ent.formTable.tjdDashJump or ent.formTable.tjdShakeJump then return end -- ПРОБЕЛ занят способностью (moveMod), звука прыжка нет
+		if ent.formTable.tjdShakeJump then return end -- ПРОБЕЛ занят способностью (moveMod), звука прыжка нет
 		if not ent.formTable.sounds or not ent.formTable.sounds.jump then return end
 		if (ent.tjdJumpSndT or 0) > CurTime() or Stunned(ent) then return end
 		ent.tjdJumpSndT = CurTime() + 2.5
@@ -865,7 +719,7 @@ local function StunMove(ent, mv)
 end
 
 local function RampMove(ply,ent,mv)
-	local spd, g = ent.formTable.moveSpeed, ent.formTable.tjdGait
+	local spd, g = pk_pills.getMoveSpeed(ent.formTable, ply), ent.formTable.tjdGait
 	local stun = StunMove(ent, mv)
 	local crouch = ply:Crouching()
 	local cf = ent.formTable.tjdCrouchFade
@@ -885,7 +739,7 @@ local function RampMove(ply,ent,mv)
 	else
 		ent.tjdRamp = math.Approach(ent.tjdRamp or 0, running and 1 or 0, running and dt/(ent.formTable.tjdRampTime or 3.5) or dt*2)
 	end
-	if not ent.plyFrozen then
+	if not ent.plyFrozen and ply:GetNWFloat("hns_cd_until", 0) <= CurTime() then
 		local fast = crouch and spd.ducked > spd.walk
 		local w = fast and spd.ducked or spd.walk
 		if ply:GetWalkSpeed() ~= w then
@@ -1043,11 +897,18 @@ local CROUCH_AIM = { __index=function(t, k)
 	return "aim_pitch"
 end }
 
-local ABIL_KEY = { burst="G", scream="RMB", shake="RMB" } -- буква способности на экране
+-- Abilities API do Sherlock HnS: teclas, recargas e HUD ficam no gamemode
+local function Free(_, ent) return ent ~= nil and not ent.animFreeze end -- a base também ignora teclas com a animação travando
+local function Able(_, ent) return Free(nil, ent) and not Stunned(ent) end
 
--- c: name, printName, model, swep, sounds, moveSpeed, camera, range, health, ramp, rampTime, blind, dash, dashKill (рывок убивает), gait,
---    stillBody, step={walk,run,layer}, ability ("burst"/"scream"), scream (крик ослепления),
---    blindSnd (свой звук ослепления вместо крика), blindCD (перезарядка ослепления, иначе BLIND_CD),
+local function Music()
+	return { id = "tjoc_music", name = "Música", key = IN_RELOAD, order = 3, toggle = true, anyRound = true,
+		OnUse = function(_, ent) if not ent then return false end ent:PillLoopSound("stare") end,
+		OnEnd = function(_, ent) if ent then ent:PillLoopStop("stare") end end }
+end
+
+-- c: name, printName, model, swep, sounds, moveSpeed, camera, range, health, ramp, rampTime, dash, dashKill (рывок убивает), gait,
+--    stillBody, step={walk,run,layer}, ability ("burst"/"scream"/"shake"),
 --    back (G: обратно в этот пилл - кекс Чики),
 local function RegisterDemo(c)
 	local g = c.gait
@@ -1064,7 +925,6 @@ local function RegisterDemo(c)
 				crouch_walk=c.ramp and "CrouchWalk" or nil,
 				special="Special",
 				scare="Jumpscare",
-				blind=(c.blind and c.model ~= "tjd_chica") and "Blind" or nil,
 				dash=c.dash and "Dash" or nil,
 				burst=c.ability == "burst" and "Burst" or nil,
 				wakeup=c.ability == "burst" and "WakeUp" or nil,
@@ -1077,17 +937,14 @@ local function RegisterDemo(c)
 		},
 		moveMod=function(ply,ent,mv,cmd)
 			if c.ramp then RampMove(ply,ent,mv) else StunMove(ent,mv) end
-			-- ПРОБЕЛ - способность (рывок c.dashJump / оглушение c.shakeJump), а не прыжок: IN_JUMP снимаем до движения.
-			-- Иначе движок прыгает даже с jumpPower 0: снимает с земли (Dash/FoxyShake проверяют IsOnGround())
-			-- и шлёт PLAYERANIMEVENT_JUMP -> PillAnim("jump"), что сбивало анимацию оглушения (g_foxy_office_shake)
-			if c.dashJump or c.shakeJump then
+			-- ПРОБЕЛ - тремор (c.shakeJump), а не прыжок: IN_JUMP снимаем до движения.
+			-- Иначе движок прыгает даже с jumpPower 0 и шлёт PillAnim("jump"), что сбивало анимацию оглушения
+			if c.shakeJump then
 				local down = mv:KeyDown(IN_JUMP)
 				local pressed = down and not ent.tjdJumpDown -- KeyPressed тут не годится: снятый IN_JUMP не попадает в OldButtons
 				ent.tjdJumpDown = down
 				mv:SetButtons(bit.band(mv:GetButtons(), bit.bnot(IN_JUMP)))
-				if SERVER and pressed then
-					if c.dashJump then Dash(ply, ent, c.dashKill, mv) elseif not Stunned(ent) then FoxyShake(ply, ent) end
-				end
+				if SERVER and pressed and SherlockHNS then SherlockHNS.Ability.Use(ply, "tjoc_shake") end
 			end
 		end,
 		overrideAngles=CROUCH_NOPITCH[c.model] and function(ply,ent,angs)
@@ -1101,16 +958,8 @@ local function RegisterDemo(c)
 		tjdNoMid=c.noMid,
 		tjdIdleBlend=c.idleBlend,
 		tjdCrouchFade=c.crouchFade,
-		tjdBlind=c.blind,
-		tjdScream=c.scream or "Team-X/TJOC/PhantasGlitchOutScream.mp3",
-		tjdBlindSnd=c.blindSnd,
-		tjdBlindCDTime=c.blindCD,
 		tjdBack=c.back,
-		tjdAbility=c.ability,
-		tjdDashJump=c.dashJump,
 		tjdShakeJump=c.shakeJump,
-		tjdDashKey=c.dashJump and "SPACE" or (c.dash and c.shakeJump) and "RMB" or nil, -- значок рывка на экране
-		tjdDashKill=c.dashKill,
 		moveSpeed=c.moveSpeed or { walk=g.Walk, run=g.Run2, ducked=g.CrouchWalk },
 		muteSteps=true,
 		tjdStep={ walk=c.step.walk, run=c.step.run }, 
@@ -1131,54 +980,46 @@ local function RegisterDemo(c)
 		canAim=function(ply,ent)
 			return ent.active
 		end,
-		attack={
-			mode="trigger",
-			func=function(ply,ent)
-				if c.bite then CakeBite(ply,ent,c.range or 150) return end
-				KillInCone(ply,ent,c.range or 150)
-			end
-		},
-		attack2={
-			mode="trigger",
-			func = function(ply,ent)
-				if Stunned(ent) then return end
-				if c.ability == "scream" then
-					CakeScream(ply,ent)
-					return
-				end
-				if c.ability == "shake" and not c.shakeJump then
-					FoxyShake(ply,ent)
-					return
-				end
-				if c.dash and not c.dashJump then
-					Dash(ply,ent,c.dashKill)
-					return
-				end
-				ent:PillSound("special")
-				ent:PillAnim("special",true)
-			end
-		},
-		noragdoll=true, 
-		reload=function(ply,ent)
-			if !ent.blades then
-				ent:PillLoopSound("stare")
-			else
-				ent:PillLoopStop("stare")
-			end
-			ent.blades=!ent.blades
-		end,
+		noragdoll=true,
 		flashlight=function(ply,ent)
 			ent:PillSound("flash")
 		end,
-		init=function(ply,ent)
-			if not SERVER then return end
-			Ability(ply, 0)
-			if ABIL_KEY[c.ability] then Ability(ply, 2, (c.ability == "shake" and c.shakeJump) and "SPACE" or ABIL_KEY[c.ability], 0) end
-			if c.back then Ability(ply, 3, "G", 2) end
-			if c.dashJump then Ability(ply, 3, "SPACE", 0) end
-			if c.dash and c.shakeJump then Ability(ply, 3, "RMB", 0) end
-		end
 	}
+
+	local second
+	if c.ability == "scream" then
+		second = { name = "Grito", cooldown = 25, OnUse = CakeScream }
+	elseif c.dash then
+		second = { name = "Investida", cooldown = 3, OnUse = function(ply, ent) return Dash(ply, ent, c.dashKill) end }
+	else
+		second = { name = "Especial", OnUse = function(_, ent) ent:PillSound("special") ent:PillAnim("special", true) end }
+	end
+	second.id, second.key, second.order, second.CanUse = "tjoc_attack2", IN_ATTACK2, 2, Able
+
+	t.hnsAbilities = {
+		{ id = "tjoc_attack", name = c.bite and "Morder" or "Atacar", key = IN_ATTACK, order = 1, CanUse = Able,
+			OnUse = function(ply, ent)
+				if c.bite then CakeBite(ply, ent, c.range or 150) else KillInCone(ply, ent, c.range or 150) end
+			end },
+		second,
+		Music(),
+	}
+	if c.shakeJump then
+		-- shortcut: recarga fixa (animação de ~5 s + 20 s); calcular pela animação se ela mudar
+		table.insert(t.hnsAbilities, { id = "tjoc_shake", name = "Tremor", keyLabel = "ESPAÇO", order = 4, cooldown = 25,
+			CanUse = Able, OnUse = FoxyShake })
+	end
+	if c.ability == "burst" or c.back then
+		t.tjdButtons = function(ply, ent, button)
+			if button ~= KEY_G then return end
+			if c.back then return CakeBack(ply, ent) end
+			return ChicaBurst(ply, ent)
+		end
+		pk_pills.bindHNSButtons(t, "tjdButtons", { {
+			id = "tjoc_g", name = c.back and "Voltar a ser Chica" or "Virar cupcake", button = KEY_G, keyLabel = "G",
+			order = 4, initialCooldown = c.back and 2 or 0, CanUse = Able,
+		} })
+	end
 	if c.swep then
 		t.loadout={c.swep}
 		t.viewmodel={ weapon=c.swep }
@@ -1192,11 +1033,9 @@ local STEP_FOXY = { walk="TJOC.Step.Foxy", run="TJOC.Run.Foxy" }
 
 -- тяжёлые (Freddy, Chica, Inner): долгий разгон, огромная выносливость; Bonnie и Foxy: разгон почти сразу, бег быстрее
 RegisterDemo({
-	name="TJOC_IgnitedFreddy", printName="Ignited Freddy", model="tjd_freddy", swep="tjoc_hands_freddy", ramp=true, rampTime=6, blind=true,
-	blindCD=3, 
+	name="TJOC_IgnitedFreddy", printName="Ignited Freddy", model="tjd_freddy", swep="tjoc_hands_freddy", ramp=true, rampTime=6,
 	gait={ Walk=108.6, Run=232.8, Run2=292.1, CrouchWalk=25.3 }, 
 	step=STEP_HEAVY,
-	scream="Team-X/TJOC/PhantasGlitchOutScream.mp3",
 	sounds={
 		loop_stare="Team-X/TJOC/Theme - Bed Room.wav",
 		flash=L("Team-X/TJOC/RoboLaugh#.mp3",3),
@@ -1222,12 +1061,10 @@ RegisterDemo({
 })
 
 RegisterDemo({
-	name="TJOC_IgnitedChica", printName="Ignited Chica", model="tjd_chica", swep="tjoc_hands_chica", ramp=true, rampTime=3, blind=true, ability="burst",
-	blindCD=3,
+	name="TJOC_IgnitedChica", printName="Ignited Chica", model="tjd_chica", swep="tjoc_hands_chica", ramp=true, rampTime=3, ability="burst",
 	gait={ Walk=107.6, Run=242.5, Run2=270.9, CrouchWalk=25.4 }, 
 	crouchFade=0.6, 
 	step=STEP_HEAVY,
-	scream="Team-X/TJOC/PhantasGlitchOutScream.mp3",
 	sounds={
 		loop_stare="Team-X/TJOC/Theme - Basement.wav",
 		flash="Team-X/TJOC/ChicaAlert.wav",
@@ -1256,11 +1093,10 @@ RegisterDemo({
 })
 
 RegisterDemo({
-	name="TJOC_InnerFreddy", printName="Inner Freddy", model="tjd_innerfreddy", swep="tjoc_hands_innerfreddy", ramp=true, rampTime=6, blind=true,
+	name="TJOC_InnerFreddy", printName="Inner Freddy", model="tjd_innerfreddy", swep="tjoc_hands_innerfreddy", ramp=true, rampTime=6,
 	gait={ Walk=49.1, Run=250.7, Run2=305.9, CrouchWalk=74.4 },
 	moveSpeed={ walk=49.1, run=305.9, ducked=74 },
 	step={ walk="TJOC.Step.Inner", run="TJOC.Run.Inner", layer="TJOC.Layer.Inner" },
-	scream="Team-X/TJOC/PhantasGlitchOutScream.mp3",
 	sounds={
 		loop_stare="Team-X/TJOC/Theme - Attic.wav",
 		flash=L("Team-X/TJOC/AnimatronicMoan#.ogg",3),
@@ -1290,10 +1126,9 @@ RegisterDemo({
 
 
 RegisterDemo({
-	name="TJOC_PhantasmagoricFreddy", printName="Phantasmagoric Freddy", model="tjd_freddy", skin="tjd_phfreddy", swep="tjoc_hands_phfreddy", ramp=true, rampTime=6, blind=true,
+	name="TJOC_PhantasmagoricFreddy", printName="Phantasmagoric Freddy", model="tjd_freddy", skin="tjd_phfreddy", swep="tjoc_hands_phfreddy", ramp=true, rampTime=6,
 	gait={ Walk=108.6, Run=232.8, Run2=292.1, CrouchWalk=25.3 },
 	step=STEP_HEAVY,
-	scream="Team-X/TJOC/PhantasGlitchOutScream.mp3",
 	sounds={
 		loop_stare="Team-X/TJOC/Theme - Base.wav",
 		flash="Team-X/TJOC/PhantAlert.mp3",
@@ -1369,35 +1204,21 @@ pk_pills.register("TJOC_IgnitedSpringtrap",{
 	canAim=function(ply,ent)
 		return ent.active
 	end,
-	attack={
-		mode="trigger",
-		func=function(ply,ent)
-			KillInCone(ply,ent,150)
-		end
-	},
-	-- b35: ПКМ - смех от 3 лица (последовательность Laugh) + звук смеха
-	attack2={
-		mode="trigger",
-		func=function(ply,ent)
-			if ent.anim then return end
-			ent:PillSound("flash")
-			ent:PillAnim("laugh",true)
-		end
+	hnsAbilities={
+		{ id="tjoc_attack", name="Atacar", key=IN_ATTACK, order=1, CanUse=Able,
+			OnUse=function(ply,ent) KillInCone(ply,ent,150) end },
+		-- b35: ПКМ - смех от 3 лица (последовательность Laugh) + звук смеха
+		{ id="tjoc_attack2", name="Risada", key=IN_ATTACK2, order=2, CanUse=Free,
+			OnUse=function(_,ent)
+				if ent.anim then return false end
+				ent:PillSound("flash")
+				ent:PillAnim("laugh",true)
+			end },
+		Music(),
 	},
 	noragdoll=true,
-	reload=function(ply,ent)
-		if !ent.blades then
-			ent:PillLoopSound("stare")
-		else
-			ent:PillLoopStop("stare")
-		end
-		ent.blades=!ent.blades
-	end,
 	flashlight=function(ply,ent)
 		ent:PillSound("flash")
-	end,
-	init=function(ply,ent)
-		if SERVER then Ability(ply, 0) end -- способностей нет: только убрать значки прошлого пилла
 	end
 })
 
@@ -1442,13 +1263,6 @@ pk_pills.register("TJOC_ReignitedCreation",{
 		melee="Team-X/TJOC/Jumpscare.mp3",
 		step="none",
 	},
-	attack2={
-		mode="tick",
-		func=function(ply,ent)
-			-- своя копия (lua/autorun/tjoc_surface_climb.lua): работает и без fnafpill_base
-			if TJOC_SurfaceTick then TJOC_SurfaceTick(ply,ent) end
-		end
-	},
 	type="ply",
 	camera={ dist=110, offset=Vector(0,0,96) },
 	duckOffset=60,
@@ -1468,25 +1282,19 @@ pk_pills.register("TJOC_ReignitedCreation",{
 	canAim=function(ply,ent)
 		return ent.active
 	end,
-	attack={
-		mode="trigger",
-		func=function(ply,ent)
-			KillInCone(ply,ent,150)
-		end
+	hnsAbilities={
+		{ id="tjoc_attack", name="Atacar", key=IN_ATTACK, order=1, CanUse=Able,
+			OnUse=function(ply,ent) KillInCone(ply,ent,150) end },
+		-- escalada enquanto o botão fica apertado (tjoc_surface_climb.lua roda a cada tick)
+		{ id="tjoc_climb", name="Escalar (segure)", key=IN_ATTACK2, order=2, toggle=true, tickInterval=0,
+			OnTick=function(ply,ent,ab)
+				if not ent or not ply:KeyDown(IN_ATTACK2) then SherlockHNS.Ability.End(ply, ab.id) return end
+				if TJOC_SurfaceTick then TJOC_SurfaceTick(ply,ent) end
+			end },
+		Music(),
 	},
 	noragdoll=true,
-	reload=function(ply,ent)
-		if !ent.blades then
-			ent:PillLoopSound("stare")
-		else
-			ent:PillLoopStop("stare")
-		end
-		ent.blades=!ent.blades
-	end,
 	flashlight=function(ply,ent)
 		ent:PillSound("flash")
-	end,
-	init=function(ply,ent)
-		if SERVER then Ability(ply, 0) end
 	end
 })
