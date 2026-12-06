@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/Nick/pillarchaserecode/shared/shared_d"
+
+	//"$color2" "[0 0 0]"
+	"$nodecal" "1"
+}

@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Nick/pillarchaserecode/valem/Heart_color"
+
+	"$nocul" "1"
+	"$nodecal" "1"
+
+}

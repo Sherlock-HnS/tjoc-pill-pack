@@ -1,0 +1,32 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Nick/pillarchaserecode/shared/shared_d"
+	"$bumpmap" "models/Nick/pillarchaserecode/agatha/cast_n"
+
+    	"$phong" "1"
+    	"$phongboost"    "0.6"
+    	"$phongexponent" "40"
+    	"$phongfresnelranges"    "[0.1 0.4 0.9]"
+    	"$phongdisablehalflambert"    "1"
+
+	//"$color2" "[0.957 0.804 0.416]"
+
+    	"$detail " "models/Nick/pillarchaserecode/agatha/cast_d"
+    	"$detailscale" "1"
+    	"$detailblendfactor" "5"
+    	"$detailblendmode" "4"
+
+    	"$envmap" "env_cubemap"
+    	"$normalmapalphaenvmapmask" "1"
+    	"$envmapfresnel"    "1"
+    	"$envmaptint"        "0.01"
+
+	"$nocul" "1"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "5000"
+	"$rimlightboost" "1.3"
+
+	"$nodecal" "1"
+
+}

@@ -1,0 +1,26 @@
+"VertexlitGeneric"
+{
+    "$basetexture" "models/nick/pillarchaserecode/stricken/rock/RockMat_D"
+    "$bumpmap" "models/nick/pillarchaserecode/stricken/rock/RockMat_N"
+
+"$surfaceprop" "cloth"
+"$alpha" "1.0"
+"$translucent" "0"
+"$additive" "0"
+"$nocull" "0"
+
+"$phong" "1"
+"$phongboost" "0.1"
+"$phongexponent" "5"
+"$phongfresnelranges" "[0.0 0.2 0.4]"
+"$halflambert" "1"
+"$ambientocclusion" "1"
+
+"$basemapalphaphongmask" "0"
+"$specular" "0"
+"$specalbedotint" "0"
+"$specularcolor" "[0 0 0]"
+
+"$selfillum" "0"
+"$allowalphatocoverage" "1"
+}

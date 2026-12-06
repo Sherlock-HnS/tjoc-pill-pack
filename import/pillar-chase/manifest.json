@@ -1,0 +1,2600 @@
+{
+ "gma_title": "[PILL PACK] Pillar Chase Pills v0.4",
+ "gma_description": "{\"title\":\"[PILL PACK] Pillar Chase Pills v0.4\",\"type\":\"npc\",\"tags\":[\"realism\",\"movie\",\"scenic\"],\"ignore\":[\"ogg\"]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/agatha_pillarchase_pill.lua",
+   "size": 140366,
+   "sha256": "64a1dcf0a2c9cb7b7d66a61ef70f46202dc2914508739ec1293ddbc1b6013f8e"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/aooni_pillarchase_pill.lua",
+   "size": 99862,
+   "sha256": "c838633fd1deb92934bdedf251794a170aad8ddd538b933b2dd14ddf4bf2ee72"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/base_pillarchase_pill.lua",
+   "size": 661,
+   "sha256": "e4c0cd275281b5dc499683e755af27472fd58b41467de965e30b2fcbbe490002"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/fogborn_pillarchase_pill.lua",
+   "size": 102554,
+   "sha256": "4ec74089fab79fe3273b3a54d59a62d9191cdcdc1ff6549d9c8bb006dd75963a"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/mx_pillarchase_pill.lua",
+   "size": 125113,
+   "sha256": "adde65d1f842e54eee9263ae4aff75780d9cfff0c693bc4e116cfe4b7fdc5a70"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/palpercy_pillarchase_pill.lua",
+   "size": 115886,
+   "sha256": "c2b5843a036570a4611eff8e4fa9f89459d9fea570948a98f3d5fd315eec144f"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/rosemary_pillarchase_pill.lua",
+   "size": 100171,
+   "sha256": "a3773c431396c92e13a5dd1395d21516409d22c9eae516909918e298a9239c5e"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/stricken_pillarchase_pill.lua",
+   "size": 116598,
+   "sha256": "652bd426e8140c0f247ef8e2910a81a3c06bdb4aa80ca1ffdad1e794ca932cc5"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/suitmations_pillarchase_pill.lua",
+   "size": 104689,
+   "sha256": "af4fd5813046d5dfd92b5ffe5d74e6710945a819347264f3595b31e4477e0931"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_killerpills/valem_pillarchase_pill.lua",
+   "size": 132318,
+   "sha256": "8fa80a1f0ccf302f634dd72e83d718a312b5f3d6e44e08d68565d117c9a3cda4"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_minionspills/aooni_pillarchase_pill.lua",
+   "size": 37026,
+   "sha256": "1c2bb512882a4a0521e9f5d4e8038fe4ac7fb3255a4c32043e36cc9b1da05012"
+  },
+  {
+   "path": "lua/autorun/include/pillarchase_minionspills/palpercy_pillarchase_pill.lua",
+   "size": 59172,
+   "sha256": "a41936dfb2e42a07b493989e75da5c534db5b3dd148dd4d0020683e746117ee2"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/agatha_settings_pillarchase.lua",
+   "size": 26255,
+   "sha256": "d03630644408b74c9193502a4d4312f62add289e3e0511a6b02ff786a62f8a42"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/aooni_settings_pillarchase.lua",
+   "size": 27808,
+   "sha256": "00d9353a12633233495a32557093411b1bc66d9e13c5f321681e06acef341387"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/base_settings_pillarchase.lua",
+   "size": 2714,
+   "sha256": "b7264fc3138c0ea510defb2a3b3d91917f666b998010720f7f57e1c553383c99"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/fogborn_settings_pillarchase.lua",
+   "size": 24497,
+   "sha256": "57aa848d3a9c3ef81873d5548fbcc58db0e8a66a134d92c4a6ab40e7e6cb8c35"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/mx_settings_pillarchase.lua",
+   "size": 21243,
+   "sha256": "af076d9bd0428663391c74ce634ff511a2b98c2df530381a7250d1c6af71ab92"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/palpercy_settings_pillarchase.lua",
+   "size": 37216,
+   "sha256": "f9c9aa0fc231c712d88d7a9034d4d7382f30d5aa2b322e96f0eee29b9d7f89cd"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/rosemary_settings_pillarchase.lua",
+   "size": 21729,
+   "sha256": "c83507bb509257ce4e70ffa0d6020aad53c058a21dde8b322ee86b082b54a9b3"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/stricken_settings_pillarchase.lua",
+   "size": 29597,
+   "sha256": "f1bae69d9d2cb7db4f639e84982cf01efd2105070396128d41d58b545a20c449"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/suitmations_settings_pillarchase.lua",
+   "size": 25303,
+   "sha256": "1ebd7bedfded2239b5deb7698a7b112cc3882c927f2a113815d924f3b0866345"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/timer_settings_pillarchase.lua",
+   "size": 23791,
+   "sha256": "78299fcee17dcc5ff1045dbb134b2252e2321f1a5367f6b64dc526d66a199563"
+  },
+  {
+   "path": "lua/autorun/pc2rpill_basecode/valem_settings_pillarchase.lua",
+   "size": 27588,
+   "sha256": "ce3a1030d58ca82437583c9d115e2c9f0b6161682f741d6ca13d143eed9f84e2"
+  },
+  {
+   "path": "lua/autorun/pillarchase2recodepill.lua",
+   "size": 27066,
+   "sha256": "718818b4ea793ad77fbf455ea51a268d0d8b67b33aa8df9295d5407b53d4b84e"
+  },
+  {
+   "path": "lua/effects/agatha_effects_pcr.lua",
+   "size": 2412,
+   "sha256": "8b3f4a78267d398a5f696d2b4f0215428cebfb4c02241ac4350e3cef0ff04233"
+  },
+  {
+   "path": "lua/effects/aooni_effects_pcr.lua",
+   "size": 11937,
+   "sha256": "198c65f82c5584912f6d9df0b65dc0d1fe29924924201dcfcb68778fa5264ac5"
+  },
+  {
+   "path": "lua/effects/fogborn_effects_pcr.lua",
+   "size": 33267,
+   "sha256": "7594444637701eb3200e61270d3a0a89c300d22b4453d0a5cb01efb50be5ccb6"
+  },
+  {
+   "path": "lua/effects/palpercy_effects_pcr.lua",
+   "size": 10336,
+   "sha256": "72ca45288c63d925cbe81494822fad2e2ff93a4615fb8b8031621490388e4666"
+  },
+  {
+   "path": "lua/effects/rosemary_effects_pcr.lua",
+   "size": 29398,
+   "sha256": "a778d951cd11cd778a20317d35cb56179ab6fe4961aae0a0fee4c130d2aa06a4"
+  },
+  {
+   "path": "lua/effects/stricken_effects_pcr.lua",
+   "size": 28360,
+   "sha256": "9b17a1ace2223b5f9a72ad609e5d55e4fbea7dd8a97c7ee918f984b1fad389d6"
+  },
+  {
+   "path": "lua/effects/suitmations_effects_pcr.lua",
+   "size": 37263,
+   "sha256": "5a44129df5e607aab828545038c826c4b72c4ce3d5d58b69aa7ba55aaa94fe50"
+  },
+  {
+   "path": "lua/effects/valem_effects_pcr.lua",
+   "size": 20644,
+   "sha256": "d0f5d60211469ccbed1b89624f784d2b08d896bb6f17604952150373494d1a11"
+  },
+  {
+   "path": "lua/entities/pcr_aooni_brutestrength_entity.lua",
+   "size": 10843,
+   "sha256": "751f72a0e2fcd95046f603dc4a30cc7ec1805a95af3de7f872c18563eac694c9"
+  },
+  {
+   "path": "lua/entities/pcr_aooni_grasshopper.lua",
+   "size": 689,
+   "sha256": "58aa78cd89565a81df857d70e5c00b053f32fbd9a2c99b24d2dd077179329c90"
+  },
+  {
+   "path": "lua/entities/pcr_boulder_projectile_stricken.lua",
+   "size": 9056,
+   "sha256": "9376ae5578ac5b88e3926497357890670164812e233ede78e3318906f82cd39d"
+  },
+  {
+   "path": "lua/entities/pcr_boulder_stricken.lua",
+   "size": 1371,
+   "sha256": "803b25f66d44805356bfc9f64620b8e7fa299f4d62559275cb00c7ad1323f166"
+  },
+  {
+   "path": "lua/entities/pcr_brutum_wall.lua",
+   "size": 10211,
+   "sha256": "3ef251b6410580759e82a34a58be3574754cea292728560b5c7ed988d1e8e221"
+  },
+  {
+   "path": "lua/entities/pcr_custard_stricken.lua",
+   "size": 10080,
+   "sha256": "a5d8d80568d45043051a89261b9265f5ce63a11259ee0e64a98fdfdeccb5a909"
+  },
+  {
+   "path": "lua/entities/pcr_palpercy_trap.lua",
+   "size": 12386,
+   "sha256": "048c84e09cb9facf121e2a35cd14474e95560e9654dba959cabb7f779f6a3873"
+  },
+  {
+   "path": "lua/entities/pcr_rosemary_screechentity.lua",
+   "size": 5080,
+   "sha256": "30dd0e8cf05227dcd753814842249983cd0ce1be2f029636577e3f799f4346e8"
+  },
+  {
+   "path": "lua/entities/pcr_stricken_screechentity.lua",
+   "size": 7265,
+   "sha256": "51d2bc232c58097f4c39ee28ec5ad639096d7e633eacba0bcc19d6958dff22dc"
+  },
+  {
+   "path": "lua/entities/pcr_suitmations_fire.lua",
+   "size": 15906,
+   "sha256": "63eb1f663395facd7f65d8936ae715e19975d728032f3c0137628ef2817923ef"
+  },
+  {
+   "path": "lua/entities/pcr_valem_clones.lua",
+   "size": 5009,
+   "sha256": "60b4541d4007988611564f554bd0a283c162419927478268780084925b4ab83a"
+  },
+  {
+   "path": "lua/entities/pcr_valem_warps.lua",
+   "size": 7362,
+   "sha256": "ae61607463aa18636139aede4c05f287be5197e56ab846665dd58654ecacb5a6"
+  },
+  {
+   "path": "lua/weapons/pcr_palpercy_toy.lua",
+   "size": 10598,
+   "sha256": "3ef36a667cb1a269d242244fc02e77f6623b87de10ba1a94f003536eea8f40b6"
+  },
+  {
+   "path": "materials/icons/pillarchase/agatha_foundyou.png",
+   "size": 75806,
+   "sha256": "a8a133148bbc6246523e4fee7dde038e5599577a2b978addde491975e79547a9"
+  },
+  {
+   "path": "materials/icons/pillarchase/agatha_tagyourit.png",
+   "size": 63967,
+   "sha256": "b3f97a56c58b5c98f858001f546b9627bb24c3143f4ca16e7b5156d35dc80a1f"
+  },
+  {
+   "path": "materials/icons/pillarchase/brutestrength_png.png",
+   "size": 60421,
+   "sha256": "9712bf8218d3de58ae94fcee4449c358f2651e1c32db0fd0ff6dbffbd24484d9"
+  },
+  {
+   "path": "materials/icons/pillarchase/charging demise.png",
+   "size": 161978,
+   "sha256": "d78fe1d9eb3e977160d1bcf86b8cd80c09208a523d5622982aa535ab7c30ac3b"
+  },
+  {
+   "path": "materials/icons/pillarchase/childishrage.png",
+   "size": 85261,
+   "sha256": "c9ade751a7f5ec806362dbe400a93ca26266bb746b3cba656b53212f8bd74ebb"
+  },
+  {
+   "path": "materials/icons/pillarchase/crumbling route.png",
+   "size": 169190,
+   "sha256": "ad79cca288d35ba64d5f2f12317c2ccb072575e127e4299c76bdb7dd0cd6b8a1"
+  },
+  {
+   "path": "materials/icons/pillarchase/custardicon.png",
+   "size": 88216,
+   "sha256": "cd58d647bc4b04ac2e13775a9fcd915b5b3b6f91c73c189dd62512a1c7bbefdb"
+  },
+  {
+   "path": "materials/icons/pillarchase/demonicessence.png",
+   "size": 9002,
+   "sha256": "aca9247a16c4c8f9688113252483f175994f735d04f78bf7e6c90ec86ffe4f3b"
+  },
+  {
+   "path": "materials/icons/pillarchase/demonicshriek.png",
+   "size": 14622,
+   "sha256": "825ada8b6468d4a8edf05997061f0d128b4084fa80a9ffe25ab692364b3083ef"
+  },
+  {
+   "path": "materials/icons/pillarchase/demonicwarpvalemabilityicon.png",
+   "size": 18075,
+   "sha256": "2d36b5af5f845950065e2af27d4d6a285dbb91efc59779f0606822db8ea1e21b"
+  },
+  {
+   "path": "materials/icons/pillarchase/executionicon.png",
+   "size": 12227,
+   "sha256": "f106c4c49495f2ef248010cd9a465a07489343f0743c0b744d2ec242709426eb"
+  },
+  {
+   "path": "materials/icons/pillarchase/goliathan leap.png",
+   "size": 172956,
+   "sha256": "456d965d42739fcd470c9d3c68012261f80cd1ff3d1880fc56e204f2f14f034e"
+  },
+  {
+   "path": "materials/icons/pillarchase/graffiti-stencil-frames-set-paint-splash-grunge-texture-borders-in-black-and-white-flat-style-vector.png",
+   "size": 434891,
+   "sha256": "4359d6045da031ef248f7f3c19268906ee1f08b03dd5951e0cf1352aa11eefe5"
+  },
+  {
+   "path": "materials/icons/pillarchase/grasshoper_png.png",
+   "size": 39317,
+   "sha256": "b2a1dd1eccc9175b4e29f420ad65742c8910f38372128df239360aaed379892d"
+  },
+  {
+   "path": "materials/icons/pillarchase/newerbarversion.png",
+   "size": 98314,
+   "sha256": "55bab4cfb1620560a2a6bd1a63937a11e18651122d5d7ef4f55421b941efb570"
+  },
+  {
+   "path": "materials/icons/pillarchase/newerbarversionverical.png",
+   "size": 90695,
+   "sha256": "b9ea838aea62eddcf1436faeb420962bdd346bc78639e7382939f2e30c163539"
+  },
+  {
+   "path": "materials/icons/pillarchase/onivision_png.png",
+   "size": 46573,
+   "sha256": "e652f0d34b5f06c150888fa446fb85357fbc61636fafd787e2c3615ddff06bc3"
+  },
+  {
+   "path": "materials/icons/pillarchase/palpercyicon.png",
+   "size": 109648,
+   "sha256": "7e54728ef7dd8de4b27fe835e914afad9d0a0a50d801762a35968fed06cbd1d0"
+  },
+  {
+   "path": "materials/icons/pillarchase/palpercytogetherforever.png",
+   "size": 184699,
+   "sha256": "4cab8412a9bf7c1c9279ce602d196fe9f05be665e6e1119471101f2db18a09e4"
+  },
+  {
+   "path": "materials/icons/pillarchase/palpercyturbotime.png",
+   "size": 191258,
+   "sha256": "a526809b9aa4589140bef137edd727439f294db7e2b3d3af82c978bc01e37ac9"
+  },
+  {
+   "path": "materials/icons/pillarchase/palpercywireterror.png",
+   "size": 197482,
+   "sha256": "da9f5ae927fd91f426287f40ed8febaf20812e6b62e92bb167c6ccb3459b8502"
+  },
+  {
+   "path": "materials/icons/pillarchase/paralyzinggaze.png",
+   "size": 10721,
+   "sha256": "072fa7af6c0acf6548a2b3e6ca8e18c086df769bfcec10b01fbace58e33a481a"
+  },
+  {
+   "path": "materials/icons/pillarchase/pillarchase_icondisplay.png",
+   "size": 165516,
+   "sha256": "86d0dd23386a2e09a10d22b2fa16f2e1b5b83c9ccba6fa56981cf2b1d084c8f6"
+  },
+  {
+   "path": "materials/icons/pillarchase/pillarchase_squareicon.png",
+   "size": 932173,
+   "sha256": "a53961e742e94fb13e700c4fd953feb607bba6160404c1d36d3b54ef80e0cfd6"
+  },
+  {
+   "path": "materials/icons/pillarchase/raging leap.png",
+   "size": 14592,
+   "sha256": "e6f90e5f0d1b2411ab7956f453aabbce820c4e9568ae59606dbee69470749b01"
+  },
+  {
+   "path": "materials/icons/pillarchase/rubble toss.png",
+   "size": 12217,
+   "sha256": "42de869de9b950b2776a398c19f3f068964dba0972bf836daa3518073f4e7842"
+  },
+  {
+   "path": "materials/icons/pillarchase/shapeshiftabilityicon.png",
+   "size": 110593,
+   "sha256": "d2c28c3673bc05c3edc09560b2674696ad399b16ea337934e344387155ca7d2f"
+  },
+  {
+   "path": "materials/icons/pillarchase/shriekicon.png",
+   "size": 115941,
+   "sha256": "e4cbd5478f5fd1d6af0768db896e517de7819ebe2f5b112f3265330569fe571f"
+  },
+  {
+   "path": "materials/icons/pillarchase/soft_glow_arc.png",
+   "size": 22532,
+   "sha256": "e45ad6dfe412505c3ba99fe99d9015ae136141bc9e4670270c3ebfee36209f9a"
+  },
+  {
+   "path": "materials/icons/pillarchase/soultraversal.png",
+   "size": 12709,
+   "sha256": "9565cd5ba20f57fc37743bffc702f56eb5dd7948435b78e75596d9b9c42192c0"
+  },
+  {
+   "path": "materials/icons/pillarchase/stalking.png",
+   "size": 13972,
+   "sha256": "185ba3287a80ab0adc4d6ecf04eaf12944ecc1023367eec737d664ccef1f74cd"
+  },
+  {
+   "path": "materials/icons/pillarchase/staticbiosos.png",
+   "size": 10500,
+   "sha256": "0ed94fc2e793620c4017edc759212f6b256a7f9e1c38034c42136a0bc5e0c9a9"
+  },
+  {
+   "path": "materials/icons/pillarchase/stricken_shockwave.vmt",
+   "size": 155,
+   "sha256": "a0119c015e9beeaf0d0cd6a4b23f092f7adcfa96ee4438220280897c12d29091"
+  },
+  {
+   "path": "materials/icons/pillarchase/suitation_shockwave_in.png",
+   "size": 24872,
+   "sha256": "f673a0505617c27b50977aeb93d5022bc98004d84dab31b2f5622f76484e62ce"
+  },
+  {
+   "path": "materials/icons/pillarchase/suitmations_deitysslumber.png",
+   "size": 32550,
+   "sha256": "0bef51bfb26964e2c8dca72c2db6f5fde9d22b7a554a759408f1ad4f6b997783"
+  },
+  {
+   "path": "materials/icons/pillarchase/suitmations_divineflare.png",
+   "size": 10311,
+   "sha256": "26a5a146b2bdab493cb83235eeed202cf9034e2eae8ed1348fe949d899e380a6"
+  },
+  {
+   "path": "materials/icons/pillarchase/suitmations_persecution.png",
+   "size": 26058,
+   "sha256": "c7b2fc180da734690a4a1ed1ce5b3c1f23050e7474692cb94ae8948eb87e7c64"
+  },
+  {
+   "path": "materials/icons/pillarchase/trickeryicon.png",
+   "size": 9010,
+   "sha256": "9c771593c701cb0b10d75b37b14f7544bfe5ec859b418b21ae1950e03b403ec8"
+  },
+  {
+   "path": "materials/icons/pillarchase/truthbindicon.png",
+   "size": 10100,
+   "sha256": "1cbf8d229bf1993f8fe3c45c0f8f282c9d5fd25264080ae5f693aa9ee4aa4bb6"
+  },
+  {
+   "path": "materials/icons/pillarchase/valem_truthbind_trail.vmt",
+   "size": 134,
+   "sha256": "1428bd4eb832f05b0a07ac310d82ed557f5806534022eea77b1b1c38f9add506"
+  },
+  {
+   "path": "materials/icons/pillarchase/valem_truthbind_trail.vtf",
+   "size": 1398352,
+   "sha256": "62bc663251f60c932c89e1ababf3b30037c488a4ad44a267e0e5211321aaaea5"
+  },
+  {
+   "path": "materials/icons/pillarchase/valem_truthbind_trail2.vmt",
+   "size": 135,
+   "sha256": "1ecdfc5e6a572d245c2f7aa6bc461166442f9107983448e72eabb081fbb75399"
+  },
+  {
+   "path": "materials/icons/pillarchase/valem_truthbind_trail2.vtf",
+   "size": 22096,
+   "sha256": "03e8d8d8cf2dad8d3c7b9d3501b5d0f8375d19fe0724f234e0dfd3edb29fe8dc"
+  },
+  {
+   "path": "materials/icons/pillarchase/vignete.png",
+   "size": 251526,
+   "sha256": "1f64df49aa8246e8205e53ddd150370819753bd75096b9cf3dfda4f456e70e35"
+  },
+  {
+   "path": "materials/icons/pillarchase/white_arc_transparent.png",
+   "size": 14882,
+   "sha256": "a749bda0aeb83aeec1be397316246842cf963f696b073d5494ea6a1a380c3908"
+  },
+  {
+   "path": "materials/icons/pillarchase_recode_icon.png",
+   "size": 191467,
+   "sha256": "2bf80bcb0af2fa36dbe3696312ca8a89b918ca44f1fef728b2a9f6e41bd5393c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agatha_skin.vmt",
+   "size": 759,
+   "sha256": "b115d0383f9a578e570c379f643507a1a8be0ca8834ca4d8fb354d223a917bc8"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_black.vmt",
+   "size": 704,
+   "sha256": "2d851bc8854cebc7059ab796764ea871ae88e8e0356238ed58dedc80891d9b61"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_black_d.vtf",
+   "size": 5592656,
+   "sha256": "8f9c6021eb75a3ba9a738ec5a2d4b04b9b3e4dfb63d25a9ba4f90ca218661d22"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_black_n.vtf",
+   "size": 5592656,
+   "sha256": "691db1e93a2f6758228e39ed8d42273580905436e258d9ee930d5db4e8427269"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_white.vmt",
+   "size": 698,
+   "sha256": "3d4da772748ea46f2bd597e07a6c763a23c8f6c0f5fdffda1b4ab00262642d04"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_white_d.vtf",
+   "size": 5592656,
+   "sha256": "c8419c08ba6f6d60c85984f9b9d311d9660411ad33f1df7a7653f8ff792c4f65"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathadress_white_n.vtf",
+   "size": 5592656,
+   "sha256": "89301cd17f0e23dffcab5cae018a6f91a646bb4fadd1c845f1fcdfdf100d926a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathaskin_d.vtf",
+   "size": 5592656,
+   "sha256": "152017f29c14524d543f415668f0e9684155e5a858c437902ce3050750bffb09"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/agathaskin_n.vtf",
+   "size": 5592656,
+   "sha256": "6ac66d9f6ebf4ff62a6dff001173cda864f937e9da679ba32eac43d45a92794e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/cast.vmt",
+   "size": 747,
+   "sha256": "304183169a36cfd1a7fcd88cf383d721e067cd07b1d1a6120bf2de0def11d5ca"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/cast_d.vtf",
+   "size": 5592656,
+   "sha256": "64a04fdf3b7f4b1f403f507775c080010f686f2d7bf352e0e57675855af881f6"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/cast_n.vtf",
+   "size": 5592656,
+   "sha256": "de0f49a44d26fd72b8aabda48085fa6d30f6d6763644ba18fe5ab9320fff8218"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/eyes.vmt",
+   "size": 128,
+   "sha256": "d3a4e5978858fec51f7a006755e2dba9a51211acf3a13a54a1544b50c75a54d4"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/hair.vmt",
+   "size": 778,
+   "sha256": "b20169bfe315257dd93d26f34cbdf2655b0a05cbd150a6ecb880c971bfc8e5bb"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/hair_d.vtf",
+   "size": 5592656,
+   "sha256": "d723469484b45024987392b0e0c9eea40e90a11fa1257f200a1de50a4610b91b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/hair_n.vtf",
+   "size": 2796440,
+   "sha256": "da27087d5806dd9c1e88dcae06cf96c4a01d70bbfefb83875c4719f8ada8f47a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/teeth.vmt",
+   "size": 688,
+   "sha256": "5fa7bc0e062b61931f83e2b4ea3b0a8e69e680990d2290d83a908d7c67895030"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/teeth_d.vtf",
+   "size": 5592656,
+   "sha256": "8b0c0c22f0f2890a7a066a36d60c3518261640e1aa300113e9186535559c33e3"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/agatha/teeth_n.vtf",
+   "size": 5592656,
+   "sha256": "843dddd8b46b2fab1c5e1c58d665c82f6e8460a7ff84fd12826d3c129dd40579"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/aooni_body.vmt",
+   "size": 723,
+   "sha256": "e4bc377b34fd6029ce791a151b98929e1536f0ce3dff97c1befe314d40e2b706"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/aooni_body_d.vtf",
+   "size": 5592656,
+   "sha256": "4b3dc0dc7d04e1e8de326da28bcd390f2f9b1ef8942fbd47813903e3c2dc5976"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/aooni_body_n.vtf",
+   "size": 5592656,
+   "sha256": "5ee67bfebc109333f6812a578fb2f4042e8b11b50ac649a63e27ac94a0d63d50"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/aoonieyes.vmt",
+   "size": 91,
+   "sha256": "779035f4f24541b6574ea52d00996fc46b724a6c7318f239bc19ba8adc71183f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/aoonieyes.vtf",
+   "size": 1398352,
+   "sha256": "1260e66bfa2d423e637c4dc55cdb68bdf402f0efc2ac45daf76c94ba50e05e08"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/grasshopper/grasshopper.vmt",
+   "size": 139,
+   "sha256": "bbaf1ad47f8ca7181d89921fdf426db172aa0ec70b3e6fa82fb2a900643ed874"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/grasshopper/grasshopper.vtf",
+   "size": 1398352,
+   "sha256": "d76b1480288282fcf5257485d05a37a029a027adc376b6c1ea2ab04fc3b3a6cb"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/aooni/teeth.vmt",
+   "size": 91,
+   "sha256": "4d850519afea9eb70fe53c98811b0cf0e4d03c4c794dd31fb013e4735e1d7588"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/blackglow.vmt",
+   "size": 85,
+   "sha256": "a90a273ba70644a3f7e188249eba5f1cba8e7e7db6781f1c965353db99d8167d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogborn_body.vmt",
+   "size": 660,
+   "sha256": "434e317d79d1cd99baf7ef5b16c8ea8cb4586a8bc024b3f617ab38806f3fb9f5"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogborn_body_d.vtf",
+   "size": 5592656,
+   "sha256": "7be8bcb7033baf7e0d139e7513296e308a9e32d80e6502cc4019cda607f9350d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogborn_body_n.vtf",
+   "size": 5592656,
+   "sha256": "972f0be1909c9d735af5c8624d249265bbe25175e28bd487d4de59441e91075a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornclaws.vmt",
+   "size": 719,
+   "sha256": "f4d4eba89a9745af8cfa14a4abcca07cb7f5f6a67199a85d744dcbb594449787"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornclaws_n.vtf",
+   "size": 5592656,
+   "sha256": "04e3d7ef305eb7ccb308a49186bed8056150652f9bce0272ebb967bfe8e146d0"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornfinns.vmt",
+   "size": 733,
+   "sha256": "4d2e8e81c0d717f5541861d71f51d4d181ce1e49ffc741c02fb7348ba9188207"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornfinns_d.vtf",
+   "size": 5592656,
+   "sha256": "2baf6ce48f9a1e3b27351673ab96f7cc11e540c9f48664248068cabcf91c6f2c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornfinns_n.vtf",
+   "size": 5592656,
+   "sha256": "e4348ea76fc13ddd7e1f65bda232b52b4407000fddba78f06a86c3cee7ccb60b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornspikes.vmt",
+   "size": 719,
+   "sha256": "f4d4eba89a9745af8cfa14a4abcca07cb7f5f6a67199a85d744dcbb594449787"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornspikes_n.vtf",
+   "size": 5592656,
+   "sha256": "736f5cda1df5d630b0995b033d8877c9505b979f0f04d0ff2c80b146a7101df8"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornteeth.vmt",
+   "size": 732,
+   "sha256": "b27b1c5264a83c5cb088b497fa316e9f9e52a43c6ee8fc118f2a0bcc604b3fdd"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornteeth_d.vtf",
+   "size": 5592656,
+   "sha256": "b89a39ae5d5faea12d05309ce7c54cad10ea763d10e778cdb0ef205a662acfc4"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/fogbornteeth_n.vtf",
+   "size": 5592656,
+   "sha256": "7f111704b378f21a392b446e68232f33e802606f48c1ec91f98be77a6fc875c2"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/glowwhite.vmt",
+   "size": 85,
+   "sha256": "a90a273ba70644a3f7e188249eba5f1cba8e7e7db6781f1c965353db99d8167d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/goldenpart.vmt",
+   "size": 93,
+   "sha256": "4b4456e5de229c1529807f01a4ebb310b1e36e4f56254067c58a2262b7d330e7"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/veins.vmt",
+   "size": 667,
+   "sha256": "79309386fce3c29837a2bcce0d028b6e1bdf437477a0ba5a7aaef55c01d72f9d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/fogborn/veins.vtf",
+   "size": 5592656,
+   "sha256": "14498529b14ca451f44de472b3fcd60a4ac1d846d3778eba2bd4b706605cc8f0"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_boots.vmt",
+   "size": 648,
+   "sha256": "4bed8a8671b924c1ad2a00ba3f03396f174384637a5b3885281d169357efbc87"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_clothes.vmt",
+   "size": 714,
+   "sha256": "eee6ad37113b89ceefdac82159156ac893dd56548bedcc933054101dae8ea4f2"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_clothes_d.vtf",
+   "size": 5592656,
+   "sha256": "891dcff4867bddb0ff3874e07f0ac7954b17d27058dd0b8614eb2a4dd20f3341"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_clothes_n.vtf",
+   "size": 5592656,
+   "sha256": "711690cae9151717e45d72e4aa3aea6a22d2913543b709d43d3a0d1bc3df731e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_hair.vmt",
+   "size": 648,
+   "sha256": "4bed8a8671b924c1ad2a00ba3f03396f174384637a5b3885281d169357efbc87"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_shirt.vmt",
+   "size": 707,
+   "sha256": "5e5903994ce2968572697ea58cfacb05f666600866ec91565b0dbd1db2ac70db"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_shirt_d.vtf",
+   "size": 5592656,
+   "sha256": "82e7fa15c182f8f9a8fcaff98686853d6af4068433a50fd073c12a2372469c8f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_shirt_n.vtf",
+   "size": 5592656,
+   "sha256": "69c630c261f503f38a2cdf865b05663ebfd466604fd4c469fea1d487708fdc6f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_skin.vmt",
+   "size": 702,
+   "sha256": "69918ab74f4e72d694e643605b2c31f6c0b80293902bb09bd824ea414f70513e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_skin_d.vtf",
+   "size": 5592656,
+   "sha256": "6f9c883968dd85ff533e6f42ca827ec3621df5c8b5c56de2061a1c4c5d15b526"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_skin_n.vtf",
+   "size": 5592656,
+   "sha256": "086d65550e1c5a864f25b6d77f6dcee5c322f1495e50241fb21d25d6177f01fb"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_teeth.vmt",
+   "size": 698,
+   "sha256": "74b8ebb65027563828bb58526519f714ba26b171e960eee559284716dc3d03b3"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_teeth_d.vtf",
+   "size": 5592656,
+   "sha256": "fe65f64ca7f25e869bd0e22a7138ee630ab590100a57048f93d4dd8daba0c325"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_teeth_n.vtf",
+   "size": 5592656,
+   "sha256": "4c73f0bca994a55523d3e73e119a380c70f7fef3c2bf537183ef491b438c4920"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/mx_whitecross.vmt",
+   "size": 648,
+   "sha256": "4bed8a8671b924c1ad2a00ba3f03396f174384637a5b3885281d169357efbc87"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/wall/brick.vmt",
+   "size": 92,
+   "sha256": "e2797af9d5d71c11e11485a37498613037b427e84f1d6f58fa3f5753f948686a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/wall/brick_wall.jpeg",
+   "size": 32927,
+   "sha256": "4a1dbdf533b541d7d38f6c9fe6784ad4b6f33eae297d05dbc22dbd4cd18e9ea1"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/wall/brick_wall.vtf",
+   "size": 43928,
+   "sha256": "f02dd6a385104bc1db44b39739bfb4988a5f336bfaada4fba21ff6f1da680641"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/wall/concrete.vmt",
+   "size": 95,
+   "sha256": "a49f07091237209f203cbcd0ea7d13a82c9b911b3650f00ba22d80452cd8182a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/mx/wall/concrete_bare.vtf",
+   "size": 11080,
+   "sha256": "cbe073831af7b12cffc1a93ce6188a5ce9f613f3b913acb6d675835136dfdfea"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/app2.vtf",
+   "size": 349776,
+   "sha256": "f38020379b7c812e90dc6da15f93c739aa08c35c12e14fe81d50bf471e029e45"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/blackglow.vmt",
+   "size": 89,
+   "sha256": "40a685bab19adbcd7888c2b6947dca1e07cda5d540badc03e597966d60fdc266"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/buttons.vmt",
+   "size": 87,
+   "sha256": "72c279b2446b5354d1c5227ce2c0ee20016c3e2ca40223c21abda8756fc63334"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/goldenpart.vmt",
+   "size": 93,
+   "sha256": "4b4456e5de229c1529807f01a4ebb310b1e36e4f56254067c58a2262b7d330e7"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/goldenpart.vtf",
+   "size": 1398352,
+   "sha256": "5ba7bb74be7fd090c730050b67be26f248b7febcb29b11c924ee3a39002b5bb5"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_black.vmt",
+   "size": 773,
+   "sha256": "e2c265bb0b485b7a99cf8a55d1131a2345daa96c0144ddd27349064bf70bbb3f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_black_d_base.vtf",
+   "size": 5592656,
+   "sha256": "3d9384d3b3fa09511ceae473367fec36c98b3efc6a95661ba8bcbff4186dc6bf"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_black_n_normal.vtf",
+   "size": 5592656,
+   "sha256": "36addcc3a16a001985ea8d148460da9c0b4e52b8cf6df1fe59d46a3f17424b60"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_red.vmt",
+   "size": 89,
+   "sha256": "40a685bab19adbcd7888c2b6947dca1e07cda5d540badc03e597966d60fdc266"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_white.vmt",
+   "size": 773,
+   "sha256": "75040089a64ede11a2c6cab1c8a9823a37f608de9ccb1de97d37264c9118e72f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_white_d_base.vtf",
+   "size": 5592656,
+   "sha256": "41d3785b2ee347de4aaf4e960839af62f0d23faa3350a7a987cfd49cd3ef2e27"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_body_white_n_normal.vtf",
+   "size": 5592656,
+   "sha256": "e1cdf4ca50d93e925bfe15572123321bf4dbbc76d6eb50d57de2115d1e90e03d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_cuffs.vmt",
+   "size": 97,
+   "sha256": "62f21eb00b27657d187bbef567804aaeb3599609b0f10e4df666e0fed0cab893"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_cuffs.vtf",
+   "size": 5592656,
+   "sha256": "334a502fd32e32d2af75b0d7a2b480e7c650eaac48682e4e42aeb84fdde084e6"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_endo_white.vmt",
+   "size": 89,
+   "sha256": "40a685bab19adbcd7888c2b6947dca1e07cda5d540badc03e597966d60fdc266"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercy_wires.vmt",
+   "size": 89,
+   "sha256": "40a685bab19adbcd7888c2b6947dca1e07cda5d540badc03e597966d60fdc266"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/palpercyface.vtf",
+   "size": 1398352,
+   "sha256": "c8bb488f3660a64661c335dbe7aae4ed271ee54e15a68277c6877097113a8b57"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/screen.vmt",
+   "size": 91,
+   "sha256": "66f41d0d0a2e2c0f9fc6a22ce628eb7522c42e2a1cabced2b52095ce3204e0e2"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/black.vmt",
+   "size": 112,
+   "sha256": "5adeeac63f8e80cf04989fe00d0d28d26e901cbe622bd7f378b185b3ebe66408"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/blackglow.vmt",
+   "size": 108,
+   "sha256": "9dc8367b7ff924a8563299fe4443aa7745093b689491ab6c1d23ab9a1e2eae77"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/palpercy_body_black.vmt",
+   "size": 796,
+   "sha256": "f51095fbd8dbe25bfd546d513a5c3993be004fa5f3afec09cc73585de0c9795c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/palpercy_body_white.vmt",
+   "size": 773,
+   "sha256": "75040089a64ede11a2c6cab1c8a9823a37f608de9ccb1de97d37264c9118e72f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/pupil.vmt",
+   "size": 112,
+   "sha256": "5adeeac63f8e80cf04989fe00d0d28d26e901cbe622bd7f378b185b3ebe66408"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/screen.vmt",
+   "size": 110,
+   "sha256": "833e8207bdcf06e3915851c3b44bedec9c568d16f0fbb545d9e5147cbbe5ecd4"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/shared/white.vmt",
+   "size": 108,
+   "sha256": "46a1f98780f0bdca1250faba63c92fe981620b9775d85e08d2f799d7292291dd"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/teeth.vmt",
+   "size": 89,
+   "sha256": "40a685bab19adbcd7888c2b6947dca1e07cda5d540badc03e597966d60fdc266"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/toy/screen.vmt",
+   "size": 106,
+   "sha256": "b913dd2942b0467727a1f38c76627cea571443971be54c30d90cece0e2cda472"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/palpercy/trap/black.vmt",
+   "size": 110,
+   "sha256": "dcbc328f04632dfb10aa1240eb43c2e290e720c9d2eb28145e35cf73164bfcbc"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/rosemary/rosemary_rose.vmt",
+   "size": 692,
+   "sha256": "f7d7fe03ebbde6f3b643189b9899d5f74f9e7d9e41ec8ad8800870698e80492b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/rosemary/rosemary_vines.vmt",
+   "size": 692,
+   "sha256": "f7d7fe03ebbde6f3b643189b9899d5f74f9e7d9e41ec8ad8800870698e80492b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/rosemary/rosemarybody.vmt",
+   "size": 771,
+   "sha256": "ecbd61f052b923f650365d61293a7ecb4eb6d471033fc0f49c634ebc5f709d4c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/rosemary/rosemarybody_d.vtf",
+   "size": 5592656,
+   "sha256": "f97ae210fc0e97c4ad69132d77a96ea05ed98eceb5b20e2ca007e80788807b24"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/rosemary/rosemarybody_n.vtf",
+   "size": 5592656,
+   "sha256": "e4418acc0ee85e63a8163ee2caf790a024e7897f395f1c72db818bbd0a397e1e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/shared/shared_d.vtf",
+   "size": 108,
+   "sha256": "79de4b64621b5f2d2aed5c1ca8f47cbd66ec7fd4f5a2e7e18bffe558eba87957"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/shared/trail.vmt",
+   "size": 161,
+   "sha256": "017f762997100cc7f0b76040e9bd8bcd3a49492bfbd15de7d1082d45db23e2ea"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/blackglow.vmt",
+   "size": 110,
+   "sha256": "1d87060c3875c4593d39775dcc654e6af46a37749e319c8e36ffb8a0e684142a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/custard/glowingpart.vmt",
+   "size": 115,
+   "sha256": "70f9a963d1472972bce3fce92abda43bfde48f6c0f9810ea64675b1d4bfd8431"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/custard/metal.vmt",
+   "size": 750,
+   "sha256": "b0fa5f736f9a2c57c879349f654e424abe9fdb0fbb84a7f4d4987df929e4480f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/custard/metal.vtf",
+   "size": 1398352,
+   "sha256": "e51a0a3e65d8ffd75c1a21a00756a0af6309e6a57d70d089ac4841e18aee5388"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/glowwhite.vmt",
+   "size": 110,
+   "sha256": "1d87060c3875c4593d39775dcc654e6af46a37749e319c8e36ffb8a0e684142a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/gums.vmt",
+   "size": 712,
+   "sha256": "95a9cc4b32e369d0b95fa5a2857a3b2490332768090e58f7c46783b4f0bfc97d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/gums_n.vtf",
+   "size": 5592656,
+   "sha256": "6ce00656ff90e18658d4fb7d637d460930bae06727a98740f385ae4aa2d74dfb"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/rock/rockmat.vmt",
+   "size": 558,
+   "sha256": "0dc07d9df231b1952f1f8d76da5392ccaad70f24e1385222d2fece71b9fa8541"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/rock/rockmat_d.vtf",
+   "size": 1398352,
+   "sha256": "b1cb6a38c42af05b1dae485772f61d5e30b4f065cb98ed48ad73583c8632a95f"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/rock/rockmat_n.vtf",
+   "size": 1398352,
+   "sha256": "b6fac522b80cc1454441ad00924816c7af9f1c492beb32d8dbbbf27aaeea26ef"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/strickenbody.vmt",
+   "size": 720,
+   "sha256": "e09a73e6c64251fb880411e660f041eb23ce1df6a9259faba91cd1c68a77a57b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/strickenbody_n.vtf",
+   "size": 5592656,
+   "sha256": "1acd1902b06e7835b75bd699f960f989be57dcd2fa2102e392f2284c1c3bb77c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/strickenskin.vmt",
+   "size": 734,
+   "sha256": "e1bf798b72e6332b301d571674cfcaeb706a022eecfb828f263822ee7f402689"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/strickenskin_d.vtf",
+   "size": 5592656,
+   "sha256": "b44ca96c3a7311b1f35caced9d167b7d53d9bf8ab3c5c712495aef2a59dd7808"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/strickenskin_n.vtf",
+   "size": 5592656,
+   "sha256": "b4f4a28d746cd43355dbef4065b846b0d0131593597bae2f28b243d74a408f1c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/blackglow.vmt",
+   "size": 110,
+   "sha256": "1d87060c3875c4593d39775dcc654e6af46a37749e319c8e36ffb8a0e684142a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/glowwhite.vmt",
+   "size": 110,
+   "sha256": "1d87060c3875c4593d39775dcc654e6af46a37749e319c8e36ffb8a0e684142a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/strickenteeth.vmt",
+   "size": 764,
+   "sha256": "811fbf6638ebaf61cb62a23a93092d66a6254982c0c4ef3a9e50179b280e2101"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/strickenteeth_new_d.vtf",
+   "size": 1398352,
+   "sha256": "4ad23c0ca02ef7f5af4a8e22b84152ff234b8a80904aaabd473f60898d719c41"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/strickenteeth_new_n.vtf",
+   "size": 1398352,
+   "sha256": "a2c00587e9d38fdc6d733dc2de43d4477a0c08aee38d04173ff16cf39288c46d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tankbody.vmt",
+   "size": 749,
+   "sha256": "befc5e03c3f0d352418e5da308786dbf3ccf027044f51a15e196360ffd1c15d2"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tankbody_new_d.vtf",
+   "size": 5592656,
+   "sha256": "1ebac833587f9bf5e04cc34a97ed83abf4429adc90a0c34169c61c63542413b6"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tankbody_new_n.vtf",
+   "size": 5592656,
+   "sha256": "fb2f221374ed476c30481a3f00572fb572e0c72824a10b658635e647e1393421"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tinkytankface.vmt",
+   "size": 756,
+   "sha256": "93696f2dcfc21f8e7a9b34cea6aad18edbbb18a1f794bd6ecd6dced9fe30bbc0"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tinkytankface_n.vtf",
+   "size": 5592656,
+   "sha256": "f2a345a7030ac3281c65b3c686e573db0d44d1bf91a85fbe437649a3906ab652"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/tank/tinkytankface_new_d.vtf",
+   "size": 5592656,
+   "sha256": "c0e297cdbf6c478e9945cf55a2fd2b8119201a5dc835d2ea2b17df6460dfe40a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/teeth.vmt",
+   "size": 713,
+   "sha256": "0043c077deb4a5f9d98b2dd4ad51acb3f56a581f20dea15fcaf308d421642e6c"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/stricken/teeth_n.vtf",
+   "size": 5592656,
+   "sha256": "61f43cbe81ce2a6ef1dc0d0fe599a28bf2eca1191e273e6dd56a04c8ca384c92"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/maineyeglow.vmt",
+   "size": 118,
+   "sha256": "cb321a45870669fd8212663e371f4d2d8aa63e023bdd9ae65af708c71c5bc904"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/maineyeglow.vtf",
+   "size": 1398352,
+   "sha256": "d6c7aa23c6891489e02d4b3358eac77774e11c51ea3243ca41f5b4e1779adbbe"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/neweyemat.vmt",
+   "size": 116,
+   "sha256": "94f71a7719c8d27d83511d3658c79d0503a7f22a9d46f463ad008ceb2bd0c72b"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/neweyemat.vtf",
+   "size": 1398352,
+   "sha256": "ad7972be25419897802d16fd9ea25d085d1ca93e376bcc3acea73483ac928edc"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skin_limbs.vmt",
+   "size": 739,
+   "sha256": "fe0cb3180fb1e97c79ae5c7bb4a6fd1d000c8b5a8dfee34f97c546e8a02f1a36"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skin_limbs_d.vtf",
+   "size": 5592656,
+   "sha256": "3ee9bce4d3e49d4647850bafce232c44bd9b70943d7fd096e76f6277bd44247e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skin_limbs_n.vtf",
+   "size": 5592656,
+   "sha256": "a852bd5aad02b690e49233877920c1fe0a02b81e8214b2507f72016bad528f2e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skinbody.vmt",
+   "size": 733,
+   "sha256": "9ae3188de59bf4de5fd0527cc11089b51d031db65fc88c048754fcbd1ac9580a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skinbody_d.vtf",
+   "size": 5592656,
+   "sha256": "399b7887e44ca1a7eceab7e7734bdb7e654cbfedf8ca531654cfb29acf598834"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/skinbody_n.vtf",
+   "size": 5592656,
+   "sha256": "cb7a2b2144f744bfe90b68b804227fe366e18908ba76f8490c0f443093a5f7f3"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/teeth.vmt",
+   "size": 90,
+   "sha256": "0200985ff441ed3db566536b1de2f8b8a1b6858d48f60670a9bcf27ed5960968"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/suitmations/teeth1.vtf",
+   "size": 1398352,
+   "sha256": "7e461272d675191faed880653737bb041f126997dcacd8ba6ac66df7c9f6d4b0"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/blackglow.vmt",
+   "size": 85,
+   "sha256": "a90a273ba70644a3f7e188249eba5f1cba8e7e7db6781f1c965353db99d8167d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/feather3.vtf",
+   "size": 349776,
+   "sha256": "cbb1cccc7d829d44f65edcfa2f5771382c76739c79f71afafd852b279d613bb8"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/glowred.vmt",
+   "size": 85,
+   "sha256": "a90a273ba70644a3f7e188249eba5f1cba8e7e7db6781f1c965353db99d8167d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/heart.vmt",
+   "size": 127,
+   "sha256": "bbc7ee207b2fd032db7b228b43d242984ecb567be71d46778f2cc967a57b562e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/heart_color.vtf",
+   "size": 1398352,
+   "sha256": "c9b2f0919904f1220048b392166ce16387a0337521858b8e8caf4ed49380803a"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/material.vmt",
+   "size": 85,
+   "sha256": "a90a273ba70644a3f7e188249eba5f1cba8e7e7db6781f1c965353db99d8167d"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valem_skeleton.vmt",
+   "size": 674,
+   "sha256": "7289b3c44cf648385eaf136be7d0ea749b2dabe0f21a50aabdd806a26b2754fa"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valem_skeleton_color.vtf",
+   "size": 5592656,
+   "sha256": "aade12d1a74b5369018cc7d14710f2871289604942ccc58d03e7c213ec94963e"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valem_skeleton_n_baked.vtf",
+   "size": 5592656,
+   "sha256": "c470091a43d99e006a2e2f1a3b72f64e8c5db012a9f7f5c2a2a66e676ef7b2b9"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valemnest.vmt",
+   "size": 641,
+   "sha256": "0139d1e6506bd641e311920a7564c019f91a156efad45955224bea69437fa067"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valemnest_n.vtf",
+   "size": 5592656,
+   "sha256": "a2e5ffd8085cc866e6a0d494093648909a697061c885dad69cf978f24eb69207"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valemnestfeathers.vmt",
+   "size": 656,
+   "sha256": "55c7c20aef1779f9145df6536a61b85536cef8107988730e7ddc72c3086afae0"
+  },
+  {
+   "path": "materials/models/nick/pillarchaserecode/valem/valemnestfeathers_bunch_n1.vtf",
+   "size": 5592656,
+   "sha256": "ee9da67a87f51858b1a36dd8b0bedea697de207c76af20c90b58335c2a8b43d2"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaseminion_bruti.png",
+   "size": 1148532,
+   "sha256": "7fa5846dd0ea37f0f8d0c42374f6a79d091bf18044c9c65dbefd0b57d17edd64"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaseminion_lanki.png",
+   "size": 1102637,
+   "sha256": "55dfa5fce79430b1695c415f632e3e250147195219b55c9595f927cfe78e447e"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaseminion_opti.png",
+   "size": 1250676,
+   "sha256": "7f4942c0a9ff74652276747e61c2590fd4c9b5899a33cd73bd6b73c6d22cd6c5"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaseminion_roachi.png",
+   "size": 1184175,
+   "sha256": "ce7c1edc78a980756a04b03ffc73f74570e82722cf5fdcac318471010fef784e"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_agatha.png",
+   "size": 559268,
+   "sha256": "e9cd6d69f9406486fdfa919dd981c556ef79741d6c00ef762a8073ac74fd3bed"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_aooni.png",
+   "size": 541094,
+   "sha256": "679375a42b8ce699bb493b51fd31c64b71365e2b7abd0985997e2f019f91660c"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_aooni_mini.png",
+   "size": 1655814,
+   "sha256": "1431502e0be9016720ee08fe3576ae8109ac0149540fc8e7abcb57ed0e8c5e3a"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_fogborn.png",
+   "size": 562279,
+   "sha256": "99f8ecd79a6d571cf46c0c378aa176f0a1577dff83c42a83b488338722af485e"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_mx.png",
+   "size": 445775,
+   "sha256": "615fb6f5ebc2f61fc84da89bd502191b863b7a073f044cbec61fda53e9130f42"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_palpercy.png",
+   "size": 607618,
+   "sha256": "fd05400f2ee3294a7244c38fda2a47f6398f2d0a29b248285b62d6430d9e6c74"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_rosemary.png",
+   "size": 569837,
+   "sha256": "ae09dc93dbe065efcc615d32269508c03b93dfa1ec9dd7ce6f783fd99c6408ff"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_stricken.png",
+   "size": 577397,
+   "sha256": "1743438a5047339a58a6fb8d9a24181447d605cfeac2c2c41f165a35f662a60d"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_suitmations.png",
+   "size": 476540,
+   "sha256": "b02b9df1186df45f8ba2be4a8ca5dc56274216ba691123bdf9255e792755ee32"
+  },
+  {
+   "path": "materials/pills/pill_pillarchaserecode_valem.png",
+   "size": 491717,
+   "sha256": "d0e6dd567166b3b3fe288a818e294f831658f57beb9a5ed241900835fdd43396"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/agatha.dx90.vtx",
+   "size": 897806,
+   "sha256": "50f564a2deecde68a1b63ed25411a5c54efce520877147ba34383279dbc46aed"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/agatha.mdl",
+   "size": 658324,
+   "sha256": "785989c086784b9f97202da0664e33fffe0e041c108c9f87b09b9d5d19125b19"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/agatha.phy",
+   "size": 109478,
+   "sha256": "5e5633500418983de5b8702fb89b133aedb2edb0c79af6b23dc30cc45e8357d9"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/agatha.vvd",
+   "size": 2927744,
+   "sha256": "af308cb8a55604e8aed2c84771bd6fe6f2ef9e938c2db0a4da509ce79dd14bca"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni.dx90.vtx",
+   "size": 420596,
+   "sha256": "b8b99578d1164ad044905e336b5166c6d9af719712114324c77818b662ef80bd"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni.mdl",
+   "size": 172328,
+   "sha256": "ed7dd98d60389cf8f590f42cb85c77bd3dbeeada91c4bd081fe69c4a06af8ab0"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni.phy",
+   "size": 71514,
+   "sha256": "b44d44b203aeb8591e5c84c1dab3fe6bc7743bdf49eb4aa6f5ec5bdf10e405ae"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni.vvd",
+   "size": 1349056,
+   "sha256": "575cec5259590b6fc51656d766af697a1492d548bf3191d696aae79b8a98fbb0"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/clone.dx90.vtx",
+   "size": 420596,
+   "sha256": "0786c2a158c87da36e9168c0c71efede73f01228801bfdf51181a1a620fcdbc8"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/clone.mdl",
+   "size": 172276,
+   "sha256": "759a8fa79da52472c0cee46ae7db3b2b716fbf4c7eae177db44f540fcc665f3b"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/clone.phy",
+   "size": 66322,
+   "sha256": "0bba4058861df25728ee217e4f01da57193b5a60b8a13b9dad5e53a847b812ff"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/clone.vvd",
+   "size": 1349056,
+   "sha256": "8846e5ddb2ed3140018fc802f1e7c2b87bf27f5d528e5f379d836978016c7abe"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/grasshopper.dx90.vtx",
+   "size": 80917,
+   "sha256": "37972d094783e22a0512cac704864beee12dd902430c798b3b479b6b8cfbfc72"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/grasshopper.mdl",
+   "size": 1868,
+   "sha256": "da08edb9176d4f1ae85943d74ca4c21c7a0ea98d2b1ae5f46ec89cadb1c84d7b"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/grasshopper.phy",
+   "size": 1121,
+   "sha256": "e267c931a7373636c53443b29f66e899859f5d126bc128923c177cbcab58c017"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/aooni/grasshopper.vvd",
+   "size": 302656,
+   "sha256": "0d44b0fd6deebbbddff04ab05781ff7a66e289baa16e5631edf21f546811e099"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/fogborn.dx90.vtx",
+   "size": 741345,
+   "sha256": "b8a978fc8404d37bae440a93287087d34327ec27725e92f266070f8a514c4939"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/fogborn.mdl",
+   "size": 186400,
+   "sha256": "0df714ccb72c511917116006aef14ec069b5c45d3d11b07cd034b96a3f1ad203"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/fogborn.phy",
+   "size": 94610,
+   "sha256": "9e0eebe9d66a858be75dca93b44dea8720289a0a3ed3bdf585337d82759cbc52"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/fogborn.vvd",
+   "size": 2448512,
+   "sha256": "39bde8ca1e3a6e75c1bf9e8d902bcbf8f58944685a6c5dee2e039d1f35a89c3f"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx.dx90.vtx",
+   "size": 835908,
+   "sha256": "e4286a2e1841236d953b2237499c06644a2841a05449221f7909fb21680e2c74"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx.mdl",
+   "size": 214664,
+   "sha256": "a782acd3754bb11d840e2d62b18f6f8df6af439d0be359303c974c8fbf2f21a4"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx.phy",
+   "size": 512593,
+   "sha256": "7e88444461aa165c1325d0a8b5ab5a4afd6c70553fbfe03e543af01d705c003a"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx.vvd",
+   "size": 2665856,
+   "sha256": "10ebe0e6256a709f370c4f388749b018ef9eea0aececfdd2a0c9879e91b6fdec"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall.dx90.vtx",
+   "size": 1052,
+   "sha256": "8bd3f0a32c2540e8ea927acf178dcaf6d75535097a6c1f773e9ae0f31b0ba756"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall.mdl",
+   "size": 1984,
+   "sha256": "7e0e5130433d710bce35bcc3ca1b5481ab8ad8375d420aeba2110ea48f11c301"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall.phy",
+   "size": 1971,
+   "sha256": "85c2a652081178755f469426a808486ccb2e16463afee1fadd021b15bedc4f56"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall.vvd",
+   "size": 4544,
+   "sha256": "d8f2df7c041eb4ab25e4d809f7bb25ee4b018180dd9d7df18f6913f17187fa26"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall_particalbounds.dx90.vtx",
+   "size": 814,
+   "sha256": "200a2059259f0129cdb99e9d331d3fcdb49bc762a8ab98b7330266516a18dd15"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall_particalbounds.mdl",
+   "size": 2144,
+   "sha256": "1a4fc33720a905dd740ecfd21c78f1f29a7091e5a40631ae433c722023ac457b"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/mx/brickwall_particalbounds.vvd",
+   "size": 2880,
+   "sha256": "f3d54382c062ab42103dbcfa740191ea7e55c32bf934f25b145ef927ac0c33ca"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy.dx90.vtx",
+   "size": 1249374,
+   "sha256": "f7aceef1e3ea66f732600a524163eb9a849014a6745f4512d34d795b6dc98f49"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy.mdl",
+   "size": 268320,
+   "sha256": "905c851aa97ebc34d09b311cec7463ae441f9afdc7a2a44b1071bf51ade2adf9"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy.phy",
+   "size": 625447,
+   "sha256": "24d33ec19be37746d445d99493afc642174302e37fd6378827a05a3f3fdaa015"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy.vvd",
+   "size": 4288512,
+   "sha256": "4b2bdf8ec9b7d9fb80e3c7c1dcd07d623eb9d7659efd53a3215c33d813650251"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/bruti.dx90.vtx",
+   "size": 87064,
+   "sha256": "0c58e4997f8ee430de0da4d042f6ba20e23d1d31b7a18254d782f7f9f04db24a"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/bruti.mdl",
+   "size": 30400,
+   "sha256": "efa573418eb459acf6eb489e7955f33d2d216e52a6d42c5869974a984128c531"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/bruti.phy",
+   "size": 47957,
+   "sha256": "4d8f9cbd6f2b99d54ce50cf398621d652f107a072c56e7e854aad5b441e3c82c"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/bruti.vvd",
+   "size": 284416,
+   "sha256": "2298e2ee30d519a899fdc973b145621943a1ef0c29890823e757e89635b1928f"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/lanki.dx90.vtx",
+   "size": 246337,
+   "sha256": "80009370a92b6dd4a1d42d98f9a5dd956757dee039e444baa35ea94e16c62d0d"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/lanki.mdl",
+   "size": 55300,
+   "sha256": "a501ccfd081368578f321a95866bcdb53d6db25b32b1e345c349fddc91282884"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/lanki.phy",
+   "size": 106606,
+   "sha256": "ce2912d7926778e44b3bff17e54e07eddbaac5dfc008974514691cdfcd9f01dc"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/lanki.vvd",
+   "size": 783616,
+   "sha256": "25f9a02a397dcc7e31ac6b494398817c85265d17ea26e13dbc4c90e57bfe9c57"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/opti.dx90.vtx",
+   "size": 60559,
+   "sha256": "3d8d78f2bfcdb280f91b22581cdb88d04d5f5a74a494c12875a1f714428d423e"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/opti.mdl",
+   "size": 36744,
+   "sha256": "9c7c93bd6e0151398a387600c56d185f8c3e70c4e779978bd913066abe16ed7e"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/opti.phy",
+   "size": 58379,
+   "sha256": "b85e4a3b39de0045b1804ed7d3572e25f2408c98d1be0c8e36d0933193f4994a"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/opti.vvd",
+   "size": 204416,
+   "sha256": "7f64bac6aa3b40598dc0ffea4d9588fc21bd27c66631cc453a841102f647d19a"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/roachi.dx90.vtx",
+   "size": 54092,
+   "sha256": "626989c174926df220eaa982cebffa508ba007a30af656e4c633062a626b4743"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/roachi.mdl",
+   "size": 9008,
+   "sha256": "7ecaaf82f118795b7fcc81e089c1896bd28cbf07526990f3dd9de1699d9f7de8"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/roachi.phy",
+   "size": 39314,
+   "sha256": "0f1594ad0cb67c125b7d9421ea44b80bd800762e63894fa5bc0f9928ec224956"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/roachi.vvd",
+   "size": 187776,
+   "sha256": "49edca50ba8c8df34a4d24f2a7641f56992da23a937a6d9c413a2f7d62c25ddb"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/toy.dx90.vtx",
+   "size": 49965,
+   "sha256": "9dbfa1e4d69a6f9ae633136de5593b4936b85c9807591813cfaba467ca31b41c"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/toy.mdl",
+   "size": 4500,
+   "sha256": "0b595b83fe10131b2ae061e3151d4247bdf914985c8cdede17eb15e5c0f4ea72"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/toy.phy",
+   "size": 6392,
+   "sha256": "6dd8d257140091df2a562cfd9cda779fbc2fe201b214bd3d5a152cfc62bb3beb"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/toy.vvd",
+   "size": 202496,
+   "sha256": "e958f58aa9f2581e7abbf6f4f64d04bbc6383d75987bdbe19cbc2b7028d7a9d2"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/trap.dx90.vtx",
+   "size": 878902,
+   "sha256": "a21503a89f373eb942c3fb39ffe08ecb2169e9c0299dcf9252fe06a1b390b3a7"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/trap.mdl",
+   "size": 3032,
+   "sha256": "a8dbb07e8297e1209fa04107222497549a59d23d14f4e131a5a71699eeca5b50"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/palpercy/trap.vvd",
+   "size": 5111872,
+   "sha256": "83dfc690a9da4a45006fd5aeadea150bc395cd2f72cd2e3c34b6cc0fd920bbb6"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/rosemary.dx90.vtx",
+   "size": 888284,
+   "sha256": "0081f663e0fb8f00e3e516563e8cb072aa394328489d42d3c92130c215e36b22"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/rosemary.mdl",
+   "size": 75848,
+   "sha256": "24ac52d510599e685eedb8d2a5aa6935e567ce3e97cc9607c085223625abb467"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/rosemary.phy",
+   "size": 48213,
+   "sha256": "f41b5249a09f8066cfa886b4b74ff7916b98f0beff44dfcc0ca088b47da89712"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/rosemary.vvd",
+   "size": 2925952,
+   "sha256": "afd4daa2dad8ffdcb288ca93edbe657136e4975357bf67dc6af4db5959843a45"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken.dx90.vtx",
+   "size": 207081,
+   "sha256": "2a833c29ab1ad9b5bfdcfc69affc94f3ea3ed17d023c3649e9268cebd36eb30d"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken.mdl",
+   "size": 153720,
+   "sha256": "a2e06cfab4d69b76cf94d727dca40f7c3424a48c8362e84cac6b66413f57fde0"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken.phy",
+   "size": 140949,
+   "sha256": "3a36cd2840eacabf6bf6a5cd640e4cbe5464d99bd247c3aa5efda6c4c89f33c5"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken.vvd",
+   "size": 680704,
+   "sha256": "bf73ae1b077556456fb40de1a52a31bfb6e35fedc0bb010de3edc6482aa0c060"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/custard.dx90.vtx",
+   "size": 3063,
+   "sha256": "d2c52b0595ea3f1765ef653f12d744152eb0168481d762ca4ab843db8a93d3b6"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/custard.mdl",
+   "size": 2160,
+   "sha256": "b5b063688a9de134b25e646fad0da22922e2d39518545abe8ae20eee8ff636c3"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/custard.phy",
+   "size": 5659,
+   "sha256": "0285de615d6609642b67c88724c41d3bcd1d2b4face510352c9ccc844cbecdd8"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/custard.vvd",
+   "size": 11008,
+   "sha256": "c05b9fc4d544a14c47e68b151bb28aa5a1248aea7e1877bd94126dc33368fe61"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/rock.dx90.vtx",
+   "size": 44293,
+   "sha256": "b6d86b83b181fd90c515e89f75d4b856a1e947fe46d6d621f3fa0dfb26a77d05"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/rock.mdl",
+   "size": 1792,
+   "sha256": "0b82eab5d10a18d02e837de2a7c55e6a93f861e44f102c1787224256e97984f9"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/rock.phy",
+   "size": 62029,
+   "sha256": "df7dee8fc5dc17fc435df5f6cc9866a3de9e465050201b5c689e0914b5319a68"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken/rock.vvd",
+   "size": 149312,
+   "sha256": "cbac8fc8923d678f80d05906f5b075ecf534189fef226c32c267e6417033bb2d"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken_tank.dx90.vtx",
+   "size": 708808,
+   "sha256": "e179bf5f307b53f1870005238270c0400f56bc04f1bce3fcf48f2ba0084718d7"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken_tank.mdl",
+   "size": 284380,
+   "sha256": "e4fcc28c85b6d5d83423e84809122b4b34fdf00ce67ab6eae4c09263caeeff16"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken_tank.phy",
+   "size": 738384,
+   "sha256": "ce9e58b66483fd7c0a7f5a4dcf36f0de4c995750b2584adfbae64b7e12efdbac"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/stricken_tank.vvd",
+   "size": 2290112,
+   "sha256": "25916ea47c6654aac4874d72403c1a334abbe5782011f1c197e357dab56c61e7"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/suitmations.dx90.vtx",
+   "size": 557430,
+   "sha256": "bcd0bcba9f44ff1742222b1121d0f4ee9d167dcd0f5c00afeef25fb6335ca874"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/suitmations.mdl",
+   "size": 394920,
+   "sha256": "e579cadb75331ec6495350934b2b48e8137feb11e809ddeb34cc431f0ef7f439"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/suitmations.phy",
+   "size": 293251,
+   "sha256": "7439e77d2a835f9fe54951c8f328c72a8f15d8be708e816fa076e49abc3038b6"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/suitmations.vvd",
+   "size": 1928832,
+   "sha256": "308308c08b18b20bb084d26c2b19743642b958f23a2e22233dcab1b7260adb58"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/valem.dx90.vtx",
+   "size": 631649,
+   "sha256": "f13935d2fe61deee76cab5c0bc47d1470fef928f48e64f69fd7d18c799e3e0c4"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/valem.mdl",
+   "size": 245052,
+   "sha256": "3009650bc9488fda0e24060e85bfbf2664e926d2b895d9a6e8995d24f10c3a2c"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/valem.phy",
+   "size": 38550,
+   "sha256": "8868f6935c8f2d4f061b1875d27b79f2d45c9815acca4cfd67238bcfb2a3003c"
+  },
+  {
+   "path": "models/nick/pillarchaserecode/valem.vvd",
+   "size": 2198208,
+   "sha256": "8bb6fbd977ad51c413cef671765742a6ee1492e32f8368104d1e13d0ba97c524"
+  },
+  {
+   "path": "particles/mx_pcr_noodles.pcf",
+   "size": 7086,
+   "sha256": "c3e39fb083874fb3dc58c909c95583e10e17032d6621ee63adbf25f82b8aa4f0"
+  },
+  {
+   "path": "resource/fonts/chalkboard.ttf",
+   "size": 750192,
+   "sha256": "d30bf68ae48fc7765c4e16d7f9076201147551ee46dea3e08a410347334be2b5"
+  },
+  {
+   "path": "resource/fonts/imfellenglish-italic.ttf",
+   "size": 198756,
+   "sha256": "542953606df87ff01db1eab9c70a8cc7834f92b3eb2072c2cd00e16e0f82a43a"
+  },
+  {
+   "path": "resource/fonts/supermario256.ttf",
+   "size": 16312,
+   "sha256": "6e9eef4f6def32280211c41fad0e09eda950937e3b0dfe813911e9927752742a"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatha chase pc2 mad collab finished.wav",
+   "size": 7528600,
+   "sha256": "04244c590f5163fcb262ce2fbbbcab841c5d467738dc5e732e0a548ae589c2af"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatha_kill.wav",
+   "size": 1417294,
+   "sha256": "2f6fa861fba3e0936bbb49f9c898efef8a0e33291b06712f6d2075e0797247eb"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatha_tagyourit_hitsuccess.wav",
+   "size": 536654,
+   "sha256": "b99a6ea5cbffab478869ecfe852df595adf4ea0ecf3eadffb4ac798822b744ed"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathadashstart.wav",
+   "size": 720974,
+   "sha256": "dd3d18c470150e7e107ee6a5d4baaf25792db66597e3612f74924b1b101ce2e5"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrab1.wav",
+   "size": 647246,
+   "sha256": "e343ffa220eb24a4067e9c1c17414edebe4bdd04e35dde43736933145fa79133"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrab2.wav",
+   "size": 507982,
+   "sha256": "39da9996bc578925b111c998d93e3799afdf17c5bba3bdd97c585264892af0e4"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrab3.wav",
+   "size": 667726,
+   "sha256": "1f45a24c17e0e4bc4c685b9efeb90205314361c79babcb7b2964ca0141d65073"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrabfail.wav",
+   "size": 856142,
+   "sha256": "ed7042968ed9f2048cb0dd600b2ceaefc529d566740c84b2b758f2729be27e3c"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrabstab.wav",
+   "size": 737358,
+   "sha256": "7209ea96ea747c6951a08c487b63bc2cf4d6d2f5b39af97e798d5a7c6bca3524"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathagrabsuccess.wav",
+   "size": 536654,
+   "sha256": "07c7478f6a91ef494d3aa889a484049b753af46dc595801e6400143d45fce485"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathaidle.wav",
+   "size": 6262936,
+   "sha256": "c62d934c7dc54e2212872779870a3ff6b35b64c2e28de3dc9d7f5a3420cca7d9"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatham1v1.wav",
+   "size": 274510,
+   "sha256": "030947a2d833a93398746e74f350b65586f2be78eb43a644655357807b10ed90"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatham1v2.wav",
+   "size": 385102,
+   "sha256": "26973393c4949e78188494e49cb7ba71ba5eaa9210e5abe8838c2769ad5647c3"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathapull.wav",
+   "size": 778318,
+   "sha256": "f7ee210897e471a894d74b00ca4c4f2ba9355e1e9e0b76ccf5b74044b29e50cf"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathapush.wav",
+   "size": 667726,
+   "sha256": "f5e460c96902404d1788d2d9bcd4956e2a6718c6f57f72d116f9811046f6c7e1"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatharageidle.wav",
+   "size": 2400408,
+   "sha256": "6624fa4e80a9de0e3f886ea9dc0161bf6ed49ed680250d6dbf236ae1d903f1fc"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatharagestart.wav",
+   "size": 1302606,
+   "sha256": "25b2b5ff8f0162c675b47b43e5c30c708d01667ac67b4f20af2604437d7f1f50"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathareappear1.wav",
+   "size": 573518,
+   "sha256": "e105fca99f81a82b92ad1ba71f6185b8b47d46cd6d1237aa84f93115c9f7deca"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathareappear2.wav",
+   "size": 606286,
+   "sha256": "4b38de11e264830012698dc7fa41d0bdcce03ad03bedf762eb9766e0ff56f4c9"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathareappear3.wav",
+   "size": 471118,
+   "sha256": "c7030b97ec76b66de8caab486a7fbac1c4a9f728d9cfeb5d8b6b248985fa8c18"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatharush1.wav",
+   "size": 684110,
+   "sha256": "9fa0252fc9d472fa2577a4b5a9783f94c54aac213d53f37ffebdc3e8b3eec1bd"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agatharush2.wav",
+   "size": 553038,
+   "sha256": "3cdf0f969d21e8b88516713d82baf4b48ba80db0d7408df04f8ab09609d09183"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathatp1.wav",
+   "size": 307278,
+   "sha256": "dfb8976a37db8af92d3454501aa7dec9974fd2fa3dd349d063d5267eba91863a"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathatp2.wav",
+   "size": 618574,
+   "sha256": "0159b6bcd942e2bcf1fe0e9c9b4fe694524336d1f9782c1ebe977ac850c7fde9"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathatp3.wav",
+   "size": 573518,
+   "sha256": "71f5c13732e35309f2aee9571ee1aa224aeac9d661c289ebbfaaf6ced9155de4"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/agathatpin.wav",
+   "size": 749646,
+   "sha256": "bb7f3de873449a262c1287cc2d7ad93fa4a8ab20fbc7afea0e917c2d0f716e1b"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/audio_hit_1.wav",
+   "size": 139342,
+   "sha256": "6e789b98c5cf93cc68d9fbf769a135ba157c28ce50bec06c06e44f45113cd7e2"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/audio_hit_2.wav",
+   "size": 94286,
+   "sha256": "8abf48867c4675ca9a7cf21abcab0f93fa93252ed672f359487ef8cbe7b834c0"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/audio_hit_3.wav",
+   "size": 147534,
+   "sha256": "10af7a0d0eb1b14f559aa304ab4b99c4647e59cbfb9c6faf3d47262237753782"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/audio_hit_4.wav",
+   "size": 180302,
+   "sha256": "56b2e05ff04cf4ae594b05c36bc15071ade34f2f80c7e86e08d6eea7faff6073"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/crystal ambience g (sfx).wav",
+   "size": 618574,
+   "sha256": "c2e162788b779e3833dd93940849aa349d75066b3384c207596c0010d5139b88"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/exit.wav",
+   "size": 618574,
+   "sha256": "b796dae60a85fa9214c213f64dec3f0608c7733f1c7348666e489068cafa9823"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/step1.wav",
+   "size": 65614,
+   "sha256": "def36cf3ad1c17039202c08b85d6f88d172eef1b6113eb88bf503b7cf69d3969"
+  },
+  {
+   "path": "sound/pillarchaserecode/agatha/step2.wav",
+   "size": 73806,
+   "sha256": "d490414e4c1f8aef8fa9047b09e2f0fb757bb298497146cb3548d36c1576c049"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/aooniattack.wav",
+   "size": 278606,
+   "sha256": "db4d73ae61afe58fe41d6a323480be1ade8f2ffba637232005ee7aeb8bdeefa2"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/aoonichasemusic.wav",
+   "size": 3772568,
+   "sha256": "365c511e6322bf0456462e3c55d2d4e9fdfbd5276acc9cfaf1dcbdcc3e97c2f8"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/audio_onihit.ogg",
+   "size": 25378,
+   "sha256": "941f807fd65680a53670f9c3fb817c8a9679fcb016e474ab825b4ed0a16b98d0"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/breathing.wav",
+   "size": 2105422,
+   "sha256": "59492897bf83e6ab617c222bee53b6f20f69e4d2d077b7e695e86a6af5c971e0"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/brutestrength_smash.wav",
+   "size": 241742,
+   "sha256": "a88a44cbcf6d95da209eb40396c0bf58b0257612e461bbb9c07c15e59891fbab"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/enterburrow.wav",
+   "size": 507982,
+   "sha256": "1b0a11ba22d89c426ae7e6bbf09308d2b5eb6ef5f4ec20c23cf387b95549d550"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/exitburrow.wav",
+   "size": 356430,
+   "sha256": "dc9770eee05e68ee596fc2fd53fd1563c753b3491dd610bb36c83c29ae3ade40"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/grasshopper_hit.wav",
+   "size": 266318,
+   "sha256": "4856d93f3a999e6ba17692c200007ce42e10263a0fa229f7e8886f43ed196199"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/jumpscare.wav",
+   "size": 561230,
+   "sha256": "5dc0ebc0ac007f855ffdd2343fece9671a4f3c57e6cd87ae995d771033b1c84b"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/loopburrow.wav",
+   "size": 467022,
+   "sha256": "faba191785642c1561bee5e6d2b08e8c0172ed62d7f5b5986a035cc15f8eab3f"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/onivisionend.wav",
+   "size": 417870,
+   "sha256": "12191bfb7fe5f29681c890672101e28ef50609182d914364566ffa6df430e543"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/onivisionloop.wav",
+   "size": 1232974,
+   "sha256": "c08bd4f378c14e70391abc6b3bd20ce2636d106a80aeac18fc52f2ee8adc6902"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/onivisionstart.wav",
+   "size": 471118,
+   "sha256": "166f6a5c6172bf36889c1009a633ca1983ccf59b579f15fbaabbca06de839cd6"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/reveal.wav",
+   "size": 401486,
+   "sha256": "cfccfb9c548a3fb68d4d7c1ba8d091ba017a794e63f2cc2720b6b8836c2aacb0"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/smash.wav",
+   "size": 372814,
+   "sha256": "42f1d9510d97025269a9a2d804d532b1e69b5ae4e3f7a3d55ad3cfec1d0f0082"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/spitsound.wav",
+   "size": 303182,
+   "sha256": "e0004c5983668c0f22db5b5ec24ce1a08826d59e55898595627fc11960e8d504"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/step.wav",
+   "size": 139342,
+   "sha256": "ff1e8a0ebefd42c256aedcfad99ba4134578cd9bbd32295d525eeb065f6a9acd"
+  },
+  {
+   "path": "sound/pillarchaserecode/aooni/transform.wav",
+   "size": 503886,
+   "sha256": "ec1f460d41505a1443744a8cb4b937dc246993a167a32a32654b694eebca5791"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/crawlend.wav",
+   "size": 118862,
+   "sha256": "da1731b2b065010a7434a4fd7ac4a3518381c38fb173ca383d74acacacfc527a"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/crouchenter.wav",
+   "size": 131150,
+   "sha256": "c3e4fb77ea6e262fbebd5ff2954abdf1d4cb50276fab090b624a5316ebfd9610"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/fogbornchasemusic.wav",
+   "size": 10432664,
+   "sha256": "70efed4bea015e0b8c2aef1981502640e500202509124b280aea7da2415e1913"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/fogm1.wav",
+   "size": 366760,
+   "sha256": "c7ee06b916d4815ab89c6cd1120198d0c291fb94d2b4594e317488f43365d018"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/fogssbite.wav",
+   "size": 283028,
+   "sha256": "ab0a870d60dd79003aab5cd4fb6f6657fe49b39829d872c49e9779835414f109"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/killanimsoundwav.wav",
+   "size": 741454,
+   "sha256": "b7676b604aed906d8cdea1b9c7674b86a318a6e67a070a21b99cd483f0ae3735"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/staringgaze.wav",
+   "size": 696472,
+   "sha256": "be9bba4cac9f61bee869596a614463bcd208348e66b84acacc1d9741d5640810"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/staticbiosos_duration.wav",
+   "size": 143438,
+   "sha256": "03a731f40801ac93a7dd5752aa0a0020d8daa7a029ab5e7980c7864c3d8c5dc8"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/staticbiosos_end.wav",
+   "size": 561230,
+   "sha256": "0dca78a06b3b1d90e5976f8bfc37bbed7e5cf33fdd328bca9509e4afaffdcc3a"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/staticbiosos_start.wav",
+   "size": 139342,
+   "sha256": "2f770cb717b9a42f5787cb2c84c6c6f7be0482f9fe65ff86dcfd17caf04ad27b"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/step1.wav",
+   "size": 131150,
+   "sha256": "78c27e0fada3134ec41a32014eebe9db701447e6f720cc06f9a1f5e63f967f90"
+  },
+  {
+   "path": "sound/pillarchaserecode/fogborn/whistle.wav",
+   "size": 200782,
+   "sha256": "6e0beef034eef7fb7e6860ec6284f123be7f2ad23e0ff6e856a919363cefae48"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/chargestart.wav",
+   "size": 200782,
+   "sha256": "d3a3dbdda9fcdf1c79349ea052ea8647d50c54573a32c4faf9100e826e957651"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/chargestep1.wav",
+   "size": 221262,
+   "sha256": "037d6da188898514b78b29eb8adac85d700b3df3541c17a2a1fcf7155ec47b16"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/chargestep2.wav",
+   "size": 221262,
+   "sha256": "037d6da188898514b78b29eb8adac85d700b3df3541c17a2a1fcf7155ec47b16"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/endcharge.wav",
+   "size": 168014,
+   "sha256": "297c86eeac24fdd59881be3027110ccc0d34ec1c3d290d81224910c1e3722ffa"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/mxchasemusic.wav",
+   "size": 3408024,
+   "sha256": "32c07bbadcd1faf1586d379e88aae07cafcc8e5748eac42bb9b0ffa2bb113be6"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/mxkill.wav",
+   "size": 929870,
+   "sha256": "6ab1aac8b05edcba7ff76066332343dbec080cbed057f07d42114d2f3b9dd696"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/powhopend.wav",
+   "size": 282702,
+   "sha256": "380f7cbcf8434396c0fd9feaf8806d3e2d2e2bffa20832b105cc3fffb57fdfb7"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/powhopstart.wav",
+   "size": 155726,
+   "sha256": "211e501810ce197ca62c1be57ac1785c1223d93eb980f2f3750e9c9c159d03be"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/slam.wav",
+   "size": 372814,
+   "sha256": "2602f475995757a3d21d8aeebd78e511a65bacd820e57eb5e95e092e4a142856"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/step1.wav",
+   "size": 127054,
+   "sha256": "8ba8ec48bbf03b5d7bfe57c904de6f196609fe60bdcc5a8400b63908bd30f819"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/step2.wav",
+   "size": 143438,
+   "sha256": "590512e9d400741175285d7adc1081818ead89cb5b7e949f5da2225798c4f503"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/swing1.wav",
+   "size": 147534,
+   "sha256": "fe578c94aaee826ecb52aad29322e0b3af6136d5fa96fabc9ebe303fdc0c3313"
+  },
+  {
+   "path": "sound/pillarchaserecode/mx/swing2.wav",
+   "size": 168014,
+   "sha256": "4dfab9c9464ff209c7dff2b02962eb2a2c908c3fb63990184cd19f06d25d6a89"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/chargeup1.wav",
+   "size": 438350,
+   "sha256": "94f36f29a1c953b1d639bf2b1ad098c281808e2d0a11a3cbfbc8d34dc0133b07"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/empower.wav",
+   "size": 917582,
+   "sha256": "fb13b4c63098e593a051d038c61b4390ded835792d3ae5a31d33d2a7e034a378"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/empowerothers.wav",
+   "size": 397390,
+   "sha256": "c02cf27d9925bcee2d082d0159f35e34375fbcf952a278a954feadd783f3f597"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/killanim.wav",
+   "size": 860238,
+   "sha256": "11277608ebbb5b628dc004e78d39cfc8cf833e21c4629f57e4ed90c16f58d739"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/laughing.wav",
+   "size": 819278,
+   "sha256": "6faed3523f5850ec8705cfad873a770a0a5712f9c2242c080e09cb65ac8549e5"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/launch.wav",
+   "size": 741454,
+   "sha256": "728b6207d3392933fd4f68fe177116748045f331e74a61c9e1c97f0d951411d8"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/m1.wav",
+   "size": 290894,
+   "sha256": "6b48e90fab454f9dc68258acee52d045e480fce2315174986a91fc645c109aff"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/missreturn.wav",
+   "size": 577614,
+   "sha256": "de6eac5da8b0eb4260aae0d824d7e927a63090dac4ffcb27a1bdd88b7c04ba91"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/palpercychasemusic.wav",
+   "size": 12615832,
+   "sha256": "31def57dfec2779e9ba4dbade44af67d9ecb9f24f143cefa44c3a9a17af665ff"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/step1.wav",
+   "size": 200782,
+   "sha256": "6c1a47006382b19f557b9d94663da34b11924aaddf44ccee3b35e9d8f12be366"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/step2.wav",
+   "size": 200782,
+   "sha256": "a3f5208326b64c3df01e4edc9b8752cc804cb07d47f24c58681613931f177faa"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/togetherforever.wav",
+   "size": 426062,
+   "sha256": "5014852d7f7a107aeb2fdc66c86f39b8d3717aaf9ed5557f9bcbe8b76a4b5c94"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/togetherhit.wav",
+   "size": 708686,
+   "sha256": "22dab14b65233b6c3954514a84df718a1299c796cb9c5903c5af029283d59c97"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/toy/eqip.wav",
+   "size": 90190,
+   "sha256": "69bde9203ff71728ddb2e8d939e09d2090276a734a565db22583df4a09e35bb7"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/toy/levelup.wav",
+   "size": 127054,
+   "sha256": "36fc8fbdb87071557fef7023d2b284e3e1c44fbef9d56ecf3cdca0338717bce4"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/toy/toss.wav",
+   "size": 61518,
+   "sha256": "766aa00a079134364b1407ddf16e7008e294356847ea16ebfab190411911fe2d"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/toy/unequip.wav",
+   "size": 86094,
+   "sha256": "e6cd72fb90f5f9b43570ca129b52163358a9e6e14754420ec161a4a40eeacf75"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/trap.wav",
+   "size": 376910,
+   "sha256": "ad69a8ec31666f0cc547fd573ceab325cca8b3086994e0ed234d7ce65f028a67"
+  },
+  {
+   "path": "sound/pillarchaserecode/palpercy/wireterrorstart.wav",
+   "size": 1032270,
+   "sha256": "1e6fe4ceb9882a321816861d88ef58e61727f1e8fd71e364373aed0866dfe305"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/eceence.wav",
+   "size": 426062,
+   "sha256": "30e52a652a74ab495c255d73adef4c7e496d833a7dfedada2d813a0f77fce32d"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/killanim_rosemary.wav",
+   "size": 897102,
+   "sha256": "3cd225169e9af132a27383c9b37303ccfe268fbe8dabb1d245fd3f106f24039d"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/m1.wav",
+   "size": 213070,
+   "sha256": "065ec001762b85e2aaf2ecf5a8b5dc5f05ad65db89906e2f82117b2301ed8672"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/outofbodyend.wav",
+   "size": 225358,
+   "sha256": "7f266267cc6bf3eea7f3e2fdd3dd7bb0c0bd685e79937850e6704950b90e6ba2"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/outofbodystart.wav",
+   "size": 213070,
+   "sha256": "98375162e0f6e4105a50a3804e39eb425ae1a52443dda8999020f56c733869e8"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/rosechaserecode.wav",
+   "size": 4366488,
+   "sha256": "8bedf58648f9324cf95336f40472fec7f4887f6591ef8c7ab5b9e16794dc58fa"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/rosemary_outofbody_loop.wav",
+   "size": 348312,
+   "sha256": "7e7003b08beccd34d3208ce2bb4486c75e323891d3e872d40621c853794031f0"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/rosemaryscraem.wav",
+   "size": 872526,
+   "sha256": "685362fa840712e65894b5344171348280b1a21fe46292334542affd33c1e1b1"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/shriekstart.wav",
+   "size": 262222,
+   "sha256": "8c1b119cf196c71a7c4a6fc46fd9565c4cce7daa93566306bbc3ea78c5438c09"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/speedboost.wav",
+   "size": 102478,
+   "sha256": "4d260a3781fcc59d7e9e18cbd8d32ae38a5cf9fd61e6bad38c14667b06db52ea"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/step1.wav",
+   "size": 106574,
+   "sha256": "598ebf1ee46d08445f3bec6a1dfca09d7f35285cdbe7f9a6691db20a818fa4e5"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/step2.wav",
+   "size": 86094,
+   "sha256": "276ed880b3b9cc8a0f0b58594d8bee0e2fb7327f5585a646e215d5354f4c2e69"
+  },
+  {
+   "path": "sound/pillarchaserecode/rosemary/touch.wav",
+   "size": 102478,
+   "sha256": "a2208d1279eab3153826050441d17329a48675d1915de556cb34b99c9a7c1a74"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/attacknoscream.wav",
+   "size": 213070,
+   "sha256": "c11f0ca738ab46d56c4ebf20060d8f534157360749144f080dcbdd80d216845d"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/attackscream.wav",
+   "size": 397390,
+   "sha256": "a8ef494b705f7d55a703c7fe336893ddaedb2299d9e5bfbd17b03060cd4b50c1"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/breathe1.wav",
+   "size": 495694,
+   "sha256": "a3fcd19aa6a7c980ea07d1532ca1a097c9fb53465bc9f3cb618e5d33d595d34a"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/breathe2.wav",
+   "size": 671822,
+   "sha256": "4a4cc5b480f0bb3ee190b4eb9c3aa1cf7d8bcec297702599c36a7818fd42df61"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/breathe3.wav",
+   "size": 860238,
+   "sha256": "dd2f1d32e5bea37ee35dd7f8b978b1e87b43ce46c72bf61e6c8feadb429beb8b"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/custardboiling.wav",
+   "size": 901272,
+   "sha256": "6f509cad088919683138aa60ebb2e24303efb7e5e146374ecd749b5a51472e20"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/custardeffect.wav",
+   "size": 2617496,
+   "sha256": "8e68b9255bb76b146db4a6565c00cb698477601912c08cf1cb158145fc4380f9"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/deploysound.wav",
+   "size": 1036366,
+   "sha256": "81561cc24dcd9db7df52ea817d22e9688e11441d530b08f08daf1d1b1e5faac2"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/drinkingaanim.wav",
+   "size": 884814,
+   "sha256": "9eb986c10c64af2c47d5f713f1df33fc6a4c6e4f9be707b1ca7608d8533f03fe"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/footstep1.wav",
+   "size": 102478,
+   "sha256": "429da067988e0d31cc04f13063fd4679fb60f97d202b648443d0b506ca943c2f"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/footstep2.wav",
+   "size": 77902,
+   "sha256": "affbdeaa3ee5e6f780ce10eb1b5af1928b180d1f12e1d1f62dd633a6a1348369"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/giantattack1.wav",
+   "size": 442446,
+   "sha256": "db77d29dffd30e22fcb7fb91c8353ff1e765a98a6bcd3aac8a27d62fc0689469"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/giantattack2.wav",
+   "size": 417870,
+   "sha256": "d1a5c21828ca923151d3a7c7e39b9f4ebabf1d7f38946dd1336591dc12c38cc6"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/giantstep1.wav",
+   "size": 278606,
+   "sha256": "e3484d42cc63152fa2fd2a3da2ff986354c8861d17a9342bd5029ee6afc55a5f"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/giantstep2.wav",
+   "size": 319566,
+   "sha256": "22aa0c27631fe04c707913e5c2e61a950556e30433f28041daaacf38f74c4e22"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/jumpscare.wav",
+   "size": 1871950,
+   "sha256": "e85d64e28d0b2e37d99477ef8cbbbee255e41d0075aa4e8122324bcabfa7032b"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/puddleexplod.wav",
+   "size": 671822,
+   "sha256": "057353dc6275527fc7a1e79a242d7066b50c725410ee09ecb5bbea811fe7132f"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/rockbreak.wav",
+   "size": 368718,
+   "sha256": "4da896ebb1e3ab04ceb13538f41b5141bfe8f6c4e2515ed182ef5fde47a39f78"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/screech.wav",
+   "size": 368718,
+   "sha256": "18abaec8b5d2d6347c9abec43e5570d617a99d6eb0e3d07ed4708da00e69b001"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/stricken_theme.wav",
+   "size": 5423256,
+   "sha256": "71ac3afb270ff47b4bee7abf24ab84738090aa3ed76c485a9d71c6c9941c76f5"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/strickentankchase.wav",
+   "size": 4346008,
+   "sha256": "6d0aaa68bfb6d21c84d1cba32dd2a47df575deee487282fb8452bd5f9d027104"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/stricktransform_in.wav",
+   "size": 913486,
+   "sha256": "8b8444645c25dba982bc57f65621e30c75b510dd46ce58d6a4766f50ed413d15"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/stricktransform_out.wav",
+   "size": 1130574,
+   "sha256": "c135cc19309e25b44e943d726f0a357a1a0f7ebd77bb9b503e7cd9e5d5da93c2"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/tankjumpscare.wav",
+   "size": 1126478,
+   "sha256": "16b86d261c9fb91fbc6fd2fff9ee361c885d7b1e34f9d09b7316de0af993e068"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/tinkyinfectedscreamloop.wav",
+   "size": 1908888,
+   "sha256": "f0b1fc091c7df52a08e771c7961251e4d51e7adfb317ff52ff731f71eaec65e3"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/tinkyjump.wav",
+   "size": 1118286,
+   "sha256": "8c66eece38d3816c40dae5157425632e00696e49d344c33229512f5fca88e595"
+  },
+  {
+   "path": "sound/pillarchaserecode/stricken/tinkythrow.wav",
+   "size": 790606,
+   "sha256": "2432c6364b14d7f5ea20c17b7d58d2c5dc1487f1399e2342369200c8466fcc23"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/burst.wav",
+   "size": 733262,
+   "sha256": "a03eceb47505aa846e212f56552b957a28a5ebb352660f49068f75d02a87e747"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/burst2.wav",
+   "size": 565326,
+   "sha256": "88845909c096ff5fe1eac38f3b72bc0f8494c2e21f68039b786d9625a93f8942"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/burstchargeup.wav",
+   "size": 602190,
+   "sha256": "7e841d9944747e7f3be78ab04606cb571cc467f6315443e740c1e1439ebd248d"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/chargeup.wav",
+   "size": 643150,
+   "sha256": "f631a09e69ea017582566489b8d3e292b55c835ac06990397bed49b56dfaf7f4"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/firespraystop.wav",
+   "size": 491598,
+   "sha256": "79e21bf9715faba7126b612f73b4c682354e8f6a00f4d7acd8e4c21a71593d24"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/flarechargeup.wav",
+   "size": 483406,
+   "sha256": "38a3ddf44879b417b6b27fd923847a8c906cbcc5bef3a6021715f7df8f098e1c"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/flarerelease.wav",
+   "size": 536654,
+   "sha256": "a656b37818c586a81bd5107cabd0833bde986135e7b9d8d3d9171f1ed8698044"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/m1.wav",
+   "size": 168014,
+   "sha256": "d1c91b680f337a1a2e986514b18074a3db4a2e8ab14dd8e0cbbda6ed1cc610d7"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/persucution_start.wav",
+   "size": 458830,
+   "sha256": "f1a532b54d6995717654b1e6556432268edadfe349eaf31d2f594c618e5853fb"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/pulsesoun.wav",
+   "size": 573518,
+   "sha256": "0234addaa636a86497a349c536a22c32bc317fcc5ac806c0487913669247bec7"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/radiation.wav",
+   "size": 2601038,
+   "sha256": "439be2e6ade0924e85ea5b69bcac3a7df5fb1645a6b9b19e348fce75758402f5"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/slumberstart.wav",
+   "size": 454734,
+   "sha256": "64036ee0c65f7649b9e590fa9c58d80daa8e5db2ca1c137085d5c99e662efb42"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/step1.wav",
+   "size": 86094,
+   "sha256": "8e1c63bb39d93a9e2330d5825c360715e91b6f88afda1c40530df280daf8d468"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/step2.wav",
+   "size": 77902,
+   "sha256": "548f997c3109b31f686758c33126b2c81065084d7411eabd396182d58916eccf"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/suitmationschasemusic.wav",
+   "size": 8470680,
+   "sha256": "6a4d2487868b593bb562db892b4a5df83ef01fef4c475bad19b19ca305dab33d"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/suitmationskillanim.wav",
+   "size": 1126478,
+   "sha256": "0e1c38985d9745353f6fb9ecd9d90d2e95aff6f6f0f2bbc955f19eb476d2569c"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/suitmationsspray.wav",
+   "size": 4333646,
+   "sha256": "664fded4dc536d890bfe0ce0c91578b283d76c9a005333ed8ea305841b48c2a1"
+  },
+  {
+   "path": "sound/pillarchaserecode/suitmations/wakeup.wav",
+   "size": 307278,
+   "sha256": "a2451775e7124a42348caf8f59927cd9ee7bdc47395298715e9e3aaade9023f4"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/chargestarttrig.wav",
+   "size": 483406,
+   "sha256": "42a50986d31a062cc53167b81b5b9b3fdcd4f81a89f5fc0a222ba61c6708f631"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/chargestartup.wav",
+   "size": 188494,
+   "sha256": "713f381d57867a10c9cefb1048bdbb9ef6e979e6f3b54267e28b122926d114f6"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/cloneteleport.wav",
+   "size": 335950,
+   "sha256": "1c172f770781186fbf6bd3ab70fb6016b74ce47dcb9710050bada1fda82cba25"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/demonicwarp_end.wav",
+   "size": 294990,
+   "sha256": "144bdc2f9d3ed01cb4e063d83c7ee3c0d617c46d6fdc9e1f678bd81e62516b07"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/demonicwarp_loop.wav",
+   "size": 749720,
+   "sha256": "67b091d63b4f40f43881cbc139aba0aa13b4be15126d9b4a01e6391316a33062"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/demonicwarpstart.wav",
+   "size": 282702,
+   "sha256": "3b266cd4acdc90b593c3c67ca9e48704ccb172cfb4016f9f6d3d44614fd5a8a3"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/eyeblast.wav",
+   "size": 303182,
+   "sha256": "550fad15f74cb4ef4881df70c1086f16146ef6005d7abdd9a49b2c2ca83fa93b"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/impatientidleloop.wav",
+   "size": 1130648,
+   "sha256": "d4224fbf9ce603144f0e3ac70d496f8f60fb8f6c030fd0aed122107c875e7c04"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/ragestart.wav",
+   "size": 389198,
+   "sha256": "fc5f1a4ad5d25be107eeaf695a416b49e796d74fcff16ad00f1e582d840acfba"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/snap.wav",
+   "size": 303182,
+   "sha256": "242967b7aa4fd2ecc8b09d0aa0436cae431f8f94be4623362128a4c50a456a1b"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/summonclone.wav",
+   "size": 344142,
+   "sha256": "e85520a6098974360196104435c4fe24433df4aee4676a40efbc3ccd960e0552"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/truthbindloop.wav",
+   "size": 331928,
+   "sha256": "64860434fb8f01ce3c37553f3f25a4b1650eb9e9c8ac2447304c5bb1859258eb"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/valemchasemusic.wav",
+   "size": 4411544,
+   "sha256": "d966f2f6b4d9465b8ad130147eedca2b6a568e3327997f48c8aa6af72eaa97f2"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/valemkillanim.wav",
+   "size": 995406,
+   "sha256": "49a901c02ad2b130c2de61b8844c3a59b707ca7360adf53608dc3a848fc08976"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/valemstep1.wav",
+   "size": 139342,
+   "sha256": "151024dae0010c10f5c3f4ef8a0075eea785f2289c68913844e56cf264f9c124"
+  },
+  {
+   "path": "sound/pillarchaserecode/valem/valemstep2.wav",
+   "size": 131150,
+   "sha256": "d89ef471725d2e6a6154c279919e7745e903dcb67ae946518f9d0447830449c8"
+  }
+ ],
+ "skipped": []
+}
