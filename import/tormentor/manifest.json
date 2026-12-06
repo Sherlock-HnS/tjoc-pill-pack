@@ -1,0 +1,245 @@
+{
+ "gma_title": "[PILL PACK] TORMENTOR",
+ "gma_description": "{\"title\":\"[PILL PACK] TORMENTOR\",\"type\":\"npc\",\"tags\":[\"fun\",\"roleplay\",\"realism\"],\"ignore\":[]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/include/stalker_pill.lua",
+   "size": 127478,
+   "sha256": "a5ed97990cfd2ff1c586a0738bea7a9725146871de451146598a127b98a03dc4"
+  },
+  {
+   "path": "lua/autorun/stalker_pill_loader.lua",
+   "size": 715,
+   "sha256": "24e5db9d4f8dd7df186235e68b93a47525d45b49dfe133760e7af383ab4e4509"
+  },
+  {
+   "path": "lua/wos/anim_extension/extensions/wos_stalker.lua",
+   "size": 139,
+   "sha256": "c494c9b4ca819219df5fd8e9e62965741ee3e768f528c8ca344dee43f1ad5a83"
+  },
+  {
+   "path": "lua/wos/dynabase/registers/stalker_register.lua",
+   "size": 379,
+   "sha256": "642dc31e4485763d0fcc20151698101c0135fee03d7c600e63149c4f21c687d5"
+  },
+  {
+   "path": "materials/blast/stalker/acceleration.png",
+   "size": 177548,
+   "sha256": "a1abc9d70515e7f36aa9946737ced64548ce3eadaf36f04c36fe951d1b13c558"
+  },
+  {
+   "path": "materials/blast/stalker/kill.png",
+   "size": 122225,
+   "sha256": "cc66eae390ae2c36588acfcde88e78965511104762f949911d952d0c1a3fd5d6"
+  },
+  {
+   "path": "materials/blast/stalker/mouse1.png",
+   "size": 37976,
+   "sha256": "c31fc5156a6d94b9320fbdaf5415fbc7f15cf9902802d39aee4c8f5ed630ae0a"
+  },
+  {
+   "path": "materials/blast/stalker/mouse2.png",
+   "size": 39096,
+   "sha256": "af79d8d41c0831402939a0e0e0df33c94e9947313683623215952fe53961e38d"
+  },
+  {
+   "path": "materials/blast/stalker/pulse.png",
+   "size": 86099,
+   "sha256": "6a547d924446e12803b2ecde8d16db7a525fb6b6cb1d8fd341f47ee3eb52ac16"
+  },
+  {
+   "path": "materials/models/blast/stalker/arms.vmt",
+   "size": 430,
+   "sha256": "3245da390ee6f1ac94b134bb77eca87837470872d43bd65d5c1373981fa41d52"
+  },
+  {
+   "path": "materials/models/blast/stalker/arms_albedo.vtf",
+   "size": 5592624,
+   "sha256": "9bb76baed84475ceb6c5d106c085cce89479cb2b1661d6b144cece50d4304584"
+  },
+  {
+   "path": "materials/models/blast/stalker/arms_bump.vtf",
+   "size": 5592624,
+   "sha256": "691965d9bd6ba9fd0d3ff1262e8b331eec3a176433b1fcf85c49a4b026c4c4eb"
+  },
+  {
+   "path": "materials/models/blast/stalker/arms_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "a2c3f5d8c8c016d0034408d0f6337c93ca91d7475c52bca544d68bfc3853cbee"
+  },
+  {
+   "path": "materials/models/blast/stalker/body.vmt",
+   "size": 430,
+   "sha256": "309954b109fe426820ba56320340b20e3a25db128dc74abe8a45d557f2074f1d"
+  },
+  {
+   "path": "materials/models/blast/stalker/body_albedo.vtf",
+   "size": 5592624,
+   "sha256": "06134f8fd6bd7b74b7a488e5a6bd280570377f79b3f3383888cad34b2744e1fd"
+  },
+  {
+   "path": "materials/models/blast/stalker/body_bump.vtf",
+   "size": 5592624,
+   "sha256": "b84899238c8f63f11b553d95d7cb0e2423fe5840f2f36d5648bc7464e31ffa0c"
+  },
+  {
+   "path": "materials/models/blast/stalker/body_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "e9c614710adde72c7fd7000ca9b2511a53e33d10e450292a560cb898eb39ac8e"
+  },
+  {
+   "path": "materials/models/blast/stalker/feet.vmt",
+   "size": 430,
+   "sha256": "715813f33addfb6c4733147c43f74f8f9f5bc4e32e1b0858b89b8f5ba2e8dafc"
+  },
+  {
+   "path": "materials/models/blast/stalker/feet_albedo.vtf",
+   "size": 5592624,
+   "sha256": "34bb2e54c925fc536c01fe12ff3418677e22b355c29a0c7ac110be0eecb7b0e8"
+  },
+  {
+   "path": "materials/models/blast/stalker/feet_bump.vtf",
+   "size": 5592624,
+   "sha256": "95c5bbe09d64a1e8ed02b386601701f12954b6d63d29977687ba1098fda0c2e2"
+  },
+  {
+   "path": "materials/models/blast/stalker/feet_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "23d7fc511acd03c834096b762e54530cb814fd9682982c285f48a69705357036"
+  },
+  {
+   "path": "materials/models/blast/stalker/hands.vmt",
+   "size": 433,
+   "sha256": "ba60235e2be0d1ea4e4f2e1aefd09c3216b21f2e15d77d3cd4baf743b0273269"
+  },
+  {
+   "path": "materials/models/blast/stalker/hands_albedo.vtf",
+   "size": 5592624,
+   "sha256": "4a8a6139310be2c0c9b7defa4c0dd62e8d574b0a2471f29d7504a162c534882c"
+  },
+  {
+   "path": "materials/models/blast/stalker/hands_bump.vtf",
+   "size": 5592624,
+   "sha256": "658ac270e6fcbaa68b01b519fca515308c652eafaa1e01f0185c7dbe074cb6d8"
+  },
+  {
+   "path": "materials/models/blast/stalker/hands_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "3e20f74ed59dd32784ff0b48b080a5190529128f243ad24a7e9f1fb5824dc056"
+  },
+  {
+   "path": "materials/models/blast/stalker/head.vmt",
+   "size": 430,
+   "sha256": "ad516b39bb6ee544cac5eaeb0cb2e07f6fc4acf001afb339737f999916710fa3"
+  },
+  {
+   "path": "materials/models/blast/stalker/head_albedo.vtf",
+   "size": 5592624,
+   "sha256": "2b91adbaf8582c9fba218ff2daff1d173e6ce9399eed73956c3207349a6216cf"
+  },
+  {
+   "path": "materials/models/blast/stalker/head_bump.vtf",
+   "size": 5592624,
+   "sha256": "0727d13e598c62e13fa0fa53daabcc6ec6c66d66a344a3ceb314a4db2d5caa7f"
+  },
+  {
+   "path": "materials/models/blast/stalker/head_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "38e4f113aafde21500b7d2e7dc6b956ee93a6809ef5d7c08b6ece3c5e1d569af"
+  },
+  {
+   "path": "materials/models/blast/stalker/legs.vmt",
+   "size": 430,
+   "sha256": "b213f314d877e053015d2f32a7995b6fdca3f67d0c5511ad0d7b56c2ada89f8c"
+  },
+  {
+   "path": "materials/models/blast/stalker/legs_albedo.vtf",
+   "size": 5592624,
+   "sha256": "ce45ae49db480fe81176bb628e9508b70941ae3c9608b14526550112634cec9e"
+  },
+  {
+   "path": "materials/models/blast/stalker/legs_bump.vtf",
+   "size": 5592624,
+   "sha256": "2aad197c5197d5560748bbb1bcf497a793b4c109fa3642785442dadfdcee85d2"
+  },
+  {
+   "path": "materials/models/blast/stalker/legs_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "e549ee2bd346cfae00a57393f802c65e440cdb54f5ead9d6fc861c716ce9d280"
+  },
+  {
+   "path": "materials/models/blast/stalker/neck.vmt",
+   "size": 430,
+   "sha256": "fd6df76131e0433c0ab79029e32c50a8d91bb2b1d83d47852a554fc3b4edd80a"
+  },
+  {
+   "path": "materials/models/blast/stalker/neck_albedo.vtf",
+   "size": 5592624,
+   "sha256": "62116e6bf793be059bb62f229efce5ee22723f4e1c058645cb176bd55c6ad862"
+  },
+  {
+   "path": "materials/models/blast/stalker/neck_bump.vtf",
+   "size": 5592624,
+   "sha256": "86560c50c3da1626f91b067f97f40cc83d4211d5b37c48516f244599af0414e2"
+  },
+  {
+   "path": "materials/models/blast/stalker/neck_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "65d2df31943517868e300f24a3e65081583a9f77cabd8c48c96623e971776eda"
+  },
+  {
+   "path": "materials/models/blast/stalker/teeth.vmt",
+   "size": 433,
+   "sha256": "7567c39e21bc81a22fecaa9ffc43a6941f7f875208b48677825e85c9a1209f7b"
+  },
+  {
+   "path": "materials/models/blast/stalker/teeth_albedo.vtf",
+   "size": 5592624,
+   "sha256": "2955cf63d44b0c86fce078327090660673f631b1dd74f88a9dfa301ccb72fe19"
+  },
+  {
+   "path": "materials/models/blast/stalker/teeth_bump.vtf",
+   "size": 5592624,
+   "sha256": "3cfa4330f3fc08d5d7cb5c5b842e3ad42c60830495f59bb97d9db6a0122ba4aa"
+  },
+  {
+   "path": "materials/models/blast/stalker/teeth_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "2f9e9fc9b40a38c47ce5b37f5f974bf764daa70e8b688a68643772b3d189f80d"
+  },
+  {
+   "path": "models/blast/stalker.dx80.vtx",
+   "size": 470303,
+   "sha256": "8548900280e100b199ff7a5f1c4ecf6c15cdcab1a98ea63803c7d2408eee0806"
+  },
+  {
+   "path": "models/blast/stalker.dx90.vtx",
+   "size": 467048,
+   "sha256": "2f83101e13cc30e4b7db1b14b45f0d3ded0525c1645c697177125edf9ce6712e"
+  },
+  {
+   "path": "models/blast/stalker.mdl",
+   "size": 616728,
+   "sha256": "f435d60c23e1111e61e954e44faf66a781000a3ce7d0e791135a87258bab27e6"
+  },
+  {
+   "path": "models/blast/stalker.vvd",
+   "size": 1512512,
+   "sha256": "bf8ce8a5f40eb4b533e062c809b0e5299fbf0a8eff7b85615c5e3df2ec5993c7"
+  },
+  {
+   "path": "models/player/wiltos/anim_extension_stalker.mdl",
+   "size": 112380,
+   "sha256": "8d180e77706c8133a895ad30e64f1bae63019f1f25a199ea2e3305498793b678"
+  },
+  {
+   "path": "sound/blast/stalker/tormentor_kill_2.wav",
+   "size": 893966,
+   "sha256": "382b31f7a36a16e4d946b4b979376b6dc52a73ba826ffa0869be6d5cb36e18c2"
+  }
+ ],
+ "skipped": []
+}
