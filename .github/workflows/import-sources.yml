@@ -5,7 +5,7 @@ name: Import Workshop sources
 on:
   workflow_dispatch:
   push:
-    branches: ['claude/pills-import']
+    branches: ['claude/inspect-deps']
     paths: ['import/ids.txt', '.github/workflows/import-sources.yml', '.github/scripts/**']
 
 permissions:
