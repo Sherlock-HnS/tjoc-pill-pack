@@ -34,7 +34,7 @@ jobs:
           STEAM_PASS: ${{ secrets.STEAM_PASS }}
           STEAM_SHARED_SECRET: ${{ secrets.STEAM_SHARED_SECRET }}
         run: |
-          set -uo pipefail
+          set +e -uo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           DL="$HOME/sc"; mkdir -p "$DL"
@@ -60,7 +60,8 @@ jobs:
               echo "tentando com a conta Steam dos secrets"
               fetch_account "$id" || true
             fi
-            file="$(ls "$item"/*.bin "$item"/*.gma 2>/dev/null | head -1)"
+            file="$(find "$item" -maxdepth 1 -type f \( -name "*.bin" -o -name "*.gma" \) | head -1)"
+            ls -la "$item" || true
             if [ -z "$file" ]; then echo "::error::sem arquivo baixado para $name ($id)"; failed=1; echo "::endgroup::"; continue; fi
             ls -la "$item"
             sha="$(sha256sum "$file" | cut -d' ' -f1)"
