@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture		"models\Blast\CaptainClark\Eye_albedo"
+	$halflambert		1
+	$phong				0
+}
