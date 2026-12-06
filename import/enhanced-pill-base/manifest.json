@@ -1,0 +1,1060 @@
+{
+ "gma_title": "Enhanced Parakeets Pill Base",
+ "gma_description": "{\"title\":\"Enhanced Parakeets Pill Base\",\"type\":\"vehicle\",\"tags\":[\"fun\",\"roleplay\"],\"ignore\":[]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/ppp_dev_iconmaker.lua",
+   "size": 2935,
+   "sha256": "f64cee0b7bdec41ca53c9a38e8f14b0aeaa1b9540943125d508acc15bdf90986"
+  },
+  {
+   "path": "lua/autorun/ppp_dev_voxgen.lua",
+   "size": 11256,
+   "sha256": "f60e0d471ccb8787c14300d8700306d0b11082642918d7887dbcb6286f513555"
+  },
+  {
+   "path": "lua/autorun/ppp_include/drivemodes.lua",
+   "size": 12039,
+   "sha256": "ef132c3b0ee606baf33ec2329b41099dc59cf483c9233df8a383ea68b742c4bd"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_360_noscope.lua",
+   "size": 4506,
+   "sha256": "b0e128c9d155685a3fdfce84722e81f297f17c70ef797c7175e7c2f79a3b2012"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_antlions.lua",
+   "size": 4762,
+   "sha256": "c436c04b4da035c368b37ab9bd3e9e39ef4a8ad37144c9f23fe8e9d391bf4aad"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_birds.lua",
+   "size": 2960,
+   "sha256": "7309b9c5fe005069a9594b07b364196bda3098c4f1b6b29b5c6b9a7e0a85cb24"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_combine_misc.lua",
+   "size": 2982,
+   "sha256": "9da94833ca47a2cbb7b30a5fbb7ec96ad8c1ff8a6d171f1c99b2d5988b1a5b5c"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_combine_new.lua",
+   "size": 5760,
+   "sha256": "384386a20caa6483558f303f30a2afbc40ee144208657489838fea5be66dfa78"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_combine_phys_large.lua",
+   "size": 15369,
+   "sha256": "90a3f6c25b132ab2132dbbc3c833d3b7e6dc6c152c91149496e2984fe07f94ba"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_combine_phys_small.lua",
+   "size": 11993,
+   "sha256": "5915df17a28779fadd85ec78cf2a3e3fcf0e620fefcd12a35d22245cfec37049"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_combine_soldiers.lua",
+   "size": 8260,
+   "sha256": "e05e00794977575980445a26eb48be86fc129b3bf0da5a49b61eca39b3926a06"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_fun.lua",
+   "size": 12208,
+   "sha256": "edec42c190e5383b19afb24be08666f02a2fa0ee90cbe250a1438dccb443ae26"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_fun2.lua",
+   "size": 12029,
+   "sha256": "d5546dddac2750f2aa11bfe4796e8008a18720e5f0ea837ef1a96df9821236b7"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_fun3.lua",
+   "size": 8362,
+   "sha256": "695b1b8295360d4ef44fce18224c5fafd3978f1d721e9ae4bed4c569049c4598"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_headcrabs.lua",
+   "size": 6777,
+   "sha256": "8471c067fbdd93d6d8300bdd9891d411b7419148aa3417db63dc22ae3cad3e8f"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_jake.lua",
+   "size": 14490,
+   "sha256": "2229ce8b56431d6af53a1b21e3685df0fe99a0290e211c489d40020c877b56f7"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_resistance.lua",
+   "size": 9681,
+   "sha256": "0364dfcc4c1de7b26a13720636e43ae0579f18f99236a33d8ad729e803ce88ce"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_resistance_heros.lua",
+   "size": 15173,
+   "sha256": "c8897d2b337ea1b95e2790271ef2c5afe55acfabb45fcebdc3bb5905fb334cdd"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_vorts.lua",
+   "size": 3118,
+   "sha256": "bd6a7c0953c7bb22ea5ca14120393b3bd362940b1e56624939d1daab9e521a4a"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_wild.lua",
+   "size": 8098,
+   "sha256": "81dc5df8b1f5ea2bdd28cf73b29d6077ea225b7420693f4768d5591e2248fa7a"
+  },
+  {
+   "path": "lua/autorun/ppp_include/pill_zombies.lua",
+   "size": 8986,
+   "sha256": "5c5ce7e5d4cc7432d3fbee6e586d9f883e4cd48e39285badabd3ed3ae5be93c3"
+  },
+  {
+   "path": "lua/autorun/ppp_include/vox_lists.lua",
+   "size": 98690,
+   "sha256": "effa3762664b97aa4f87def6ab6337609f0f230a4511e774ce9cecb1b495d6b7"
+  },
+  {
+   "path": "lua/autorun/ppp_master_autorun_2018.lua",
+   "size": 88,
+   "sha256": "6390ff2554cdcccc4677e12b1bd965d55cab7611e45cd59c9e4c45ff86812b9e"
+  },
+  {
+   "path": "lua/autorun/ppp_pack_core.lua",
+   "size": 1289,
+   "sha256": "f5b7633e17f6fda9780b8a796fb21134b0f1497ad966c7957fe2380d1cca5e44"
+  },
+  {
+   "path": "lua/effects/rappel_line.lua",
+   "size": 684,
+   "sha256": "ffb78cb27412f8b578e76f2e041ee420ef7159504f1db534ec20746bef626fb9"
+  },
+  {
+   "path": "lua/effects/warp_cannon.lua",
+   "size": 2078,
+   "sha256": "b214df2367614d3bb514dcb39b772a1d4a70f908385723afc765fa43605d4ac5"
+  },
+  {
+   "path": "lua/effects/wow_doge.lua",
+   "size": 1211,
+   "sha256": "9f11394ae70d692b503f78dfa56ee02722007b01fb123d1f87c8e309d0e4c0ed"
+  },
+  {
+   "path": "lua/entities/pill_attachment.lua",
+   "size": 405,
+   "sha256": "3c7b38e6c22589636574cacef9fa080ca43ee00553caf776f0a3641454b4aea8"
+  },
+  {
+   "path": "lua/entities/pill_attachment_wep.lua",
+   "size": 938,
+   "sha256": "b397cc4f6799d22b06316cb4b99eec23495d5d6d448244d802fea2849baa8d80"
+  },
+  {
+   "path": "lua/entities/pill_attachment_zed.lua",
+   "size": 651,
+   "sha256": "cca1a291eea108aa0793ae97b23f78caea2b1b76b05037b6fb62fc3c1b3617b3"
+  },
+  {
+   "path": "lua/entities/pill_barnacle_tongue.lua",
+   "size": 1141,
+   "sha256": "5446d5e5d026d2c0b5c79cb83a9193bd8aec2b458bbd1ca0aa4f4d6426127584"
+  },
+  {
+   "path": "lua/entities/pill_dropship_container.lua",
+   "size": 3948,
+   "sha256": "93c721bd91a67f280b366303d9772b0545efa975e64b4bb6e0a3723de9b4350d"
+  },
+  {
+   "path": "lua/entities/pill_dropship_strider.lua",
+   "size": 4584,
+   "sha256": "ca13458aa64bafe3939fe8284fde77d229c2684a3a28001911bf9a8c4947873f"
+  },
+  {
+   "path": "lua/entities/pill_ent_costume.lua",
+   "size": 40000,
+   "sha256": "432b286fe8e3e09e972c9e3e5d36ccc70a0b185b53a5a2869ddd14d1d880f56e"
+  },
+  {
+   "path": "lua/entities/pill_ent_phys.lua",
+   "size": 19389,
+   "sha256": "a77d30e573f437d1b479beac18e874e706a36f6e8981781a9e027fefe9aea382"
+  },
+  {
+   "path": "lua/entities/pill_hopper.lua",
+   "size": 6991,
+   "sha256": "5bde15a224b878f924557bf1b0b79bf7d07cb09792d648dfc4d905901b9cc14e"
+  },
+  {
+   "path": "lua/entities/pill_jumper_combine.lua",
+   "size": 2646,
+   "sha256": "98dbaeec9b4f64a88a2578a2f34e60781b69ff181e8c8a78091842c5a2390d1d"
+  },
+  {
+   "path": "lua/entities/pill_jumper_headcrab.lua",
+   "size": 974,
+   "sha256": "2cf78f955e2ecd4bf183b88dd18e8bb50292a72253013106440ce7c2024a864c"
+  },
+  {
+   "path": "lua/entities/pill_proj_arrow.lua",
+   "size": 1016,
+   "sha256": "6e89a0c61b162c9ae5b2a523edc802381c49456f54fe985419bcbd0eeefa0d3a"
+  },
+  {
+   "path": "lua/entities/pill_proj_bomb.lua",
+   "size": 3230,
+   "sha256": "c23690ccd69b7969d36c02c7f993ae6a6093f10f0634e5d92eda0347ae77c88d"
+  },
+  {
+   "path": "lua/entities/pill_proj_energy_grenade.lua",
+   "size": 927,
+   "sha256": "821ae3f2d29ce9a6bec6b64209dd580e422bfd40b2802f4dababc1193032a45f"
+  },
+  {
+   "path": "lua/entities/pill_proj_prop.lua",
+   "size": 1093,
+   "sha256": "9fbdc5812690d05d5d7463e4de31383635c53c92a727e721a88d00efef7e42d8"
+  },
+  {
+   "path": "lua/entities/pill_proj_rocket.lua",
+   "size": 3189,
+   "sha256": "e621bcfe61951286732dd4d80970312976fd842993d84019c3945a0773994ae1"
+  },
+  {
+   "path": "lua/entities/pill_puppet.lua",
+   "size": 1519,
+   "sha256": "f5842bf79324660ba19155c2c50820e45715e91c9c5ad50fc497b192cd34c162"
+  },
+  {
+   "path": "lua/entities/pill_target.lua",
+   "size": 3694,
+   "sha256": "f0adf5b76b2a9dcc1d059813d8ee56e481924b3b390e4e79472963d60e4c128a"
+  },
+  {
+   "path": "lua/entities/pill_worldent.lua",
+   "size": 1633,
+   "sha256": "a7f5f369bedccad4b3d589820b077f69abe3b07bbd969a965648e154b68d5356"
+  },
+  {
+   "path": "lua/includes/modules/momo.lua",
+   "size": 49,
+   "sha256": "6147cb012ae196301b2f17b7c742c551bee6a9df4a7a7c93b9699d5548b6fb11"
+  },
+  {
+   "path": "lua/includes/modules/pk_pills.lua",
+   "size": 44734,
+   "sha256": "713688ea3f36d6a42ba35cbf9eada6a5947376d1bb607707f7b567bea093ddc1"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/console.lua",
+   "size": 2112,
+   "sha256": "4d0feece658a54e1efa105b751088ace7677e3717fcd4f059ca6c52d3a67ce8d"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/join_prompt.lua",
+   "size": 301,
+   "sha256": "ab0f5db454ea1b3cea09e03114dc3dd5aa44330996555aa08dd96f4eda69c1f1"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/locomotion.lua",
+   "size": 2073,
+   "sha256": "c593d17b6db5738083b17b373f67450a38fbc9d63ab2d937b308787cbe12b13c"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/nocompat.lua",
+   "size": 6352,
+   "sha256": "fa39e1866bb2751c34ff97ed77ebd5659306c7436ce7baab813faf6d7f86fe6f"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/restricted.lua",
+   "size": 1565,
+   "sha256": "7a148ebd8c893f504287771efcc631a48a9070a87fa32dcd844ad41fbc3a10b9"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/sv_ai.lua",
+   "size": 6168,
+   "sha256": "425e696fa30281adb0f718e4b97bebb212c4ea06ef4666d76bc7cd161bb663df"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/tf2lib.lua",
+   "size": 638,
+   "sha256": "ab76dfa192d23e0a2df4dfbdc96ac4f287c268d0ee9bf6a576a758c43870df3e"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/util.lua",
+   "size": 3325,
+   "sha256": "dcc9ae030056bcd5376597ebb9367567f9bcc014a469ab600ec249702a712353"
+  },
+  {
+   "path": "lua/includes/modules/ppp_includes/vox.lua",
+   "size": 6373,
+   "sha256": "ce914e0d69316674dee1affe01893c30b90b9f1bb6270792779236bc0871cfcc"
+  },
+  {
+   "path": "lua/weapons/pill_wep_alyxgun.lua",
+   "size": 3271,
+   "sha256": "059493bfc7699656c350f58a12103cb3aa608d08db6a50c773819d42a9a63097"
+  },
+  {
+   "path": "lua/weapons/pill_wep_annabelle.lua",
+   "size": 1498,
+   "sha256": "84331e7c25fb5f27c1dc21ab65350f5337b25ae96fa8d5469dd966c6a48ea8cb"
+  },
+  {
+   "path": "lua/weapons/pill_wep_holstered.lua",
+   "size": 570,
+   "sha256": "2c44ef05fd9eee08bd2555f937b45f0883a3c4d773c6d2eb069ca9ae04ce3345"
+  },
+  {
+   "path": "lua/weapons/pill_wep_morphgun.lua",
+   "size": 3725,
+   "sha256": "e9dfd37bfd51ca1ed4cbfb3e134946be0f77f3edaea5cda532af80d839bbdb52"
+  },
+  {
+   "path": "lua/weapons/pill_wep_pro.lua",
+   "size": 1727,
+   "sha256": "75c14569068daa174613357bdbcdf69519b4d403c17a8185cbb4e4af90d90b58"
+  },
+  {
+   "path": "lua/weapons/pill_wep_translocator.lua",
+   "size": 1874,
+   "sha256": "bc21a2945e940ba16d0a85aa4a73431c6a351692b7735543735aaee3fdb1592c"
+  },
+  {
+   "path": "materials/entities/pill_dropship_container.png",
+   "size": 46469,
+   "sha256": "6e0fae93f93646d88189cb3c6c0f2acbc4a4b1ca36533d0ed47a383c79b7fde1"
+  },
+  {
+   "path": "materials/entities/pill_dropship_strider.png",
+   "size": 46404,
+   "sha256": "ebf0f9b9f27b6b41959ffa9848f1be43053f4d472c8196640a34e71910da2d31"
+  },
+  {
+   "path": "materials/entities/pill_wep_alyxgun.png",
+   "size": 46790,
+   "sha256": "87d78ee721a87e24aab7fc914942438477c61dd291793ba94b8d7a0fcbb1f220"
+  },
+  {
+   "path": "materials/entities/pill_wep_annabelle.png",
+   "size": 37168,
+   "sha256": "52a447d1c6c590aee5808f7aa43806dc0b546043c7419483a5062c05cb5948d2"
+  },
+  {
+   "path": "materials/entities/pill_wep_translocator.png",
+   "size": 33869,
+   "sha256": "8686445d72850253b7150db7a37247e137389f9d69b5f055e56186cbf1d196bb"
+  },
+  {
+   "path": "materials/icongen/back-conga.png",
+   "size": 19034,
+   "sha256": "b7113c906ed7d7c283f173ba25851aa71e0faca6d2783f05f190b77089dae36d"
+  },
+  {
+   "path": "materials/icongen/back-doge.png",
+   "size": 68292,
+   "sha256": "bcd184c1da06d3bac5344aa0229302eaf96ba98d22718b9754a9b695ed1bb5ab"
+  },
+  {
+   "path": "materials/icongen/back-ent.png",
+   "size": 761,
+   "sha256": "bb9779db71f82057f53dcf0b35d796815e57d5d290d6bd87d39c8db4b9ef154c"
+  },
+  {
+   "path": "materials/icongen/back-keet.png",
+   "size": 98040,
+   "sha256": "0b873797acc2814bb7bc03edcdfeb748574c1e445597ac414a30e67609ea3681"
+  },
+  {
+   "path": "materials/icongen/back-wep.png",
+   "size": 923,
+   "sha256": "1634277562382e2d31973acdd358262a8e3e1488a8fe361d4fa582812233586f"
+  },
+  {
+   "path": "materials/icongen/back.png",
+   "size": 4817,
+   "sha256": "dfbed3122ea0458b6da3c218fe629c6d28c34802b6b79a78ce2b68ab7b80ab7d"
+  },
+  {
+   "path": "materials/icongen/front.png",
+   "size": 28024,
+   "sha256": "82a3e643b3ea981a186e2133b2096b4c904e1e600506c40f9bf07f08adad02f2"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_0_delay-0.04s.png",
+   "size": 471,
+   "sha256": "c719954a1dfa65e8fe3258d43c47d340447a38d299ea162366f3efe125608faf"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_1_delay-0.04s.png",
+   "size": 468,
+   "sha256": "ce72582a7e61dde515b15cca7a122426905554b925d166513c97b9b48364c066"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_2_delay-0.04s.png",
+   "size": 472,
+   "sha256": "691e0bf1f72eb68d8f74158347fb577833942de27a80d667aaa4ffe57d7b5c34"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_3_delay-0.04s.png",
+   "size": 460,
+   "sha256": "4e6940ffc8eb2a7422826fbaa67e9e7449828c722ce7b1c2882d9dc842ac72e8"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_4_delay-0.04s.png",
+   "size": 474,
+   "sha256": "d0c64f9fd3c61ececd8fc57242393faeb11f7245679354de0cba7a94336921d0"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_5_delay-0.04s.png",
+   "size": 464,
+   "sha256": "71938d968a766e34678d9407e7588dc4e866d2e6903f43bba77cc8dffdf965b2"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_6_delay-0.04s.png",
+   "size": 447,
+   "sha256": "13ea4d559c8df6f761245a75e2c471180eecc82ec435492bfe546c837689b7d2"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_7_delay-0.04s.png",
+   "size": 451,
+   "sha256": "d6d3d0550d55281ba4d9afed180e7065ee434b8a934355682c37e14cb93130f7"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_8_delay-0.04s.png",
+   "size": 460,
+   "sha256": "0ff0c3798acbf7c0bba12c87829bd9ad07fc442c7fe8bf5df3aba0b32437a6ea"
+  },
+  {
+   "path": "materials/partyparrot/parrot/frame_9_delay-0.04s.png",
+   "size": 469,
+   "sha256": "ff254392fba080a217c74f05f7d16712eac539f57dce87c5f3108952f8638ad4"
+  },
+  {
+   "path": "materials/pills/advisor.png",
+   "size": 70700,
+   "sha256": "b79351cf5f6b33ac711ca4d6deba0d923658d3edd4a10d0840758aeb65e92361"
+  },
+  {
+   "path": "materials/pills/antlion.png",
+   "size": 55109,
+   "sha256": "a65906e862820f1e85e4b4108843c1819d2573c0618336877c2226ace43e51a5"
+  },
+  {
+   "path": "materials/pills/antlion_guard.png",
+   "size": 55632,
+   "sha256": "6b25369594b21f6e017daf68d16ef7bc2d54e0d8bcbfd87cd05df8af70066e26"
+  },
+  {
+   "path": "materials/pills/baby.png",
+   "size": 52130,
+   "sha256": "f949c04624e25a43146ed2ae936599685764ffb542f4bec3e2ab35026345ef75"
+  },
+  {
+   "path": "materials/pills/babyguardian.png",
+   "size": 68388,
+   "sha256": "5600635ebfd01957b5ae900c4769392d2721426b0e4bef7cc391e53e44ea9af2"
+  },
+  {
+   "path": "materials/pills/barnacle.png",
+   "size": 59954,
+   "sha256": "7725fa5781205ccbb3439f63aa8249abebcdc7bdcc7a21ae5237fa89d07fd598"
+  },
+  {
+   "path": "materials/pills/bird_crow.png",
+   "size": 42504,
+   "sha256": "aa51c7df7daebea682998b3495b53016cee9a94df40adaf31626654c2008c0de"
+  },
+  {
+   "path": "materials/pills/bird_pigeon.png",
+   "size": 51091,
+   "sha256": "4f029a640c9a98e69bed9b6e92fd60bd20d08697bc24fa52ae3139b306c39987"
+  },
+  {
+   "path": "materials/pills/bird_seagull.png",
+   "size": 45905,
+   "sha256": "ff4ef3ad262f172993a3d786ee218921eb03d9c8a883fdd97b343815ec07c0cc"
+  },
+  {
+   "path": "materials/pills/birdbrainswagtrain.png",
+   "size": 70023,
+   "sha256": "01bbba22f0d2915d57fa3eac3e071013009ff64443c24208f4ecc68742cab027"
+  },
+  {
+   "path": "materials/pills/bmturret.png",
+   "size": 48409,
+   "sha256": "c7e0f38dfdc1acb7bd98d7cdc545abd49e8fd5b8607b9f54043418e9583f493a"
+  },
+  {
+   "path": "materials/pills/bmturret2.png",
+   "size": 54745,
+   "sha256": "98d7da069fe0a8818d5475525ecdaeca17bc636e9d5fdaf8e14e8d63842eef27"
+  },
+  {
+   "path": "materials/pills/cactus.png",
+   "size": 52084,
+   "sha256": "99988dd2b5bb04203c6d2e3de0c4afac306fcf2d3df7268a1fde4b77528e72a4"
+  },
+  {
+   "path": "materials/pills/carousel.png",
+   "size": 79827,
+   "sha256": "2141721161adbd2885cfb2b57a1d6745cef4e1ad916d5bc7ff52cc3ca88f9009"
+  },
+  {
+   "path": "materials/pills/casual.png",
+   "size": 66593,
+   "sha256": "4c8ad305e666c7af3921f79856fd609b81891ff63ba17a3a96cb89536ba2e307"
+  },
+  {
+   "path": "materials/pills/ccamera.png",
+   "size": 49302,
+   "sha256": "9e34231675f92a4b8882737b66b436d8464f4308d742d6c54ffc2d43e1a668e6"
+  },
+  {
+   "path": "materials/pills/ccrawler.png",
+   "size": 49867,
+   "sha256": "2bea105f5cb804ec628add6ac8fbf1d531e4a12c50b9b3f4c05dcb8eff4ea5bb"
+  },
+  {
+   "path": "materials/pills/chicken.png",
+   "size": 68367,
+   "sha256": "4f694c3a67a3b5930bbf365f12296ba86c3217bae1d2733a6b8e9980bc5b72ad"
+  },
+  {
+   "path": "materials/pills/chopper.png",
+   "size": 48854,
+   "sha256": "9084d0f5253570cf9210bca623e14d89e6e0be7818703c680fd2ee2b70fd2ffa"
+  },
+  {
+   "path": "materials/pills/citizen_f.png",
+   "size": 49354,
+   "sha256": "03a46df2d8147225cfc2d02a2689048ee2d7d6e5bba726aa5d8878c20a49cdd7"
+  },
+  {
+   "path": "materials/pills/citizen_m.png",
+   "size": 49483,
+   "sha256": "0fa40def9e68ec6538fd6d77672b5f9cc5eba7118811fd7db392b5fea935cc61"
+  },
+  {
+   "path": "materials/pills/cityscanner.png",
+   "size": 72948,
+   "sha256": "ab33703d24f9a156e4873812a0cf90a00c0e9bfc2116d53dde9ed011ca1ac5ab"
+  },
+  {
+   "path": "materials/pills/clawscanner.png",
+   "size": 58719,
+   "sha256": "8e5f98f48be7cc70f05c3164ebb89e3d81dd4b179f51acebfcfe3d9173dbad23"
+  },
+  {
+   "path": "materials/pills/cone.png",
+   "size": 52076,
+   "sha256": "bea55b48ea9b3b6aef84bf42a39c36b68b45cd2326f7c9cbe94d0dadd3cefce9"
+  },
+  {
+   "path": "materials/pills/crab_synth.png",
+   "size": 68669,
+   "sha256": "6d282178fdc030db0c785ffdc4dfc2568fd05c3e26946f44f06838f3470956e5"
+  },
+  {
+   "path": "materials/pills/crate.png",
+   "size": 70673,
+   "sha256": "a8b1511c62d7cbf4a6b0e0f0e9e8d15b17377fa61c09fc17ad52e2101004830e"
+  },
+  {
+   "path": "materials/pills/csoldier.png",
+   "size": 66970,
+   "sha256": "b9ac9a64a65c52deda7a0dcd60fea98140c5f355dd1e42efb1420ef116937f46"
+  },
+  {
+   "path": "materials/pills/csoldier_elite.png",
+   "size": 72545,
+   "sha256": "5b0d83757f9fbb09cc76a5294de22ff043551711a9380a00da45e28864ae8688"
+  },
+  {
+   "path": "materials/pills/csoldier_police.png",
+   "size": 93950,
+   "sha256": "b5a3da1d73462c00922f08ccd1edad4dad37b8ae825c295c571b2f438124e1ec"
+  },
+  {
+   "path": "materials/pills/csoldier_shotgunner.png",
+   "size": 52859,
+   "sha256": "b9bcc3ca9e9919e6761888590c0f004aa93d321fc1acaa0902636a24608a0b08"
+  },
+  {
+   "path": "materials/pills/cturret.png",
+   "size": 44605,
+   "sha256": "e2f2df9ed9222ad30468e1874afba8297db910c5f001cd004049ab865746a8c0"
+  },
+  {
+   "path": "materials/pills/cturret_ceiling.png",
+   "size": 48324,
+   "sha256": "eb24622c480d3473114eda821435456b7a7039188b03ffa661898ad965f4f79a"
+  },
+  {
+   "path": "materials/pills/dagent.png",
+   "size": 73126,
+   "sha256": "6d34641cc33a1e0e7371da6b834a33361bc9aabccfb13877f1e9035a9f62e8b3"
+  },
+  {
+   "path": "materials/pills/dingus.png",
+   "size": 43671,
+   "sha256": "3a4f04f73123ad286f75e3e4eae7e63b28a8a2ea3ce4fe6ceb723c0dcb33a0a7"
+  },
+  {
+   "path": "materials/pills/dog.png",
+   "size": 77610,
+   "sha256": "701394ec35fe8aaa155f3c0b305d438c95d29f9370d431de4a69ce68d34019e4"
+  },
+  {
+   "path": "materials/pills/doge.png",
+   "size": 77349,
+   "sha256": "528d1c27dc25fb27e21575958f9483b7fa71380ae482dea662a2f69fefd100dc"
+  },
+  {
+   "path": "materials/pills/doggie.png",
+   "size": 51201,
+   "sha256": "a3f4517669b34a3cb931888d25e66389df58ff51fe951de8ff8aa3b6476304a0"
+  },
+  {
+   "path": "materials/pills/dorf.png",
+   "size": 89508,
+   "sha256": "c643e87fcc8ed041f7f46a54ca319bfabf3955f00d030827461480d0040bb561"
+  },
+  {
+   "path": "materials/pills/dropship.png",
+   "size": 63557,
+   "sha256": "9996abf68a824b10fc2e5e34bb7beb3bfea0ddad597aa52bcb17ffee91c7a7af"
+  },
+  {
+   "path": "materials/pills/error.png",
+   "size": 1293,
+   "sha256": "9e875d9c2f33a6b240cce4d61c13918a543b185cf45d67a5144e0a6542d3e365"
+  },
+  {
+   "path": "materials/pills/facepunch.png",
+   "size": 45357,
+   "sha256": "7bc8f0583f7cf6ad62e609f1bd22aeaeb0b3bfdba1cd5dfd02fd4c679e323391"
+  },
+  {
+   "path": "materials/pills/giraffe.png",
+   "size": 67905,
+   "sha256": "416def06c0467c099fcd3bdeb79b23bcf7fe5c29b505562d63d131f65b5631f7"
+  },
+  {
+   "path": "materials/pills/goover.png",
+   "size": 50225,
+   "sha256": "e81eb1ed7c851f80ae1126110e500d3d3980807b906f0e497e03f7c5593d6f90"
+  },
+  {
+   "path": "materials/pills/gunship.png",
+   "size": 57657,
+   "sha256": "694597c8d2bf852e9475088849bf5c32fb1da2282f3ea49ac04a6c56fb37dc72"
+  },
+  {
+   "path": "materials/pills/haxman.png",
+   "size": 95199,
+   "sha256": "affa4a9e53d9b87ebbaa72fa8c9652b830519becddfad265c2cdb746eb80b8d2"
+  },
+  {
+   "path": "materials/pills/headcrab.png",
+   "size": 53630,
+   "sha256": "ffea0baca4f775a22c661f5e210dd67a16610adc326574690b22394df569c5f4"
+  },
+  {
+   "path": "materials/pills/headcrab_fast.png",
+   "size": 43770,
+   "sha256": "d3976e03bfc5dddc45defe00f3c8e9d6d04c42d9ca1f20d3f168cae5d37a6275"
+  },
+  {
+   "path": "materials/pills/headcrab_jumbo.png",
+   "size": 50347,
+   "sha256": "838367e43995d836ad9fd26945a4548136da72879f6c80adb3748afc7328507f"
+  },
+  {
+   "path": "materials/pills/headcrab_poison.png",
+   "size": 51462,
+   "sha256": "87564ed1a70cbc50d26d3f3df519affe9a8fc654cc0695cbd57d8babe19328d6"
+  },
+  {
+   "path": "materials/pills/hero_hacker.png",
+   "size": 57930,
+   "sha256": "3982d387d3dd9e85aba2c7fe836fb0afbd605be6d4da61dcaf646f99fbf4a0db"
+  },
+  {
+   "path": "materials/pills/hero_infiltrator.png",
+   "size": 79798,
+   "sha256": "71a202a6e8bf13bb72621c94ad8fd7986507e0e442391d2427b02a7b67342b43"
+  },
+  {
+   "path": "materials/pills/hero_monk.png",
+   "size": 64374,
+   "sha256": "a44a5a18574e044c392190fb09681f74f66ff4d78fe169e89b1673d4839e129a"
+  },
+  {
+   "path": "materials/pills/hero_overseer.png",
+   "size": 55430,
+   "sha256": "dabdf6807773853f5343da4af8ab7514b6df6c25f1a3053c9cbae4e92fb74344"
+  },
+  {
+   "path": "materials/pills/hero_physicist.png",
+   "size": 77933,
+   "sha256": "0adc456dd37fdf44ae9b2134d1b04ceeb00d853210d651b6748c0a3cd47cb33a"
+  },
+  {
+   "path": "materials/pills/hula.png",
+   "size": 52046,
+   "sha256": "0c71751b50ba900563304b1d62b08ed58fdf5b33d09a66bf1fa0afd77b39bb61"
+  },
+  {
+   "path": "materials/pills/hunter_chopper.png",
+   "size": 46493,
+   "sha256": "0e9613900817da7f40a48b860e16011ac8752621114eccabb85cdaf53aaf313c"
+  },
+  {
+   "path": "materials/pills/ichthyosaur.png",
+   "size": 76472,
+   "sha256": "6507d06cc775dfe879b2153ad6fcaf267fd8dfe3fed3ddb86efe43a05a71e322"
+  },
+  {
+   "path": "materials/pills/jake_2.png",
+   "size": 10326,
+   "sha256": "79c9f5774d76f7f3f41bf62f70a975e794e889b2667009d9e396c658af437569"
+  },
+  {
+   "path": "materials/pills/jake_a.png",
+   "size": 5295,
+   "sha256": "7e82f5f3ba14991e9faf236f23c47780fbdc94e6726da176439bc05638afa19b"
+  },
+  {
+   "path": "materials/pills/jake_car.png",
+   "size": 154837,
+   "sha256": "ce30afd09ef5637faef990ef0cf3d34f792308ff2a563a9e389fe536963217e3"
+  },
+  {
+   "path": "materials/pills/jake_e.png",
+   "size": 3519,
+   "sha256": "c61fe67a38489ed8b51f8f6394cbefead9bbe89082966a0e3b19bf420ed14e62"
+  },
+  {
+   "path": "materials/pills/jake_j.png",
+   "size": 2974,
+   "sha256": "093ba83c977a0f32793d444f8f44a8f9e13db12518dcbb673191a5052f2676dc"
+  },
+  {
+   "path": "materials/pills/jake_k.png",
+   "size": 5157,
+   "sha256": "7cab8305477967b47aeef62da9db865a0e35dbf471f96cd159c448b062117438"
+  },
+  {
+   "path": "materials/pills/lamp.png",
+   "size": 48368,
+   "sha256": "3c09f45549470f7cf0f469eab79e86021b7d51a690e2125052fc2032dc317201"
+  },
+  {
+   "path": "materials/pills/landshark.png",
+   "size": 78433,
+   "sha256": "03ee19f1d95c29dfba40267fb80cdac195396bdc98f0d669009b2095a4f1258f"
+  },
+  {
+   "path": "materials/pills/manhack.png",
+   "size": 47555,
+   "sha256": "f3d05d3af371d134743156438669b98e6b2392108e8cecd5e6ebc3885ce125e2"
+  },
+  {
+   "path": "materials/pills/medic_f.png",
+   "size": 62187,
+   "sha256": "b0afbe34673b2aaf6a45ca46406e7dcf50504b5125db056f9b217db135eaf405"
+  },
+  {
+   "path": "materials/pills/medic_m.png",
+   "size": 75729,
+   "sha256": "35ad9f48ffc475d33d27efadfa519ab0fa957d8f3be6e8e44b2484010f53216b"
+  },
+  {
+   "path": "materials/pills/melon.png",
+   "size": 62506,
+   "sha256": "11935d5135b700d4d2f0547c8f35c3ce6362f2abcfc9e8e97ca5a399c47e557f"
+  },
+  {
+   "path": "materials/pills/mortar_synth.png",
+   "size": 52452,
+   "sha256": "a3d720ace3d448984b43427649062dfd5ee5c911be373ebeaaa176f1477f3d40"
+  },
+  {
+   "path": "materials/pills/parakeet.png",
+   "size": 98857,
+   "sha256": "e07384c69f7c4d9313a5b094ea0237f17621601eb99489457087505799563a65"
+  },
+  {
+   "path": "materials/pills/phantom.png",
+   "size": 69786,
+   "sha256": "c93b5a58934e2d1ca55cc844b76cd0219e8261277e524c340904de8e7e9b5f53"
+  },
+  {
+   "path": "materials/pills/professional.png",
+   "size": 77468,
+   "sha256": "cd7869ce62253d5e0cf23c19bdf45de55d1593184a6015f487b04a060a7f5f28"
+  },
+  {
+   "path": "materials/pills/propeller.png",
+   "size": 46268,
+   "sha256": "0039e109ae406147e8d1097b75aeb0a34837c435f4ac486668bb64e7e307e325"
+  },
+  {
+   "path": "materials/pills/pubbie.png",
+   "size": 69559,
+   "sha256": "cdbfc43ce127a73a0023f0bc62dcd9fb8fe01baa42f6f5ff1d3cdddbafcbd162"
+  },
+  {
+   "path": "materials/pills/rebel_f.png",
+   "size": 50125,
+   "sha256": "73ce023003d0b422ce155d3ff259b656ea8f810d1fea412718f43fdf2c530d06"
+  },
+  {
+   "path": "materials/pills/rebel_m.png",
+   "size": 52786,
+   "sha256": "d2ee9b61a878709fe208eaabab7a6e2f43c724da2876e6b6ee370101baed49fc"
+  },
+  {
+   "path": "materials/pills/refugee_f.png",
+   "size": 50951,
+   "sha256": "f99d99071292a2b2fe8d43869d5d32046d329422928c569525824c6edd04d4ad"
+  },
+  {
+   "path": "materials/pills/refugee_m.png",
+   "size": 52923,
+   "sha256": "406ceacc14881cf93cad7b6ee1fa8242f7e8aef0adc25384cbeb4977ac7ec9ec"
+  },
+  {
+   "path": "materials/pills/rocket.png",
+   "size": 49483,
+   "sha256": "95a3f70d17ead0b7ae4d45710ebbf476bddb48092f3d5209d681cfd77c2900cb"
+  },
+  {
+   "path": "materials/pills/rocket2.png",
+   "size": 49914,
+   "sha256": "37af18f1e2374105a618a0f9d217b0af0933aaba5ce35cb10af29636ff192636"
+  },
+  {
+   "path": "materials/pills/rollermine.png",
+   "size": 74885,
+   "sha256": "606e9c3e172ae7f26555e39187474822c7d2dbd15135399b523e3c8117742bab"
+  },
+  {
+   "path": "materials/pills/rpg.png",
+   "size": 47534,
+   "sha256": "9d2f34cc12e952f15209c210e4fe641c49bc63c336d9e0e0383c63237fca8c14"
+  },
+  {
+   "path": "materials/pills/sawblade.png",
+   "size": 64139,
+   "sha256": "2748afb9c296670382db63183143a5f4e89cf575145ec76949b60f9bfeed499d"
+  },
+  {
+   "path": "materials/pills/skeeter.png",
+   "size": 52022,
+   "sha256": "03112557af9f1f672e778f0d5ab2af1bb514de2f8fa420b0a654e09565a64da2"
+  },
+  {
+   "path": "materials/pills/stalker.png",
+   "size": 56863,
+   "sha256": "2f9ac6e238c6d2b98fc0ff244ebb6606dce9a4c44b69f63bbe55a8094416adc0"
+  },
+  {
+   "path": "materials/pills/steelball.png",
+   "size": 60042,
+   "sha256": "e313416e594046e77950f6d9c213f9e4b699536f6b32e822e0bf8c11f1e0c0b6"
+  },
+  {
+   "path": "materials/pills/strider.png",
+   "size": 70359,
+   "sha256": "555552772fd4c5acb86762f87cfa6b9cb266d4b20d1ab0a1c495ad29b369448c"
+  },
+  {
+   "path": "materials/pills/turbine.png",
+   "size": 46374,
+   "sha256": "66d3dc9804ae65d68162bfb9d51bb231905d3c29fb944261bf55e2e4ec8ab936"
+  },
+  {
+   "path": "materials/pills/turbobird.png",
+   "size": 55454,
+   "sha256": "1c0789c3f53d77f362a801e3d193468693255d6678bb6fd83bd5f2e1d83e0700"
+  },
+  {
+   "path": "materials/pills/turbochicken.png",
+   "size": 62171,
+   "sha256": "f35b644926d3b261a201bb7463b0d77472466e9531b2c8cb265987356b7981cc"
+  },
+  {
+   "path": "materials/pills/vort.png",
+   "size": 57888,
+   "sha256": "13b62ccee1cf78fa9b4712d9be16986161272978291e9c9915e68317df75a026"
+  },
+  {
+   "path": "materials/pills/vort_slave.png",
+   "size": 73952,
+   "sha256": "e1ee6b3bed6eb57ed529ef147dded1d192783af815ed29c2ca1c94348636f2f7"
+  },
+  {
+   "path": "materials/pills/wheelbarrow.png",
+   "size": 54302,
+   "sha256": "224cdc7ad0c760390e42201280c2efce9e8bac85d041fc688d3101645e9d22d4"
+  },
+  {
+   "path": "materials/pills/zombie.png",
+   "size": 52544,
+   "sha256": "19e7026156f8dc998154b258dbaadfb81bdf6393aabcaf88c725f615c150dd4d"
+  },
+  {
+   "path": "materials/pills/zombie_fast.png",
+   "size": 58617,
+   "sha256": "f331d3f0a97363fe66a1cbc4a2e78bd93c7ad10c26f58f114d924bb428fbb43b"
+  },
+  {
+   "path": "materials/pills/zombie_poison.png",
+   "size": 64395,
+   "sha256": "7ed60d2a2ebba61ea5cd22617f0cd9a2fa4e745cf05e8451edef4b6d40390061"
+  },
+  {
+   "path": "materials/pills/zombie_torso.png",
+   "size": 69066,
+   "sha256": "7f16d28839d1203db1249656ce0daa1ca26bf0df9b3c12cc4d496476a9a80b72"
+  },
+  {
+   "path": "materials/pills/zombie_torso_fast.png",
+   "size": 53258,
+   "sha256": "1b5b4290434b336d58093d25335bbf575e8e707cf976f5040f142a3321cfa6ef"
+  },
+  {
+   "path": "materials/pillsprites/shibe.png",
+   "size": 294162,
+   "sha256": "cb724afa75e4a996eb77f54504024ccbba5d9717bef45209deeac2a4837ec191"
+  },
+  {
+   "path": "materials/pillsprites/wow.png",
+   "size": 1573,
+   "sha256": "9a1f0fcfef05e911138ae32bb035d60b102babda926a865e43c263910c38ed1f"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus1.wav",
+   "size": 1720364,
+   "sha256": "7242cf787570610502a8a79a8e3262ef2d8c17cef2098e7f15c54ea79c715c83"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus2.wav",
+   "size": 486444,
+   "sha256": "54dfc6e726fcc0a6c799080e2e596dab9914385b9bc6f5e89ff5ba92a08dbe7a"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus3.wav",
+   "size": 601644,
+   "sha256": "0147a4fb44bbde8f521e4bf80ddc68d7e0b01c0450649b57bae4ba8a1b5a770f"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus4.wav",
+   "size": 844844,
+   "sha256": "97eb8a9b55c9f64d8669dc647ac6f11d575aac49111ce39f9b23b6549c1ca33c"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus5.wav",
+   "size": 458284,
+   "sha256": "c0e014fb10fdf8a38f8d0ece7eab5018600e0a3d645d7ea9079fe0f36b5e4118"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus6.wav",
+   "size": 1098284,
+   "sha256": "96dbf922fc5076f3e0d5bfcb4f1aa0b022167ed1ce135eb7c88b7261110d91b0"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus7.wav",
+   "size": 1461804,
+   "sha256": "d1920ff38ebaf7e84b964c4b65eb587ab7fb085549fbf7f192796cd5339c4ca4"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus8.wav",
+   "size": 906284,
+   "sha256": "c0a5944670baa54d57245aef885c3b9e3722d77b97030c4e66cace2dc79296c0"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/dingus9.wav",
+   "size": 455724,
+   "sha256": "18fc7a0d7f890f1ffcfd9474180627ba8b34c4df1381ae742aaffc36cc1787ce"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro-bs1.wav",
+   "size": 1373112,
+   "sha256": "0d0d89d9a2c4df13b514dc0d2b07302f13197fa9ce3d443b4b595d97f8fbbd1f"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro-bs2.wav",
+   "size": 2322536,
+   "sha256": "2bd66fc59f0bf5039b6a5831de655fea254d0c426d3c1099c94693ff9c8aa129"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro-bs3.wav",
+   "size": 3520616,
+   "sha256": "1a420a04e2ed343a5f5c4568fd0e09ba6bc7a11315c686e1a147a8946ebcc66b"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro1.wav",
+   "size": 778796,
+   "sha256": "182a3c5158fd8a2b504928564028269d05121eb06ff7e65b7d005b3d96b63428"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro10.wav",
+   "size": 1145992,
+   "sha256": "f54e165aad11896cd400c63d47f2906194d24771e955effc22f16ed49426ca40"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro11.wav",
+   "size": 2383140,
+   "sha256": "04eb4e6bf8860e0edefaf22370e717cb6041de2a3c3463e0e5aee86f61340158"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro2.wav",
+   "size": 529964,
+   "sha256": "ea080ecd4e874efd3456b70212e2d8ff280d9edb8adeee5ea171501dbcb31ba3"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro3.wav",
+   "size": 990764,
+   "sha256": "aa69d1abf009ec67cb9d0e18f55d28132a43bb575eb8d30cbcaed9299f1b9bef"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro4.wav",
+   "size": 880172,
+   "sha256": "f7a5910baa08417c6354d22663b35280202630dcf46528df4e50d87b67869c22"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro5.wav",
+   "size": 1695788,
+   "sha256": "d231fde3152b4d4a7cc9d33b61e52b9eda3256ee309641e00adc2f7dd1e4f703"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro6.wav",
+   "size": 1148640,
+   "sha256": "a936183ea8d9db5d07dc5ff340e4c6a91a4ed72de924cbf9cd884da07df3d072"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro7.wav",
+   "size": 1574044,
+   "sha256": "35fcf6f99ddd61bd30b49418473cec77fd1fcd5a41cd2078936854a3543bc2f7"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro8.wav",
+   "size": 996704,
+   "sha256": "95d48c7136b469d740028dc56c1486f2f6b8cba29c090628657d175c45d2f659"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/pro9.wav",
+   "size": 713784,
+   "sha256": "771612ec5a5a074c88b08b3c8885378d79b7afeb14ef65406ac76099ff890db4"
+  },
+  {
+   "path": "sound/birdbrainswagtrain/wow.wav",
+   "size": 104008,
+   "sha256": "be1673a9b3eadbe4e0543e8edc2e06ced90d42181294dbd56dbb76a1313674f1"
+  }
+ ],
+ "skipped": []
+}
