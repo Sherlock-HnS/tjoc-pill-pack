@@ -191,8 +191,13 @@ local function captainResumeLocomotion(ent)
     local owner = ent.GetPillUser and ent:GetPillUser() or nil
     if IsValid(owner) then
         local cfg = captainGetConfig()
-        owner:SetWalkSpeed(cfg.walk_speed)
-        owner:SetRunSpeed(cfg.run_speed)
+        if ent.ApplyMoveSpeed and pk_pills and pk_pills.speedNormSupport then
+            -- Sherlock HnS: overrides de velocidade e compatibilizacao do servidor
+            ent:ApplyMoveSpeed()
+        else
+            owner:SetWalkSpeed(cfg.walk_speed)
+            owner:SetRunSpeed(cfg.run_speed)
+        end
         ent.plyFrozen = nil
     end
 
@@ -263,9 +268,13 @@ local function captainApplyConfigToActivePills()
         local owner = ent.GetPillUser and ent:GetPillUser() or nil
         if IsValid(owner) then
             owner:SetModelScale(cfg.model_scale, 0)
-            owner:SetWalkSpeed(cfg.walk_speed)
-            owner:SetRunSpeed(cfg.run_speed)
-            owner:SetCrouchedWalkSpeed(math.Clamp(cfg.ducked_speed / math.max(cfg.walk_speed, 1), 0.05, 1))
+            if ent.ApplyMoveSpeed and pk_pills and pk_pills.speedNormSupport then
+                ent:ApplyMoveSpeed()
+            else
+                owner:SetWalkSpeed(cfg.walk_speed)
+                owner:SetRunSpeed(cfg.run_speed)
+                owner:SetCrouchedWalkSpeed(math.Clamp(cfg.ducked_speed / math.max(cfg.walk_speed, 1), 0.05, 1))
+            end
             owner:SetMaxHealth(cfg.health)
             if owner:Health() > cfg.health then owner:SetHealth(cfg.health) end
         end
@@ -287,6 +296,13 @@ local function captainTargetIsAlive(target)
     end
     if target:IsNPC() or target:IsNextBot() then return target:Health() > 0 end
     return false
+end
+
+-- Sherlock HnS: no servidor o alvo precisa passar pela Kill API (rodada live, times, bystander,
+-- force field). Fora do gamemode (Sandbox) o comportamento original, inclusive NPCs, continua.
+local function hnsCanHit(victim, attacker)
+    if not SherlockHNS or not SherlockHNS.CanTarget then return true end
+    return IsValid(victim) and victim:IsPlayer() and SherlockHNS.CanTarget(victim, attacker)
 end
 
 local function captainTargetIsBusy(target)
@@ -317,13 +333,13 @@ local function captainFindTarget(ply, ent, range)
         filter = {ply, ent, captainGetPuppet(ent)},
         mask = MASK_SHOT,
     })
-    if captainTargetIsAlive(tr.Entity) and not captainTargetIsBusy(tr.Entity) then
+    if captainTargetIsAlive(tr.Entity) and not captainTargetIsBusy(tr.Entity) and hnsCanHit(tr.Entity, ply) then
         return tr.Entity
     end
 
     for _, target in ipairs(ents.FindInCone(origin, forward, range, 0.62)) do
         if target == ply or target == ent or captainTargetIsBusy(target) then continue end
-        if not captainHasLineOfSight(ply, ent, target) then continue end
+        if not hnsCanHit(target, ply) or not captainHasLineOfSight(ply, ent, target) then continue end
         local score = origin:DistToSqr(target:WorldSpaceCenter())
         if not bestScore or score < bestScore then
             best = target
@@ -846,7 +862,7 @@ if SERVER then
     end
 
     captainStartExecution = function(ply, ent, victim)
-        if not captainTargetIsAlive(victim) or captainTargetIsBusy(victim) then return false end
+        if not captainTargetIsAlive(victim) or captainTargetIsBusy(victim) or not hnsCanHit(victim, ply) then return false end
 
         captainDropHeldRagdoll(ent)
         local cfg = captainGetConfig()
@@ -869,6 +885,7 @@ if SERVER then
         ent.captainExecutionData = data
         ent:SetNWFloat(CAPTAIN_COOLDOWN_START_NW, now)
         ent:SetNWFloat(CAPTAIN_COOLDOWN_NW, now + cooldown)
+        if pk_pills.setHNSCooldown then pk_pills.setHNSCooldown(ent, "execute", cooldown) end
         victim:SetNWFloat(CAPTAIN_BUSY_NW, now + duration + 0.5)
         ply:Freeze(true)
         captainFreezeTarget(victim, true, data)
@@ -945,14 +962,20 @@ if SERVER then
                 victim.captainClarkExecutionRagdoll = data.ragdoll
             end
 
-            local damage = DamageInfo()
-            damage:SetDamage(math.max(captainGetConfig().execution_damage, math.max(victim:Health(), 0) + 1000))
-            damage:SetDamageType(bit.bor(DMG_SLASH, DMG_CRUSH))
-            damage:SetAttacker(IsValid(ply) and ply or game.GetWorld())
-            damage:SetInflictor(IsValid(ent) and ent or game.GetWorld())
-            damage:SetDamagePosition(victim:WorldSpaceCenter())
-            damage:SetDamageForce(vector_origin)
-            victim:TakeDamageInfo(damage)
+            if SherlockHNS and victim:IsPlayer() then
+                -- Sherlock HnS: a morte passa pela Kill API (revalida rodada/times/force field,
+                -- avisa cooldown, kill feed e estatisticas).
+                SherlockHNS.Kill(victim, IsValid(ply) and ply or nil, { reason = "execution", inflictor = ent })
+            else
+                local damage = DamageInfo()
+                damage:SetDamage(math.max(captainGetConfig().execution_damage, math.max(victim:Health(), 0) + 1000))
+                damage:SetDamageType(bit.bor(DMG_SLASH, DMG_CRUSH))
+                damage:SetAttacker(IsValid(ply) and ply or game.GetWorld())
+                damage:SetInflictor(IsValid(ent) and ent or game.GetWorld())
+                damage:SetDamagePosition(victim:WorldSpaceCenter())
+                damage:SetDamageForce(vector_origin)
+                victim:TakeDamageInfo(damage)
+            end
             captainRemoveDefaultVictimRagdoll(victim, data.ragdoll)
         end)
 
@@ -1923,8 +1946,19 @@ pk_pills.register(FORM_CAPTAIN_CLARK, {
         ent:SetNWFloat(CAPTAIN_HIGHLIGHT_START_NW, now)
         ent:SetNWFloat(CAPTAIN_HIGHLIGHT_UNTIL_NW, now + cfg.highlight_duration)
         ent:SetNWFloat(CAPTAIN_HIGHLIGHT_COOLDOWN_NW, now + cfg.highlight_cooldown)
+        if pk_pills.setHNSCooldown then pk_pills.setHNSCooldown(ent, "highlight", cfg.highlight_cooldown) end
     end,
-})
+}, function(form)
+    -- Sherlock HnS: teclas, recargas e HUD pela Abilities API; mortes pela Kill API.
+    -- Os ramos de dano legado do codigo valem so para Sandbox/NPCs (sem SherlockHNS).
+    form.hnsKillAPI = true
+    form.hnsAbilities = {
+        { id = "execute", name = "Execucao", key = IN_ATTACK, order = 1, OnUse = form.attack.func },
+        { id = "drop", name = "Soltar", key = IN_ATTACK2, order = 2, OnUse = form.attack2.func },
+        { id = "highlight", name = "Destacar", key = IN_RELOAD, order = 3, OnUse = form.reload },
+    }
+    form.attack, form.attack2, form.reload = nil, nil, nil
+end)
 
 hook.Add("PlayerFootstep", "blast_captainclark_mute_player_steps", function(ply)
     if captainIsPill(captainGetMapped(ply)) then return true end

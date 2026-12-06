@@ -247,6 +247,13 @@ local function targetAlive(target)
     return false
 end
 
+-- Sherlock HnS: no servidor o alvo precisa passar pela Kill API (rodada live, times, bystander,
+-- force field). Fora do gamemode (Sandbox) o comportamento original, inclusive NPCs, continua.
+local function hnsCanHit(victim, attacker)
+    if not SherlockHNS or not SherlockHNS.CanTarget then return true end
+    return IsValid(victim) and victim:IsPlayer() and SherlockHNS.CanTarget(victim, attacker)
+end
+
 local function crouching(ply)
     return IsValid(ply) and (ply:Crouching() or ply:KeyDown(IN_DUCK))
 end
@@ -267,6 +274,12 @@ local function executionBlocked(ply, ent, ignoreCooldown)
 end
 
 local function applyMovementSpeeds(ply, ent)
+    -- Sherlock HnS: ApplyMoveSpeed resolve form.moveSpeed (atualizado em applyConfig) pelos
+    -- overrides de velocidade do servidor e pela compatibilizacao (pk_pills.getMoveSpeed).
+    if IsValid(ent) and ent.ApplyMoveSpeed and pk_pills and pk_pills.speedNormSupport then
+        ent:ApplyMoveSpeed()
+        return
+    end
     local walk = CFG.walk_speed
     ply:SetWalkSpeed(walk)
     ply:SetRunSpeed(CFG.run_speed)
@@ -356,11 +369,13 @@ local function findExecutionTarget(ply, ent)
         filter = filter,
         mask = MASK_SHOT,
     })
-    if targetAlive(tr.Entity) and tr.Entity ~= ply and tr.Entity:GetNWFloat(BUSY_NW, 0) <= CurTime() then return tr.Entity end
+    if targetAlive(tr.Entity) and tr.Entity ~= ply and tr.Entity:GetNWFloat(BUSY_NW, 0) <= CurTime()
+        and hnsCanHit(tr.Entity, ply) then return tr.Entity end
 
     local best, bestScore
     for _, candidate in ipairs(ents.FindInSphere(ent:WorldSpaceCenter(), range)) do
-        if candidate == ply or candidate == ent or candidate == puppet(ent) or not targetAlive(candidate) then continue end
+        if candidate == ply or candidate == ent or candidate == puppet(ent) or not targetAlive(candidate)
+            or not hnsCanHit(candidate, ply) then continue end
         if candidate:GetNWFloat(BUSY_NW, 0) > CurTime() or not hasLineOfSight(ply, ent, candidate) then continue end
         local delta = candidate:WorldSpaceCenter() - start
         local distance = delta:Length()
@@ -955,6 +970,7 @@ if SERVER then
         })
         if los.Hit and los.Entity ~= victim then return end
         if victim:GetPos():DistToSqr(owner:GetPos()) > (CFG.grab_range + 32) ^ 2 then return end
+        if not hnsCanHit(victim, owner) then return end
 
         local weapon, vm = victim:GetActiveWeapon(), victim:GetViewModel()
 
@@ -1538,7 +1554,7 @@ if SERVER then
     end
 
     startExecution = function(ply, ent, victim)
-        if executionBlocked(ply, ent) or not targetAlive(victim) or victim == ply or (IsValid(victim:GetNWEntity("spu_captor")) and victim:GetNWEntity("spu_captor") ~= ent) or victim:GetNWFloat(BUSY_NW, 0) > CurTime() then return false end
+        if executionBlocked(ply, ent) or not targetAlive(victim) or victim == ply or (IsValid(victim:GetNWEntity("spu_captor")) and victim:GetNWEntity("spu_captor") ~= ent) or victim:GetNWFloat(BUSY_NW, 0) > CurTime() or not hnsCanHit(victim, ply) then return false end
         local now = CurTime()
         local yaw = victim:GetNWEntity("spu_captor") == ent and ply:EyeAngles().y or (victim:WorldSpaceCenter() - ent:WorldSpaceCenter()):Angle().y
         local attackerPos = ent:GetPos()
@@ -1577,6 +1593,7 @@ if SERVER then
         ent.stalkerpillExecution = data
         ACTIVE[ent] = data
         ent:SetNWFloat(CD_EXEC, now + math.max(CFG.execution_cooldown, KILL_DURATION))
+        if pk_pills.setHNSCooldown then pk_pills.setHNSCooldown(ent, "execute", math.max(CFG.execution_cooldown, KILL_DURATION)) end
         ent:SetNWVector(EXEC_ATTACKER_POS_NW, attackerPos)
         ent:SetNWAngle(EXEC_ATTACKER_ANG_NW, attackerAng)
         ent:SetNWFloat(EXEC_ATTACKER_UNTIL_NW, data.endsAt)
@@ -1691,16 +1708,22 @@ if SERVER then
             local impactPos = pose and pose.pelvisPos or victim:WorldSpaceCenter()
             util.ScreenShake(impactPos, 8, 12, 0.65, 550)
             debugPrint("impact", "frame", CFG.execution_impact_frame, "at", CurTime(), "position", impactPos, "ragdoll z offset", CFG.execution_ragdoll_z_offset, "server pose bones", pose and table.Count(pose.bones) or 0)
-            local damage = DamageInfo()
-            damage:SetDamage(math.max(CFG.execution_damage, victim:Health() + 1000))
-            damage:SetDamageType(bit.bor(DMG_CRUSH, DMG_SLASH))
-            damage:SetAttacker(ply)
-            damage:SetInflictor(ent)
-            damage:SetDamagePosition(impactPos)
-            victim:TakeDamageInfo(damage)
-            if IsValid(victim) and victim:IsPlayer() and victim:Alive() and not isSpectatorLike(victim) then
-                debugPrint("execution damage blocked; completing player death with natural ragdoll")
-                victim:Kill()
+            if SherlockHNS and victim:IsPlayer() then
+                -- Sherlock HnS: a morte passa pela Kill API (revalida rodada/times/force field,
+                -- avisa cooldown, kill feed e estatisticas). Sem fallback de Kill() nativo.
+                SherlockHNS.Kill(victim, ply, { reason = "execution", inflictor = ent })
+            else
+                local damage = DamageInfo()
+                damage:SetDamage(math.max(CFG.execution_damage, victim:Health() + 1000))
+                damage:SetDamageType(bit.bor(DMG_CRUSH, DMG_SLASH))
+                damage:SetAttacker(ply)
+                damage:SetInflictor(ent)
+                damage:SetDamagePosition(impactPos)
+                victim:TakeDamageInfo(damage)
+                if IsValid(victim) and victim:IsPlayer() and victim:Alive() and not isSpectatorLike(victim) then
+                    debugPrint("execution damage blocked; completing player death with natural ragdoll")
+                    victim:Kill()
+                end
             end
             if not IsValid(victim) or (victim:IsPlayer() and not victim:Alive())
                 or (not victim:IsPlayer() and victim:Health() <= 0) then
@@ -3809,7 +3832,30 @@ pk_pills.register(FORM, {
     reload = function(ply, ent)
         if SERVER then toggleReveal(ply, ent) end
     end,
-})
+}, function(form)
+    -- Sherlock HnS: teclas, recargas e HUD pela Abilities API; mortes pela Kill API.
+    -- Os ramos de dano legado do codigo valem so para Sandbox/NPCs (sem SherlockHNS).
+    form.hnsKillAPI = true
+    form.hnsAbilities = {
+        { id = "grab", name = "Agarrar", key = IN_ATTACK, order = 1,
+          OnUse = function(ply, ent)
+              local was = IsValid(ent:GetNWEntity("spu_victim"))
+              grabTarget(ply, ent)
+              -- sem alvo: nao gasta cooldown (soltar a vitima ja segurada conta como uso)
+              if not was and not IsValid(ent:GetNWEntity("spu_victim")) then return false end
+          end },
+        { id = "execute", name = "Execucao", key = IN_ATTACK2, order = 2,
+          OnUse = function(ply, ent)
+              if executionBlocked(ply, ent) then return false end
+              local victim = ent:GetNWEntity("spu_victim")
+              if not IsValid(victim) then victim = findExecutionTarget(ply, ent) end
+              if not (IsValid(victim) and startExecution(ply, ent, victim)) then return false end
+          end },
+        { id = "reveal", name = "Revelar", key = IN_RELOAD, order = 3,
+          OnUse = function(ply, ent) toggleReveal(ply, ent) end },
+    }
+    form.attack, form.attack2, form.reload = nil, nil, nil
+end)
 
 local function playerExecutionLocked(ply)
     if not IsValid(ply) then return false end
@@ -3934,8 +3980,9 @@ hook.Add("SetupMove", "StalkerPill.CaptureMovement", function(ply, move)
     local ent = mapped(ply)
     if not isStalkerPill(ent) or playerExecutionLocked(ply) then return end
     if IsValid(ent:GetNWEntity("spu_victim")) then
-        move:SetMaxSpeed(CFG.carry_speed)
-        move:SetMaxClientSpeed(CFG.carry_speed)
+        local carry = math.min(CFG.carry_speed, math.max(ply:GetRunSpeed(), ply:GetWalkSpeed()))
+        move:SetMaxSpeed(carry)
+        move:SetMaxClientSpeed(carry)
     end
 end)
 
