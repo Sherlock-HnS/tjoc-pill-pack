@@ -1,0 +1,180 @@
+{
+ "gma_title": "[DRGBASE] Pillar Chase Nextbots",
+ "gma_description": "{\"title\":\"[DRGBASE] Pillar Chase Nextbots\",\"type\":\"npc\",\"tags\":[\"realism\",\"movie\",\"scenic\"],\"ignore\":[\"ogg\"]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/entities/npc_drg_pc2r_template/animations.lua",
+   "size": 4737,
+   "sha256": "19bd055f57236d0887a77da6fd33dc7c5b6527627a59633478e3c94fc215acff"
+  },
+  {
+   "path": "lua/entities/npc_drg_pc2r_template/movement.lua",
+   "size": 10361,
+   "sha256": "eec222980b400061cfab5239fbecd5b64129e0ea6bd0aec34a19e9b32ecf4625"
+  },
+  {
+   "path": "lua/entities/npc_drg_pc2r_template/possession.lua",
+   "size": 5345,
+   "sha256": "06cfdd451ddf1716bc35fe014801c2934e3e483e24723c469d18a5063b1c036b"
+  },
+  {
+   "path": "lua/entities/npc_drg_pc2r_template/relationship.lua",
+   "size": 4364,
+   "sha256": "089c9d2c500abce706730a4104ba12ae7854aa65e6d72ce7642d5ab871124f55"
+  },
+  {
+   "path": "lua/entities/npc_drg_pc2r_template/shared.lua",
+   "size": 6429,
+   "sha256": "500ff9673445b18e0794bd4a6a5eb1103e51fbb9f582c1691dd6dcf246c45ffc"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_agatha.lua",
+   "size": 4652,
+   "sha256": "9c1a8cd28c881f0f343149a5dcade6eff476608dbeeef1e19f38f04e43544d5d"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_aooni.lua",
+   "size": 13754,
+   "sha256": "7975d22c6d6c3c2c10e592f1481742e2f612ec8569ba1dbd3c0a87ed81b92402"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_fogborn.lua",
+   "size": 5143,
+   "sha256": "666511c6599fadcd1be7dd181470f19dd5302c14e4df61494f2a9911aa891f37"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_minion_aooni.lua",
+   "size": 4517,
+   "sha256": "bcedf4c9f69d8eb44da03febc811d9566dfb2b9c41fba2bc23fef50eef40e162"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_mx.lua",
+   "size": 11443,
+   "sha256": "6732020909e2953594a5993c5528ecc72fffb61d56154ad5768bde093f0ebf28"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_palpercy.lua",
+   "size": 7503,
+   "sha256": "f8b6642aab21e5cff92c3d37ab939033557cde05253850bde121a0d87d41e786"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_rosemary.lua",
+   "size": 12739,
+   "sha256": "03045d6ae94eacd1e35bb6522f6d785bd1b25b2e3f8b1f087c345733c7c26cb9"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_stricken.lua",
+   "size": 5532,
+   "sha256": "c6c25e6e6d8728699e34d114d3fc1396b0bc400db1435a57f5c2b7e2060821a0"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_suitmations.lua",
+   "size": 12449,
+   "sha256": "14cbda709ae1c6f45b9f8a9072e6ab4090560fec20b57a8700fd79e3c1e7f8f2"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_tama_base.lua",
+   "size": 7711,
+   "sha256": "9516667b850a5483fa0cc86c8832abc7824bf628895ec893e376a4dd9da4e0ba"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_tamabruti.lua",
+   "size": 4327,
+   "sha256": "b68e2ce877a68106610c99830456b9031c78d4acd2173e41e1675532670c075f"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_tamalanki.lua",
+   "size": 2778,
+   "sha256": "9982c5ab5c2c245b6694b0c597bee480e5705d5c16e645cc89f70d8813acec05"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_tamaopti.lua",
+   "size": 2802,
+   "sha256": "95f7a1e6a6f8f79b06a165d41f08b0b16e53faa9891a74a9558f6a7ecbe5e964"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_tamaroachi.lua",
+   "size": 2781,
+   "sha256": "816686dfaa269a241f8f58c457fae83adbf3ffa62c990a6be8b0e5b6cd4e3a21"
+  },
+  {
+   "path": "lua/entities/npc_drg_pcr2_valem.lua",
+   "size": 6273,
+   "sha256": "cc4446485f6a165ae09d59dd19989f5458ce2ded7dad58676378751f4a21ad3c"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_agatha.png",
+   "size": 559268,
+   "sha256": "e9cd6d69f9406486fdfa919dd981c556ef79741d6c00ef762a8073ac74fd3bed"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_aooni.png",
+   "size": 541094,
+   "sha256": "679375a42b8ce699bb493b51fd31c64b71365e2b7abd0985997e2f019f91660c"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_fogborn.png",
+   "size": 562279,
+   "sha256": "99f8ecd79a6d571cf46c0c378aa176f0a1577dff83c42a83b488338722af485e"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_minion_aooni.png",
+   "size": 1655814,
+   "sha256": "1431502e0be9016720ee08fe3576ae8109ac0149540fc8e7abcb57ed0e8c5e3a"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_mx.png",
+   "size": 445775,
+   "sha256": "615fb6f5ebc2f61fc84da89bd502191b863b7a073f044cbec61fda53e9130f42"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_palpercy.png",
+   "size": 607618,
+   "sha256": "fd05400f2ee3294a7244c38fda2a47f6398f2d0a29b248285b62d6430d9e6c74"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_rosemary.png",
+   "size": 569837,
+   "sha256": "ae09dc93dbe065efcc615d32269508c03b93dfa1ec9dd7ce6f783fd99c6408ff"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_stricken.png",
+   "size": 577397,
+   "sha256": "1743438a5047339a58a6fb8d9a24181447d605cfeac2c2c41f165a35f662a60d"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_suitmations.png",
+   "size": 476540,
+   "sha256": "b02b9df1186df45f8ba2be4a8ca5dc56274216ba691123bdf9255e792755ee32"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_tamabruti.png",
+   "size": 1148532,
+   "sha256": "7fa5846dd0ea37f0f8d0c42374f6a79d091bf18044c9c65dbefd0b57d17edd64"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_tamalanki.png",
+   "size": 1102637,
+   "sha256": "55dfa5fce79430b1695c415f632e3e250147195219b55c9595f927cfe78e447e"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_tamaopti.png",
+   "size": 1250676,
+   "sha256": "7f4942c0a9ff74652276747e61c2590fd4c9b5899a33cd73bd6b73c6d22cd6c5"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_tamaroachi.png",
+   "size": 1184175,
+   "sha256": "ce7c1edc78a980756a04b03ffc73f74570e82722cf5fdcac318471010fef784e"
+  },
+  {
+   "path": "materials/entities/npc_drg_pcr2_valem.png",
+   "size": 491717,
+   "sha256": "d0e6dd567166b3b3fe288a818e294f831658f57beb9a5ed241900835fdd43396"
+  }
+ ],
+ "skipped": []
+}
