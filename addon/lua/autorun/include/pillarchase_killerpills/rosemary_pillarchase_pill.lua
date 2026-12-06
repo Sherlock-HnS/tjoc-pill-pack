@@ -100,7 +100,7 @@ if SERVER then
             end
 
             if data.nexttick <= CurTime() then
-                ent:TakeDamage(data.damagepersec)
+                if not (SherlockHNS and ent:IsPlayer()) then ent:TakeDamage(data.damagepersec) end
                 data.nexttick = CurTime() + data.tickspeed
             end
             ent:SetNW2Float("rosemary_wilting_vfx", CurTime()+0.2)
@@ -1385,7 +1385,7 @@ pk_pills.register('pill_pillarchaserecode_Rosemary', {
                                         --jumpscare_entity:SetPos(pos)
                                         --jumpscare_entity:SetAngles(ang)
                                         if jumpscare_entity:IsPlayer() then
-                                            jumpscare_entity:Kill(ply)
+                                            if PCR_HNS.Kill(jumpscare_entity, ply, ent) == nil then jumpscare_entity:Kill(ply) end
                                         else
                                             jumpscare_entity:SetHealth(0)
                                             for i=1,10 do
@@ -1469,10 +1469,7 @@ pk_pills.register('pill_pillarchaserecode_Rosemary', {
             end
 
             if IsValid(ply) and IsValid(ent) then
-                ply:SetWalkSpeed(math.Clamp(speed.walk,1,1e9))
-                ply:SetRunSpeed(math.Clamp(speed.run,1,1e9))
-                ply:SetCrouchedWalkSpeed(math.Clamp(speed.ducked,1,1e9))
-                ply:SetJumpPower(math.Clamp(speed.jumppower,0,1e9))
+                PCR_HNS.ApplySpeed(ply, ent, speed)
             end
 
             local outofbody_entity = ent:GetNW2Entity("Rosemary_outofbody_entity") --Rosemary_outofbody_entityRosemary_outofbody_entity
@@ -2388,4 +2385,4 @@ pk_pills.register('pill_pillarchaserecode_Rosemary', {
     reload=function(ply,ent) end,
     flashlight = function(ply, ent) end,
     jump = function(ply, ent) end
-})
+}, PCR_HNS.Configure)

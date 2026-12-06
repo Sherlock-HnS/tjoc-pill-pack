@@ -1431,7 +1431,7 @@ pk_pills.register('pill_pillarchaserecode_stricken', {
                                         --jumpscare_entity:SetPos(pos)
                                         --jumpscare_entity:SetAngles(ang)
                                         if jumpscare_entity:IsPlayer() then
-                                            jumpscare_entity:Kill(ply)
+                                            if PCR_HNS.Kill(jumpscare_entity, ply, ent) == nil then jumpscare_entity:Kill(ply) end
                                         else
                                             jumpscare_entity:SetHealth(0)
                                             for i=1,10 do
@@ -1541,10 +1541,7 @@ pk_pills.register('pill_pillarchaserecode_stricken', {
             end
 
             if IsValid(ply) and IsValid(ent) then
-                ply:SetWalkSpeed(math.Clamp(speed.walk,1,1e9))
-                ply:SetRunSpeed(math.Clamp(speed.run,1,1e9))
-                ply:SetCrouchedWalkSpeed(math.Clamp(speed.ducked,1,1e9))
-                ply:SetJumpPower(math.Clamp(speed.jumppower,0,1e9))
+                PCR_HNS.ApplySpeed(ply, ent, speed)
             end
 
 
@@ -2614,4 +2611,4 @@ pk_pills.register('pill_pillarchaserecode_stricken', {
     reload=function(ply,ent) end,
     flashlight = function(ply, ent) end,
     jump = function(ply, ent) end
-})
+}, PCR_HNS.Configure)

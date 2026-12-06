@@ -84,7 +84,7 @@ if SERVER then
             end
 
             if data.nexttick <= CurTime() then
-                ent:TakeDamage(data.damagepersec)
+                if not (SherlockHNS and ent:IsPlayer()) then ent:TakeDamage(data.damagepersec) end
                 data.nexttick = CurTime() + data.tickspeed
             end
             ent:SetNW2Float("suitmations_radiation_vfx", CurTime()+0.2)
@@ -1317,7 +1317,7 @@ pk_pills.register('pill_pillarchaserecode_Suitmations', {
                                         --jumpscare_entity:SetPos(pos)
                                         --jumpscare_entity:SetAngles(ang)
                                         if jumpscare_entity:IsPlayer() then
-                                            jumpscare_entity:Kill(ply)
+                                            if PCR_HNS.Kill(jumpscare_entity, ply, ent) == nil then jumpscare_entity:Kill(ply) end
                                         else
                                             jumpscare_entity:SetHealth(0)
                                             for i=1,10 do
@@ -1614,10 +1614,7 @@ pk_pills.register('pill_pillarchaserecode_Suitmations', {
             ent:SetNW2Float("suitmations_radiationbar", math.Clamp( ent:GetNW2Float("suitmations_radiationbar") + radiationregen, 0, 100) )
 
             if IsValid(ply) and IsValid(ent) then
-                ply:SetWalkSpeed(math.Clamp(speed.walk,1,1e9))
-                ply:SetRunSpeed(math.Clamp(speed.run,1,1e9))
-                ply:SetCrouchedWalkSpeed(math.Clamp(speed.ducked,1,1e9))
-                ply:SetJumpPower(math.Clamp(speed.jumppower,0,1e9))
+                PCR_HNS.ApplySpeed(ply, ent, speed)
             end
 
 
@@ -2310,4 +2307,4 @@ pk_pills.register('pill_pillarchaserecode_Suitmations', {
     reload=function(ply,ent) end,
     flashlight = function(ply, ent) end,
     jump = function(ply, ent) end
-})
+}, PCR_HNS.Configure)

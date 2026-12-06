@@ -1,30 +1,36 @@
-# [PILL PACK] THE JOY OF CREATION (Sherlock HnS)
+# [Sherlock HnS] Pill Pack
 
-Adaptação para o servidor Sherlock HnS. **Este pack não foi criado pela equipe Sherlock HnS.**
+Pills adaptadas para o servidor Sherlock HnS (substitui o antigo "THE JOY OF CREATION Pill Pack", retirado por não funcionar). **Este pack não foi criado pela equipe Sherlock HnS.**
 
-- Original: [THE JOY OF CREATION Pill Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3827897104)
-- Créditos: Akaname (model port, animation, movement, Lua), Galt (ideas, artwork, icons, testing), Nikson (TJOC author, original models and sounds), Captain Allen (Springtrap and Creation models)
+| Pill | Original | Autor |
+|---|---|---|
+| Stalker (LCRANDOM STALKER) | [3816634011](https://steamcommunity.com/sharedfiles/filedetails/?id=3816634011) | Blastnit |
+| Tormentor | [3801755684](https://steamcommunity.com/sharedfiles/filedetails/?id=3801755684) | Blastnit |
+| Captain Clark | [3782745618](https://steamcommunity.com/sharedfiles/filedetails/?id=3782745618) | Blastnit |
+| Re-Ignited Memories 2.0 | [3821384569](https://steamcommunity.com/sharedfiles/filedetails/?id=3821384569) | ver página original |
+| Pillar Chase Pills v0.4 | [3832021451](https://steamcommunity.com/sharedfiles/filedetails/?id=3832021451) | Nickpills |
 
 ## Autorização
 
-A página original proíbe reenvio, edição e repack sem permissão das contas do autor.
-**Não publicar antes de guardar a prova da autorização em `source/autorizacao/`.**
+As páginas originais podem restringir reenvio/edição. A autorização dos autores deve ser guardada em `source/autorizacao/`.
 
 ## O que mudou
 
-- Mortes pela Kill API (sem atravessar parede, sem ferir NPCs); a mordida do cupcake tira 20 de vida e só o golpe final mata.
-- Teclas, recargas e HUD pela Abilities API.
-- Cegueira por lanterna removida: nada no animatronic depende de o sobrevivente olhar.
-- HUD própria em primeira pessoa removida (o servidor usa a HUD do gamemode).
-- Lentidões pela API de efeitos; a lentidão de cooldown do killer vale também para quem acelera aos poucos.
+- Mortes pela Kill API (`SherlockHNS.Kill` / `CanTarget` / `FindVictim`); fora do gamemode o comportamento original é mantido.
+- Teclas pela Abilities API (`hnsAbilities`), `hnsKillAPI = true`.
+- Velocidade pela API do servidor (`pk_pills.setCostumeMoveSpeed` / `ApplyMoveSpeed`), respeitando normalização e overrides.
+- **Tormentor**: a velocidade nunca passa do teto do servidor (inclusive o impulso do pulso).
+- **Re-Ignited Memories**: o Foxy fica sempre ativo para matar (sem esperar a luz do olho; sem stun de lanterna, sem Reload); o Bonnie usa a investida nativa da base.
+- **Pillar Chase**: todo golpe letal em jogador passa pela Kill API (`a_sherlockhns_pillarchase.lua` encapsula `Gentoi_dynamic_attacking`); animações de jumpscare/execução foram mantidas e terminam pela Kill API.
 
-Requer o gamemode `sherlockhns_gamemode` e a base `sherlock_parakeets_pill_base` (a base Enhanced não é necessária).
+## Dependências (Workshop)
+
+Pillar Chase: Pill Base Modification `3808384740`, Pillar Chase Nextbots `3832024829`. Re-Ignited Memories / Stalker: wOS animation extensions (757604550, 2916561591, 2917050373) e a base `sherlock_parakeets_pill_base` (a Enhanced `1560118657` não é usada no servidor).
+
+Depois de reiniciar o servidor rode `hns_pill_audit rescan`.
 
 ## Publicação
 
-Secrets `STEAM_USER`, `STEAM_PASS`, `STEAM_SHARED_SECRET`. Primeira vez: rodar o workflow manualmente na main com
-`dry_run=false` e `create_new=true`, e salvar o ID no resumo como variável `WORKSHOP_ID`. Sem essa variável, push não publica.
+`addon/` é a raiz do addon; o workflow `publish-workshop.yml` publica a cada push na `main` (variável `WORKSHOP_ID`), a menos que o commit tenha `[skip workshop]`.
 
-`addon/` é a raiz do addon. `source/files.json` registra os arquivos do pack original (caminho, tamanho e SHA-256).
-
-Teste com motor simulado: `tests/tjoc_test.lua` (usa o `sv_pillaudit.lua` do gamemode e o `bindHNSButtons` da base).
+Não houve teste dentro do jogo: só verificação estática de sintaxe.

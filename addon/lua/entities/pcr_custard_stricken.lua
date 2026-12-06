@@ -246,7 +246,7 @@ if SERVER then
             end
 
             if data.nexttick <= CurTime() then
-                ent:TakeDamage(data.damagepersec)
+                if not (SherlockHNS and ent:IsPlayer()) then ent:TakeDamage(data.damagepersec) end
                 data.nexttick = CurTime() + data.tickspeed
             end
             ent:SetNW2Float("stricken_infection_vfx", CurTime()+0.2)
