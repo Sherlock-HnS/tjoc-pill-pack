@@ -1,0 +1,17 @@
+"VertexlitGeneric"
+{
+    "$basetexture" "models/LexiVex/FNAFHW/IgnitedFoxy/Shell_BC"
+    "$bumpmap" "models/LexiVex/FNAFHW/IgnitedFoxy/Shell_NRM"
+
+    "$blendtintbybasealpha"    "1"
+
+    "$color2" "[0.7 0.7 0.7]"
+
+    "$phong" "1"
+    "$phongalbedotint"  "1"
+    "$phongexponenttexture" "models/LexiVex/FNAFHW/IgnitedFoxy/Shell_RGH"
+    "$phongboost"    "0.1"
+    "$phongalbedoboost"    "500"
+    "$phongfresnelranges"   "[0.3 0.2 1]"
+    "$phongdisablehalflambert"    "1"
+}

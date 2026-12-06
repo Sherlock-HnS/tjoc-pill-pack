@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/LexiVex/FNAFHW/Ignited_Eye"
+    "$bumpmap" "models/LexiVex/FNAFHW/Flat"	
+	"$color2" "[1 0 0]"
+}

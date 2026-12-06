@@ -1,0 +1,755 @@
+{
+ "gma_title": "[Pill Pack] Re-Ignited Memories 2.0",
+ "gma_description": "{\"title\":\"[Pill Pack] Re-Ignited Memories 2.0\",\"type\":\"weapon\",\"tags\":[\"roleplay\",\"fun\",\"scenic\"],\"ignore\":[]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/rm2_init.lua",
+   "size": 2076,
+   "sha256": "cb8b81c13b03de8cf1e63028f5b4485e2d15bdaecd785567cdfceff8fd5aac08"
+  },
+  {
+   "path": "lua/rm2/modules/cl_aim.lua",
+   "size": 4265,
+   "sha256": "779e26ffe1d62d9c2381e86f1b0b9da8e8f8ec461bd69e1ff229b17f1aa8876f"
+  },
+  {
+   "path": "lua/rm2/modules/cl_footik.lua",
+   "size": 14171,
+   "sha256": "b0b421c498494809d8f842261f4945c990eff5888a1049b8fc386175f79b23d8"
+  },
+  {
+   "path": "lua/rm2/modules/cl_lean.lua",
+   "size": 3544,
+   "sha256": "6802823b67d4c9f26f5266a43c67c5d67d6525cb717ce6ae169630821751a12a"
+  },
+  {
+   "path": "lua/rm2/modules/cl_render.lua",
+   "size": 3252,
+   "sha256": "6086f7f7914c1608fcca13365901815337062608fffa570f672d455fbaf471be"
+  },
+  {
+   "path": "lua/rm2/modules/sh_assets.lua",
+   "size": 1401,
+   "sha256": "df4788847c1ac05d950e4157d5a8ec414dd0b3b79c2b06f0c60fa9c4da6768ed"
+  },
+  {
+   "path": "lua/rm2/modules/sh_config.lua",
+   "size": 3870,
+   "sha256": "3c433c4bb987626a9d3e365f2217e91212e14100b0ec9049410c4b25a8e60a01"
+  },
+  {
+   "path": "lua/rm2/modules/sh_eyelights.lua",
+   "size": 4982,
+   "sha256": "4f24bc6776271b7c51b19bb5fc132ade1793b4fbe32de2a5be4e584545f88aa6"
+  },
+  {
+   "path": "lua/rm2/modules/sh_gestures.lua",
+   "size": 3989,
+   "sha256": "67a0cd035062ed5db042b9424b8dcd1697ec7880296f26b29cb86630e27345ad"
+  },
+  {
+   "path": "lua/rm2/modules/sh_jumpscare.lua",
+   "size": 11927,
+   "sha256": "ac023b8dafe5f9129c7704601e3bf3122a11ba9ea68d695efa4656dfe37f59bf"
+  },
+  {
+   "path": "lua/rm2/modules/sh_pill.lua",
+   "size": 4552,
+   "sha256": "c148ee3572d587e4d9f1d6cce7f057015b0eb742616c746140bfb4cf079dcec0"
+  },
+  {
+   "path": "lua/rm2/modules/sh_ping.lua",
+   "size": 6306,
+   "sha256": "aecc69fa4623bf717323e3646fc1492cff187d83cbe924c65862dba0e90eacb6"
+  },
+  {
+   "path": "lua/rm2/modules/sh_profiler.lua",
+   "size": 3897,
+   "sha256": "7967eec820e9b28a7ea6ed0fbe6fa8aa5ece071bfa42e989cff613838dc2e081"
+  },
+  {
+   "path": "lua/rm2/modules/sh_states.lua",
+   "size": 4458,
+   "sha256": "5edc7d8bf402f10114f245eac166c34e169fb0070dd824858d846b0b6df7591f"
+  },
+  {
+   "path": "lua/rm2/modules/sh_xray.lua",
+   "size": 2411,
+   "sha256": "0e97e2806d4670f00dfd85413f03f28fdb926f0405f3e28b9bca733e87da4a4b"
+  },
+  {
+   "path": "lua/rm2/pills/sh_bonnie.lua",
+   "size": 4707,
+   "sha256": "eb3856f4066ef526c8f8e08cfb3b371e36951e50747ebafbc609be3c0fca208f"
+  },
+  {
+   "path": "lua/rm2/pills/sh_foxy.lua",
+   "size": 12414,
+   "sha256": "1db8025a54ab78d456e83303054935beedf82de7a0bef5e84ac1610cf3e2b6b1"
+  },
+  {
+   "path": "materials/icon/rm2_icon.jpg",
+   "size": 304127,
+   "sha256": "d65c333d33cc38b69d79ab771465990210f647e9bc37be3aa880994ed1edfc59"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/extranormal.vtf",
+   "size": 1048784,
+   "sha256": "7df2e71d06bc92dc150037c42d3d0aa11130bb4e1bf2935f3ba1fcd169b8028a"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/extrarough.vtf",
+   "size": 262352,
+   "sha256": "bfcfcd3249ec555c17e959c601750e2256df1e36b1a0ff6d37eeb7f4b9c3977e"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/flat.vtf",
+   "size": 176,
+   "sha256": "42fb1d115e399403de99843f20b09fb249c2e1094f554bd4c146aa58d8358202"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignited_eye.vtf",
+   "size": 262352,
+   "sha256": "3fbc172c0813fbb821dc0b747bb941f6865fb65c75f914f43d40c0f406c46e21"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/endo_bc.vtf",
+   "size": 4194512,
+   "sha256": "22c89545ac544d01de3af26592b0d9bc22fd1e95884f11d975a71c379e7a8606"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/endo_em.vtf",
+   "size": 4194512,
+   "sha256": "12d85f0c549463623ba13da40aad42df64ebeb89dba54a5383b3a6f6c46e9bda"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/endo_nrm.vtf",
+   "size": 4194512,
+   "sha256": "bb3b62f0d0a9bf06a8914adb6a15b528fe51e4e7c1a3a3c3f7536855fe5e9c79"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/endo_rgh.vtf",
+   "size": 4194512,
+   "sha256": "fe74e94a97dd042a82fdb164b6a03a18a05314d01dd3bf1d5c31c68dc92e3166"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/ignited_bonnie_endo.vmt",
+   "size": 805,
+   "sha256": "d5ab53604b5d208b9f15af11192e8ede5cf7c125c6e6d5c8e1fa86f5ae1e9cd9"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/ignited_bonnie_shell.vmt",
+   "size": 496,
+   "sha256": "a13fcdfff092cbfc2acfba8acdc1204e83b1550428abbf20da7c20b25d29b232"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/shell_bc.vtf",
+   "size": 4194512,
+   "sha256": "d3091a39bebba1e90ff370f41f3c9d6994e271822befa798a25823544779792b"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/shell_nrm.vtf",
+   "size": 4194512,
+   "sha256": "16e1033b5811cef3e724c765b6169fc86e268a8ac0e6b16757dc4ef4573e865b"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/shell_rgh.vtf",
+   "size": 4194512,
+   "sha256": "21f4de21e44ab6e0675ad1d99ef8911dceffd5a1cfe73f0451401d53e37e899f"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/wire_bc.vtf",
+   "size": 104,
+   "sha256": "d8d737f99332dd06fddc84e7607253c9458d744bb349594e369bafa4cd5eca00"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/wire_orm.vtf",
+   "size": 4194512,
+   "sha256": "3119caa3a5c1f9c8f4b602cc76ac0c8e3757b00f4d826133a5ce252814bc7c74"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedbonnie/wires.vmt",
+   "size": 481,
+   "sha256": "19b2c47079a8060a476ed7b9d3d490020cf55cfe9f81db39bbf71b0467e3c4bd"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/cloth.vmt",
+   "size": 501,
+   "sha256": "76627b235021d169f53c7919efa26b780f8ca1e7a6f03cf3e7a7b0fdd75ac0fe"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/cloth_bc.vtf",
+   "size": 4194512,
+   "sha256": "4fb5ba8ed34ddcdc07e4f12b4287af15b2b2d58f36ee674191cd831abe4ddbeb"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/cloth_nrm.vtf",
+   "size": 4194512,
+   "sha256": "0999c46a88c309e1df0ad9cae5212d0fca7c0838a6e3690299e9fa56a3028676"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/cloth_rgh.vtf",
+   "size": 4194512,
+   "sha256": "f1c43b05f9c77faf9c569faa601ab2809a6bff8be199cc6b6af528fd121f51cc"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/endo_bc.vtf",
+   "size": 4194512,
+   "sha256": "2232e3458e8e4d4eaa15277544e616aaa4072c0e68c2df186329596e902349d3"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/endo_nrm.vtf",
+   "size": 4194512,
+   "sha256": "71281ea267178a58d8e0889960b315a701d17677b4f96d7033d435ee52e942ba"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/endo_rgh.vtf",
+   "size": 4194512,
+   "sha256": "659bedd0a512861fdeff32be4e97637a25f153cb425a67d2e7a4e16a2987fc9f"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/ignited_eye.vmt",
+   "size": 122,
+   "sha256": "6033d9b4427477e3be6579f447bc68eec071c2c612a31616c5c2c0c48bc8fbb7"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/ignited_eye_dark.vmt",
+   "size": 395,
+   "sha256": "f2b85e74f4c1afaee5bd3306d9f77aca45d02cf38971fe308137f8ca7f757675"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/ignited_eye_red.vmt",
+   "size": 144,
+   "sha256": "40506d5d7af79582780269f721438a49aa8839d0988ff7081268506619162021"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/ignited_foxy_endo.vmt",
+   "size": 485,
+   "sha256": "5c5af207730dd3e9fc6740c5297922b5e6a2b4ce6eb7576027a7ece057d011f7"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/ignited_foxy_shell.vmt",
+   "size": 490,
+   "sha256": "175c2e565caef2edc951441f21cfd00bbac8dee168d16e1d119ab69edc2435a0"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/shell_bc.vtf",
+   "size": 4194512,
+   "sha256": "0c682d8da0be4f50961db738e5ae4284b1eb8662ef2ccd874ab0994dc2d1d433"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/shell_nrm.vtf",
+   "size": 4194512,
+   "sha256": "5f9bfddedd7b0b9ae55685dc8196c73aa4190462a7c4b08d7e393291102af0c5"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/shell_rgh.vtf",
+   "size": 4194512,
+   "sha256": "acf59f24cb709626cc2a72e4812c2acf83710fb2705a2a93c5a063b90dd7fe0f"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/wires.vmt",
+   "size": 471,
+   "sha256": "3c532a60a8a350b59f7871a7981fa6ffa0d45ea8f4397580c0763acba2b96011"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/ignitedfoxy/wires_orm.vtf",
+   "size": 4194512,
+   "sha256": "149f8354231bf8cdf0f3db79a7e8a22e2a3729546c90e05c790cd32733a20df3"
+  },
+  {
+   "path": "materials/models/lexivex/fnafhw/white.vtf",
+   "size": 4304,
+   "sha256": "22a9a94be86293bed454631c41eef3862719abfb75d33b3043f5ed33f00658ac"
+  },
+  {
+   "path": "materials/pills/pill_rm2_bonnie.png",
+   "size": 1083596,
+   "sha256": "87f25f6a77bb02af2dc32397eb884a6e15b834012717a9ebb0ace0fa7b8f3fe7"
+  },
+  {
+   "path": "materials/pills/pill_rm2_foxy.png",
+   "size": 1217497,
+   "sha256": "59bf23f97903eaf54b09a251d27cb00da8b58d747d24c529b71bc01ce84f3ed3"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_bonnie.dx80.vtx",
+   "size": 1466775,
+   "sha256": "2b6e93ee8833f9e668d1141ff2fd8fe3e1997d05bf3aca987d7510b0a141aed2"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_bonnie.dx90.vtx",
+   "size": 1466488,
+   "sha256": "d95a6d2ad15150e855351e0ff23dba28a0b4161009a55eb36b6f8a07eee51fc1"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_bonnie.mdl",
+   "size": 294360,
+   "sha256": "63c1f2730a1d2e2603ef295cb0cd341fc5abf6c29cfedb19aa7e89e054d33562"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_bonnie.vvd",
+   "size": 6941120,
+   "sha256": "dd8f6e93495760839eec046de8d2ca2212d7b62cd5397f29158a423cc8c7397a"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_foxy.dx80.vtx",
+   "size": 1226361,
+   "sha256": "82bf51eaca604e0f46d5994b55a925ef2facc43858dd5a7526ef5e3aedf43f70"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_foxy.dx90.vtx",
+   "size": 1226121,
+   "sha256": "3cb2f4597334b493e5409f52225cfad955aca0d87810e538e4390c2c1f056d21"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_foxy.mdl",
+   "size": 300888,
+   "sha256": "77fcdde83f4a9f83d70a5aa2513a102bfe23962b72a2b20db77067c5055f5cd8"
+  },
+  {
+   "path": "models/lexivex/rm2/ignited_foxy.vvd",
+   "size": 4855040,
+   "sha256": "1389219e2a3baae07eae9f2b44af3903544d3ec5ce5158c7b698f6c919deb47d"
+  },
+  {
+   "path": "particles/tjoc_particles.pcf",
+   "size": 7532,
+   "sha256": "54c6e4bb17c09d993f3a686c9d7d9919d7d6703f83e37248babc24851f218684"
+  },
+  {
+   "path": "sound/lexivex/fallbackscare.wav",
+   "size": 165932,
+   "sha256": "1f3803c963de893baf9f802e23749b61e4d4f8839ae544886a7b2ef78ae0b2a3"
+  },
+  {
+   "path": "sound/lexivex/tjoc/alertsnd.wav",
+   "size": 491494,
+   "sha256": "c7b5b773194a8702d62b2bf4414f6d44c661f9e49c6b6336d2451af641ec4dda"
+  },
+  {
+   "path": "sound/lexivex/tjoc/bonniescaredoor.mp3",
+   "size": 114937,
+   "sha256": "4f2adc166a3a2b3421cbe3418fa9432714d564dd9e794576bb42c7d3826c51f6"
+  },
+  {
+   "path": "sound/lexivex/tjoc/bonniescream.wav",
+   "size": 175356,
+   "sha256": "f941252dec7425b5d2a5778aa0426beab980f5dbac70485e3b74d9a56b95c765"
+  },
+  {
+   "path": "sound/lexivex/tjoc/extra/free wifi.mp3",
+   "size": 93576,
+   "sha256": "705710921710efd58c55d7d4e9dd1699499a1bdee1ec24d324bc8ee81937c97e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/classicstep1.mp3",
+   "size": 23925,
+   "sha256": "0780e5619b3fd761d572f416976bd364b318861774610c2878bc60f1e91630c5"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/classicstep2.mp3",
+   "size": 23928,
+   "sha256": "be5301106e967245220149869af8274b6f65d56073e2e12289fa7891ca7fb2f1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/classicstep3.mp3",
+   "size": 22985,
+   "sha256": "43a99c9d6f7385837e9b8838397e9527a249de61e3234f5c31c423da9bfc7e0a"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/foxyatticstep.wav",
+   "size": 229470,
+   "sha256": "ed3ec25cb04aa016671bc8773dc7b06c8f583fca00664ca0ae9c44d0e196d227"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/foxyatticstepquiet.wav",
+   "size": 229420,
+   "sha256": "3349f39d1bb0e19b8c03a33bf77e36b87f860bc6a9cfcea35dfaf1379f57fd14"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/foxyrun1.wav",
+   "size": 56794,
+   "sha256": "0a0893bdd817eb25687533240473f74eec117ae22cf8a66b93ccfbfdacfdc34e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/foxyrun2.wav",
+   "size": 75694,
+   "sha256": "340879998ed8b929a652f843d58593cd10a85f8524a9262d8ba2e4b53d4ac11d"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/foxyrun3.wav",
+   "size": 56794,
+   "sha256": "223fdb450632adec275246fbabeb24a1346bb47b3ae26c41d04929cc444e7db1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run1.mp3",
+   "size": 81501,
+   "sha256": "e72fbfd29a1bfdc4e9a9457f72ae0986d0a8d5251d0e085ff19daeaabe750996"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run2.mp3",
+   "size": 62693,
+   "sha256": "2120f81bd389a67bf3d303179c9da244eeda79ea25a463ae6c0caed80a3c3d18"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run3.mp3",
+   "size": 62693,
+   "sha256": "61615cda49330933fec0d5832450f567d67d2b6cbc49a730a0729d025c5c966e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run4.mp3",
+   "size": 55378,
+   "sha256": "c58305af2c20f2f3171455bc590a409618d36e613d626135a100336c66de6a56"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run5.mp3",
+   "size": 50154,
+   "sha256": "aa751d245fa8b261fc3b15b59bf9342fb92e6e1c814838761aa9609342ff2fd1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/run6.mp3",
+   "size": 67917,
+   "sha256": "1b296cc37850d7c0add3777b19ab0960dc838a900698e29fed1198d7ee3b40cc"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springrun1.ogg",
+   "size": 9566,
+   "sha256": "a30a398c2f563a7a6ba510f0f9e94a3f830dbf6e5d73a3fa71168e0cb6e7d8fe"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springrun2.ogg",
+   "size": 9614,
+   "sha256": "4e6ba04d045581362ad2bcd4eb51dabfa37673739f6bff13eafd6fa7aab81ada"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springrun3.ogg",
+   "size": 9172,
+   "sha256": "84744488f621c0a9a7e56bdde23c016d08305bb2437f30d148f6e096a640db4e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springstep1.ogg",
+   "size": 16517,
+   "sha256": "9368b7e1a3964cc7fdb3d961e74b5e4431d479537ae964cec39285f29bb8cefe"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springstep2.ogg",
+   "size": 17249,
+   "sha256": "3a9ed35ceca9d30a385361dc946056df7ce76d4e1967fa9a157aa0b876b421ed"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/springstep3.ogg",
+   "size": 19222,
+   "sha256": "3eea2f9401a12e2c79e8febd06fc14c8a630dccfc27246e08fa3df248cbe61a2"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step1.mp3",
+   "size": 76276,
+   "sha256": "c2e9667c8b75c603d39c480cf23f92940fcf974588d60061345eb33b43dacc50"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step2.mp3",
+   "size": 65827,
+   "sha256": "f3ff0b102745b99f999f0e8b8bee179f0c7a52fb427232453bc8d62bc388711b"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step3.mp3",
+   "size": 58513,
+   "sha256": "3330787977b30db24d2f0547463cad43a24d637572812e50ccc086c5f0c7ee29"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step4.mp3",
+   "size": 53288,
+   "sha256": "25b2bbb97a81ce6bbcf0a43391733fbae51c6e70b725c3d8f0ff3828b3159b0c"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step5.mp3",
+   "size": 70007,
+   "sha256": "45fbf818404cafdf33537a504d8f3629d99a52b1cfabe4d1017dfc9cbb5e187d"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/step6.mp3",
+   "size": 80456,
+   "sha256": "5a10a2b53a641265eb27197279096432444ab03e3d0268588d2e6174532473ff"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/tjoc_fox_step1.wav",
+   "size": 352844,
+   "sha256": "e48cd0614b18fb4b2975b9e608c7cdda6c76a7de366950dfaf551457a5c37f4e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/tjoc_fox_step2.wav",
+   "size": 352844,
+   "sha256": "a27e3916721873e0a5f7689bbddaaa74916d4b61380a8232b7815a5c52a28919"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/tjoc_fox_step3.wav",
+   "size": 352844,
+   "sha256": "787ad9a8c6aaf061424360a3da52cc34671b1faf7baf2684da7566f451833707"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/tjoc_fox_step4.wav",
+   "size": 352844,
+   "sha256": "b9898d0c565a96d864994aadc4b7b036918cfdf2455fa65c73e3a2b4ac6248a2"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent1.wav",
+   "size": 62770,
+   "sha256": "32cdab21938a4843cf48384497a074378fa0132339e7568d825d2e818efa2838"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent10.wav",
+   "size": 83386,
+   "sha256": "8ec24eef5be8ab7b53cdfac1f3e7061ce4dd9c1cd38ef4c96f2f11b8deda83d9"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent2.wav",
+   "size": 32810,
+   "sha256": "7c1ecebc8d9d9ef4316b0795e47be0f05a58cda6f7ef85f66f774a462b920cfa"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent3.wav",
+   "size": 45444,
+   "sha256": "23cb5a25d443dbf3e854e0e4d9f30d21520261cada1d6727c41e89ae54771059"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent4.wav",
+   "size": 32088,
+   "sha256": "e7d1b2b8e848c06370d0bed2fcfe3ea03108f35631d0a44537e3825700e75956"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent5.wav",
+   "size": 62770,
+   "sha256": "b91d2a10f86193b0f47b31f10a8fb66d4977e087a42991434256b205bc20502c"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent6.wav",
+   "size": 31402,
+   "sha256": "95785d61112acbe0fc85674e30e46790f04725dd0907c0c2ccc6ee04b1e1b22c"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent7.wav",
+   "size": 52862,
+   "sha256": "306575633145151be006698b72a4cd3740a6eccc5ecfc22f7cad9d33074ceb8e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent8.wav",
+   "size": 43612,
+   "sha256": "51d8bacbf8389e29733c6faa96ff481d321098f54036ffa27020ae618cca04c1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/footsteps/vent/vent9.wav",
+   "size": 39912,
+   "sha256": "39680eca379062f91cfaf7d6e5d765b8cabcc8a075b748b262d968859ac4ddfd"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxycamscream1.wav",
+   "size": 837944,
+   "sha256": "a913f5a9ebf91e3e90908ef67374512bceae4a431685182eed2c77d183e54eca"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxycamscream2.wav",
+   "size": 837944,
+   "sha256": "bb27ba14b8647df104a2ed325e479de147aa61f68296ee6527f251a23415ddea"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxygrowl.mp3",
+   "size": 1018774,
+   "sha256": "37818ce375cb361851309ddf5710f2fa5cb0bba6519b4d851897986cfd37101f"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxysnarl1.ogg",
+   "size": 40391,
+   "sha256": "5e8e79802f733d8a0989d95d479a68b48600a8d472c4a59510628cd5bf619d9e"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxysnarl2.ogg",
+   "size": 26941,
+   "sha256": "8dddf7aa63eadc2146f381c6fa0d282099613603bc092d81575b3f827ce741e1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxystun.wav",
+   "size": 491494,
+   "sha256": "8c7823b70cfc02f272b064c8c40ce2a1441306a536381b2e4b9608cffabf492f"
+  },
+  {
+   "path": "sound/lexivex/tjoc/foxystunnew.wav",
+   "size": 1238232,
+   "sha256": "5cab36eadcbd04faf342a2d69efc7a31ef02ce0a121f8bad3c7556ec0025f599"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddy_flashscream1.wav",
+   "size": 1411244,
+   "sha256": "d8f229aafde56cdb578c51bd941d97dd6a6b32019cf6473903810f696c0551eb"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddy_flashscream2.wav",
+   "size": 1411244,
+   "sha256": "c96e073d8344cbafb3c1bfdab5ff681e1379f52500ef110af5211e313d656cf3"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddy_flashscream3.wav",
+   "size": 1411244,
+   "sha256": "b93151c262fd1111f827dfad7722e3ad541eaee192e0e464bc567fd647c5b14f"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddylaugh1.mp3",
+   "size": 52936,
+   "sha256": "47e125d18a9c78baa35d33767c6c227ce896dfd6d0b38accd037022f946d40f5"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddylaugh2.mp3",
+   "size": 51001,
+   "sha256": "99f0959dea08b5d0e7995707fe677134d3c336f013eca3b5716053a69ceac7da"
+  },
+  {
+   "path": "sound/lexivex/tjoc/freddylaugh3.mp3",
+   "size": 39910,
+   "sha256": "567d5599ef2069289c762dbd37d69a220eea56b7e92ec514f9b525ca404bf0fa"
+  },
+  {
+   "path": "sound/lexivex/tjoc/gflaugh1.mp3",
+   "size": 37423,
+   "sha256": "7c3a2bc608aed6f196c87fcf6cd1c6b1dadad1a14d66de2e481e627370c2d1c0"
+  },
+  {
+   "path": "sound/lexivex/tjoc/gflaugh2.mp3",
+   "size": 35490,
+   "sha256": "d0e95cafa02b94462cfd0a50521a2b8cac7668347d5ccdc59fcf2ea9feb5c51a"
+  },
+  {
+   "path": "sound/lexivex/tjoc/gflaugh3.mp3",
+   "size": 27416,
+   "sha256": "f7bf9f6e30eaef9cc051cfe6b7795d6137e0cae10ea04e619b0f400ebfc72e3d"
+  },
+  {
+   "path": "sound/lexivex/tjoc/glitch.ogg",
+   "size": 31001,
+   "sha256": "4dba4559032360561d110d8c3e1c43724f7df03a00a56774fb04155cdf966c4d"
+  },
+  {
+   "path": "sound/lexivex/tjoc/glitchshort.ogg",
+   "size": 10299,
+   "sha256": "db451105d1d86113891485d53953b7991bd5edefb6d83f7d50cfa4a42f4d3875"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscarebonnie.mp3",
+   "size": 39802,
+   "sha256": "018e5662200cb3ede58e6906009b9964805ba6b44b7ab68bec5abc1bdf874588"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscarechica.wav",
+   "size": 327798,
+   "sha256": "a8c61a488aa664a477737a26ba26143ad6f9cd21016678afdb4a5afd94cf2a83"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscarefoxy.mp3",
+   "size": 94201,
+   "sha256": "f0adf1b4582025cb8e6f771ddb1b2e39d7e6adb108078147979d463e57cf1028"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscarefreddy.mp3",
+   "size": 25701,
+   "sha256": "19fb8a312caa5f4e18975d2696f14affaa72851974ca3ae456369201e44676fb"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscareshadowfreddy.mp3",
+   "size": 39664,
+   "sha256": "2fb4dff0baf4df2fec4fb9fa3d90c459e0771d4e61d71d4fc65eeebdc1001df7"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscareshadowtrap.mp3",
+   "size": 119137,
+   "sha256": "81d0149c02dca1e8f4b7555f233abe7d155b289a0e33ec3e4be3063c7ea773e9"
+  },
+  {
+   "path": "sound/lexivex/tjoc/jumpscarespringtrap.wav",
+   "size": 308794,
+   "sha256": "18710d1a4e62ea92a64b9e290b3f4988cf1b297c33a6543fbae4f343fa5ed6b6"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/attic.wav",
+   "size": 4838630,
+   "sha256": "f92144107acba8d66d01b263c27bbc79cebe8fa5776049631cb10e46b37b1915"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/base.wav",
+   "size": 4838594,
+   "sha256": "58ef66e47f8a43c32ebfafca3dd591a9436c1d06a4d72100ca8974c127b44caf"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/basement.wav",
+   "size": 4838630,
+   "sha256": "c9f2c607e7e592cf398b2be6ddcaed7402401123ddc79449b48d9215332407b9"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/bedroom.wav",
+   "size": 4838630,
+   "sha256": "1fa212a6e5496d3e6aa24889a9c112436054e231a9ff8ebf5820606e8a9bb2d9"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/halloween.wav",
+   "size": 15512370,
+   "sha256": "24d81138fbebad261339362137fe8cecd92cfbd10bac58caaff4e38a3a8ebcf0"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/joy.wav",
+   "size": 4838552,
+   "sha256": "8e28b98ed4199ea8a7df37007783cb4c25cc6ce1cf94750c59e9cf9a44fd50fc"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/livingroom.wav",
+   "size": 4838630,
+   "sha256": "e1ea8a8f309ef8dc537f97f3fe098c789d09c87f52c54f3ff629634d81c79ff6"
+  },
+  {
+   "path": "sound/lexivex/tjoc/music/office.wav",
+   "size": 4838630,
+   "sha256": "27b54082ec0042911690aef28c90baa0b088743416595f3dec09f92468f2f261"
+  },
+  {
+   "path": "sound/lexivex/tjoc/officefoxy_js.wav",
+   "size": 1234844,
+   "sha256": "a5df6763ac2ee33d88d4eb7d8da2a6bf99893d1d13b182b32512f96bd22388f4"
+  },
+  {
+   "path": "sound/lexivex/tjoc/officefoxy_js_generic.wav",
+   "size": 1058444,
+   "sha256": "d00cdec523e20b8de80854f540a7dc1dc953f934e0eda3bd6177135a5cf4586f"
+  },
+  {
+   "path": "sound/lexivex/tjoc/phantfoxyjumpscare.wav",
+   "size": 516308,
+   "sha256": "24572c2c9368f6dee051ca1710b963dd41bcb7a1b965c1c4fd68624476723ac1"
+  },
+  {
+   "path": "sound/lexivex/tjoc/phantfredjumpscare.wav",
+   "size": 230924,
+   "sha256": "4f5233323b84a2ec00164edf02d5cae569319214a023636583ce756aa9a2bb9b"
+  },
+  {
+   "path": "sound/lexivex/tjoc/ping.mp3",
+   "size": 282148,
+   "sha256": "94c4b44872376a23a17e315f722b919d6ad95c3c74d56bb3f7cf690403a1bc6a"
+  },
+  {
+   "path": "sound/lexivex/tjoc/springtrapbreathing.wav",
+   "size": 2573746,
+   "sha256": "205189a41908f962e0c8175299a8dc05db6180ef663dbd2c7fa299c653db2f6a"
+  },
+  {
+   "path": "sound/lexivex/tjoc/uihover.wav",
+   "size": 88244,
+   "sha256": "856dbd93a90d36996b003f95d123cb2ffd71545e8ad699e38135610fdb5650c4"
+  },
+  {
+   "path": "sound/lexivex/tjoc/uiselect.wav",
+   "size": 890032,
+   "sha256": "99ec8f4fe126b217ebc1ebb562f47ff86a914916585573f1c12d062705e44cab"
+  }
+ ],
+ "skipped": []
+}
