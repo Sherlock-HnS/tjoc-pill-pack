@@ -1,0 +1,50 @@
+{
+ "gma_title": "Pill Base Modification",
+ "gma_description": "{\"title\":\"Pill Base Modification\",\"type\":\"entity\",\"tags\":[\"build\"],\"ignore\":[\"ogg\"]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/gentois_functions_pills.lua",
+   "size": 90760,
+   "sha256": "f8d4d122f668535e809265cb06148133e7ac2e59e0cd912054b7e5c073989cab"
+  },
+  {
+   "path": "lua/autorun/gentois_init_pills.lua",
+   "size": 2473,
+   "sha256": "fd32ad9aaf9af89a37be0d0c6a3ba0a5b159da41288a2e07e9cbdf2e701b38bb"
+  },
+  {
+   "path": "lua/autorun/gentois_settings_pills.lua",
+   "size": 2481,
+   "sha256": "60742c1c249561aff26bfc0ddf97aea844bbe6ac3af060e076f50f9d7dd04ad3"
+  },
+  {
+   "path": "lua/entities/prop_ragdoll_gentoi_replacement.lua",
+   "size": 248,
+   "sha256": "00d1454ee32057f943e93174f7d7bd970d3b23c7fe7cfe586ae432ab826403e0"
+  },
+  {
+   "path": "lua/includes/modules/nick_base_halo.lua",
+   "size": 5942,
+   "sha256": "c2588425c2a68e4bc2af6cdea16c0ca8b5c0f6c9d4f844106bb10ad0d81ce4fd"
+  },
+  {
+   "path": "materials/icons/eddygaricon.png",
+   "size": 55763,
+   "sha256": "51c6e6b9b9e904eea970653837e000beda6999bd442b3a49d5912bb92cd4c884"
+  },
+  {
+   "path": "materials/icons/gentoiimage.png",
+   "size": 20535,
+   "sha256": "2d74baa17c8e472656c81e46301cbcbf3e63740f5922d7ea9443fa0f33707af1"
+  },
+  {
+   "path": "materials/icons/nickicon.png",
+   "size": 119402,
+   "sha256": "19bd740f71dc6275e2cc6155c2a06b1caed0c0893a078ec8383239da54ad0a04"
+  }
+ ],
+ "skipped": []
+}
