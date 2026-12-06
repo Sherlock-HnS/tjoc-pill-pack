@@ -1,0 +1,255 @@
+{
+ "gma_title": "[PILL PACK] LCRANDOM STALKER",
+ "gma_description": "{\"title\":\"[PILL PACK] LCRANDOM STALKER\",\"type\":\"npc\",\"tags\":[\"roleplay\",\"fun\",\"cartoon\"],\"ignore\":[]}",
+ "gma_author": "Author Name",
+ "gma_version": 3,
+ "addon_json": null,
+ "files": [
+  {
+   "path": "lua/autorun/include/stalkerpill_unique.lua",
+   "size": 206406,
+   "sha256": "d177e348f6848099c84a2467d827259ec07d3f8291a27ab81fcf8439925161bb"
+  },
+  {
+   "path": "lua/autorun/stalkerpill_unique_loader.lua",
+   "size": 465,
+   "sha256": "5897f711baf3294527987983a30cf450c58d5615a4750d6d0434cea7ca460f80"
+  },
+  {
+   "path": "lua/wos/anim_extension/extensions/stalkerpill_unique.lua",
+   "size": 308,
+   "sha256": "9bc82235ee31f7cdcd5e3cf2190720ed6b455f55a306eaae55a05ddabbc8800a"
+  },
+  {
+   "path": "lua/wos/dynabase/registers/stalkerpill_unique.lua",
+   "size": 481,
+   "sha256": "92136fc6385c8a9599b02848b75507cfaa036f19b880a94a694e9cd3b392cc8a"
+  },
+  {
+   "path": "materials/blast/stalkerpill/grab.png",
+   "size": 78293,
+   "sha256": "97a5113b6cfe692a6dfec0e92c29dcab6e82ce29a7747d4d85e06e9ae0ec4e03"
+  },
+  {
+   "path": "materials/blast/stalkerpill/keycap.png",
+   "size": 18101,
+   "sha256": "9b9549fda349f50e58b9dd95d7627685f6cd45c9fe6b47d4b871fbdb1aeb7f00"
+  },
+  {
+   "path": "materials/blast/stalkerpill/kill.png",
+   "size": 80393,
+   "sha256": "f5ddc1e30af0de49bf95dfa4cb5810843f31ff5e536f5bddd275f4ec013ba670"
+  },
+  {
+   "path": "materials/blast/stalkerpill/mouse1.png",
+   "size": 39926,
+   "sha256": "5df663267b9049ea822dfbae39fc497e186664c626fe67f4cb70d6c7f2243865"
+  },
+  {
+   "path": "materials/blast/stalkerpill/mouse2.png",
+   "size": 39096,
+   "sha256": "af79d8d41c0831402939a0e0e0df33c94e9947313683623215952fe53961e38d"
+  },
+  {
+   "path": "materials/blast/stalkerpill/mute.png",
+   "size": 73854,
+   "sha256": "5253030e005206c9a6a58779c0a6c97e0af67d9ff0f494c817795844a3f35c53"
+  },
+  {
+   "path": "materials/blast/stalkerpill/sense.png",
+   "size": 15278,
+   "sha256": "18d87864edbaa941022081e79777241d18b90eab8a52500c0db186827ed15716"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/arms.vmt",
+   "size": 442,
+   "sha256": "40224e9120734f7e80fbd0d2cd1a2cac1894189f0fae1ed02ea9062a7db82dfc"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/arms_albedo.vtf",
+   "size": 5592624,
+   "sha256": "c5a89f46b7c64ab39d41e56d6f08cbb54bc9938cbe62190444eceb5cd0ddadba"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/arms_bump.vtf",
+   "size": 5592624,
+   "sha256": "f62c48bf2e163173010c1091bab30d3ab9d195716ea57297481cc3ebddcc28af"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/arms_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "b53b6bae63172aec4a451879abc82b8ad8f694d6fff217e5043ad80cac2e0e4b"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/body.vmt",
+   "size": 442,
+   "sha256": "ac7ef155f6858d115b7b283d7294dd2889814430a0dfc1d51f3ef20f8bc9d567"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/body_albedo.vtf",
+   "size": 5592624,
+   "sha256": "dc359de4073e2b4d7bbefbe9eb2eeb621e82ff643b5b8d42e362c5dbba3d223e"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/body_bump.vtf",
+   "size": 5592624,
+   "sha256": "69970a54ec66d202ff68f761fddc9151407d00f505c47c918be9e3f164616087"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/body_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "3408fbb430cdf09ee6c46360418e2c7f191b949ee585c41a4e88dd93fa3171c7"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/eyesmouth.vmt",
+   "size": 80,
+   "sha256": "33582abb5429df126b3bce519320a2a656cbe30f1dd5226d65dfa8a32dd4bff3"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/eyesmouth_albedo.vtf",
+   "size": 5592624,
+   "sha256": "582adb6b9c8d102afbc9383e3a168adf096817662445bedeb1a63f4e6f6744ca"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/face.vmt",
+   "size": 442,
+   "sha256": "959a5f90cae6f6e424b3ef1d546a7bcfb69c246e97a84f1706cb08295f9f8fbb"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/face_albedo.vtf",
+   "size": 5592624,
+   "sha256": "ae2419f6c3b8fd0d84a126ec9314a8751420eb9fd397d64bf3428d035bdfd3ec"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/face_bump.vtf",
+   "size": 5592624,
+   "sha256": "7a8bf0101c3bfedbeca8774965cd7887457d943832d3430cb88f923c95e24eb4"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/face_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "0bcd4f8640f2c09965d70b514463685d9b0834cc83c75d82dfc2f1ee7cf67398"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/head.vmt",
+   "size": 442,
+   "sha256": "21815f93766f9ee5051dfc7533486d26a4be91f3d1282baa4464410ed2bdd50d"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/head_albedo.vtf",
+   "size": 5592624,
+   "sha256": "1359ea493d8a32abfd0727bf999fdb815c0fe719cb73f14aa1562da40b3006b3"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/head_bump.vtf",
+   "size": 5592624,
+   "sha256": "fb710f5d084b4c75efc44e526a8ea47f7b7748cd190f747c402aae6be46839a0"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/head_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "92c95656cebbe635f646d03439b3b8a4e11960fc13d6d61401b276ec501dd1e8"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/legs.vmt",
+   "size": 442,
+   "sha256": "7ca91a5e8bf81187560a553b924acb1d875889a7a4d28196f537e617a86423a4"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/legs_albedo.vtf",
+   "size": 5592624,
+   "sha256": "0fdca2dca426ebf2cd0e066275d4e47bdd56a6bd2c3a3b670c3feb44b2ff5327"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/legs_bump.vtf",
+   "size": 5592624,
+   "sha256": "84f110b63187bca757bfe47c4926a6fc82bb84a564f74b1fa8841da5781dd9dc"
+  },
+  {
+   "path": "materials/models/blast/stalkerreal/legs_phongexp.vtf",
+   "size": 4194524,
+   "sha256": "422a6e71ed2746be00672981e1bcb8d56cbde6cbd27c4a78ea16d6d543e21e99"
+  },
+  {
+   "path": "materials/models/stalkerpill_gag/blindfolds.vmt",
+   "size": 160,
+   "sha256": "27a6456af344e7efa88c5504c977360c1c94037186451149de666b78014a18f1"
+  },
+  {
+   "path": "materials/models/stalkerpill_gag/blindfolds.vtf",
+   "size": 1398336,
+   "sha256": "8fe3da7f373231d6437e9f493c213b5738b4eb9884f1dbeec4407b5132bfcc47"
+  },
+  {
+   "path": "materials/pills/pill_blast_stalkerpill.png",
+   "size": 996968,
+   "sha256": "10e026dd3a1665bd1149bb1a5897af17e82c1f90cb6200aa7aa0a6cb1b0512c4"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.dx80.vtx",
+   "size": 12078,
+   "sha256": "439ab20ce7bb6fddab3585ff18a517fa9c6847ddd828656f5fe8467b0a7ac1b1"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.dx90.vtx",
+   "size": 12078,
+   "sha256": "696317a29c6a041624ccefae64bb2bd15ea2936f22e1c2f0764cd41f1a42f183"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.mdl",
+   "size": 1818,
+   "sha256": "c3aada0dabef240c238e65dd075d0cbc2fef3cb2e7e80817fecb80ac4132152a"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.phy",
+   "size": 1953,
+   "sha256": "c41900eaed4ded365080bab820d0ea5295787c4e2447208a1c8807d6e6fb9ea1"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.sw.vtx",
+   "size": 12070,
+   "sha256": "f2c8505d9bf557fad4fc1477423891fc56597a61226246605bb024ba2b08e211"
+  },
+  {
+   "path": "models/blast/stalkerpill/mouth_gag.vvd",
+   "size": 40064,
+   "sha256": "80c325df073931de592aad5d4faac9edca3a5f9e797f31af3d9a10e1bd25c551"
+  },
+  {
+   "path": "models/blast/stalkerreal.dx80.vtx",
+   "size": 358416,
+   "sha256": "a2908e3de21a4652ad9e1c8da7f1fbf818166a9a014b58cb683f64b26429160c"
+  },
+  {
+   "path": "models/blast/stalkerreal.dx90.vtx",
+   "size": 356206,
+   "sha256": "02397fe1c715bf72cce9f83266fdf98750b3a81930873ae643c16afcdbae590a"
+  },
+  {
+   "path": "models/blast/stalkerreal.mdl",
+   "size": 320844,
+   "sha256": "f0ea6be17404f1283e94da2158a765702bf9d833510037ec4cd1021c8337d5e4"
+  },
+  {
+   "path": "models/blast/stalkerreal.vvd",
+   "size": 1133632,
+   "sha256": "497ee93a68ced3defaf0cf6480ac0398adebbe50487427dfd64761ae01f051fb"
+  },
+  {
+   "path": "models/player/wiltos/anim_extension_stalkerpill_unique.mdl",
+   "size": 49856,
+   "sha256": "e1d7c832476ca99dba36c873f68972bd33c6ec39ec07e6298ec9ef5da311c4f7"
+  },
+  {
+   "path": "sound/blast/stalkerpill/breathing.wav",
+   "size": 2260244,
+   "sha256": "dc09973a7377ecb21d8ed01a6a2674acb0cc43e1778936b9aa0ab9b0a238858b"
+  },
+  {
+   "path": "sound/blast/stalkerpill/kill.wav",
+   "size": 377880,
+   "sha256": "dfc47d2d45153f9a7c622a39f747ce6f7cbf2db6eb3d56af0fe2c395910e2edd"
+  }
+ ],
+ "skipped": []
+}
