@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Streaming replacement for `gmad create` (same GMA v3 layout as Facepunch/gmad).
+
+The official gmad is a 32-bit binary that builds the whole archive in one
+buffer and fails above ~512 MB ("Failed to allocate buffer"). This writes the
+archive to disk file by file. Only `create -folder F -out O [-quiet]` exists.
+"""
+import fnmatch, json, os, struct, sys, time, zlib
+
+def fail(msg):
+    print('gmad-stream: ' + msg, file=sys.stderr)
+    sys.exit(1)
+
+def main(argv):
+    if not argv or argv[0] != 'create':
+        fail('only "create" is supported')
+    opts, i = {}, 1
+    while i < len(argv):
+        if argv[i] in ('-folder', '-out'):
+            opts[argv[i]] = argv[i + 1]; i += 2
+        else:
+            i += 1
+    folder = opts.get('-folder') or fail('-folder is required')
+    out = opts.get('-out') or fail('-out is required')
+    folder = folder.rstrip('/') + '/'
+    with open(folder + 'addon.json', encoding='utf-8-sig') as f:
+        info = json.load(f)
+    title = info.get('title') or fail('addon.json has no title')
+    ignores = info.get('ignore') or []
+    desc = json.dumps({'description': info.get('description', ''),
+                       'type': info.get('type', ''),
+                       'tags': info.get('tags', [])}, indent=1)
+
+    files = []
+    for d, _, fs in os.walk(folder):
+        for name in fs:
+            rel = os.path.relpath(os.path.join(d, name), folder).replace(os.sep, '/')
+            low = rel.lower()
+            if rel == 'addon.json' or low.endswith(('thumbs.db', 'desktop.ini')) or low.startswith('.git'):
+                continue
+            if name == '.DS_Store' or any(fnmatch.fnmatchcase(rel, pat) for pat in ignores):
+                continue
+            files.append(rel)
+    files.sort()
+    if not files:
+        fail('no files found')
+
+    def crc_of(path):
+        c = 0
+        with open(path, 'rb') as fh:
+            while True:
+                b = fh.read(1 << 20)
+                if not b: break
+                c = zlib.crc32(b, c)
+        return c & 0xffffffff
+
+    def s(text): return text.encode('utf-8') + b'\0'
+    head = bytearray(b'GMAD\x03')
+    head += struct.pack('<QQ', 0, int(time.time()))
+    head += b'\0' + s(title) + s(desc) + s('Author Name') + struct.pack('<i', 1)
+    for n, rel in enumerate(files, 1):
+        p = folder + rel
+        size = os.path.getsize(p)
+        if size <= 0: fail('empty file: ' + rel)
+        if len(rel.encode()) > 180: fail('path too long: ' + rel)
+        head += struct.pack('<I', n) + s(rel.lower()) + struct.pack('<qI', size, crc_of(p))
+    head += struct.pack('<I', 0)
+
+    total = zlib.crc32(bytes(head)) & 0xffffffff
+    with open(out, 'wb') as o:
+        o.write(head)
+        for rel in files:
+            with open(folder + rel, 'rb') as fh:
+                while True:
+                    b = fh.read(1 << 20)
+                    if not b: break
+                    o.write(b); total = zlib.crc32(b, total)
+        o.write(struct.pack('<I', total & 0xffffffff))
+    print('gmad-stream: %d files, %d bytes -> %s' % (len(files), os.path.getsize(out), out))
+
+main(sys.argv[1:])

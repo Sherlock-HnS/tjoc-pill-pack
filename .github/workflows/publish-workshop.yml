@@ -3,7 +3,7 @@ name: Publish to Steam Workshop
 on:
   push:
     branches: [main]
-    paths: ['addon/**', 'workshop-preview.jpg', 'workshop.json', '.github/workflows/publish-workshop.yml']
+    paths: ['addon/**', 'workshop-preview.jpg', 'workshop.json', '.github/workflows/publish-workshop.yml', '.github/actions/**']
   pull_request:
     paths: ['addon/**', 'workshop.json', '.github/workflows/publish-workshop.yml']
   workflow_dispatch:
@@ -59,7 +59,7 @@ jobs:
                   write_output(f, key, meta[key])
           PY
       - name: Build and validate GMA without Steam credentials
-        uses: linventif/gmod-workshop-cicd@923dae0a327040b2f01cf6876cbecbbb97462bdf
+        uses: ./.github/actions/workshop-large
         with:
           steam_user: ''
           steam_pass: ''
@@ -124,7 +124,7 @@ jobs:
           PY
       - name: Publish complete addon
         id: publish
-        uses: linventif/gmod-workshop-cicd@923dae0a327040b2f01cf6876cbecbbb97462bdf
+        uses: ./.github/actions/workshop-large
         with:
           steam_user: ${{ secrets.STEAM_USER }}
           steam_pass: ${{ secrets.STEAM_PASS }}
