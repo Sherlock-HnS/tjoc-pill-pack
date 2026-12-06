@@ -48,7 +48,7 @@ function Ping.Attack(overrides)
 	return {
 		mode = "trigger",
 		func = function(ply, ent)
-			Ping.Perform(ply, ent, options)
+			return Ping.Perform(ply, ent, options)
 		end,
 	}
 end
@@ -66,6 +66,11 @@ if SERVER then
 			if not target:Alive() then return false end
 			if options.ignorePillUsers and IsValid(target.pk_pill_ent) then return false end
 		elseif not (options.includeNPCs and target:IsNPC() and target:Health() > 0) then
+			return false
+		end
+
+		-- Sherlock HnS: so marca quem o killer poderia atacar (nada de espectadores/bystanders)
+		if SherlockHNS and SherlockHNS.CanTarget and target:IsPlayer() and not SherlockHNS.CanTarget(target, ply) then
 			return false
 		end
 
@@ -107,6 +112,10 @@ if SERVER then
 		-- Stored on the player, not the costume, so swapping forms cannot reset it.
 		ply.RM2PingReadyAt = now + (options.cooldown or cooldownConVar:GetFloat())
 		ply:SetNW2Float("RM2.PingReadyAt", ply.RM2PingReadyAt)
+		-- Sherlock HnS: o cooldown tambem aparece na HUD de habilidades
+		if pk_pills.setHNSCooldown then
+			pk_pills.setHNSCooldown(ent, "ping", options.cooldown or cooldownConVar:GetFloat())
+		end
 
 		ent:PillSound(options.sound)
 

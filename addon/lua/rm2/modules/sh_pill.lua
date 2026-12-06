@@ -105,7 +105,9 @@ function Pill.Register(id, def)
 		form.printName = nil
 	end
 
-	pk_pills.register(id, form)
+	-- Sherlock HnS: def.hnsConfigure(form) roda quando o gamemode esta carregado (ver pk_pills.register)
+	-- e converte teclas/recargas para a Abilities API e marca a pill como migrada para a Kill API.
+	pk_pills.register(id, form, def.hnsConfigure)
 	form.printName = printName
 	return form
 end

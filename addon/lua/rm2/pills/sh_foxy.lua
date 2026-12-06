@@ -129,6 +129,12 @@ if SERVER then
 		return form ~= nil and form.name == "Pill_RM2_Foxy"
 	end
 
+	-- Sherlock HnS: Foxy fica sempre ativo (olhos acesos, estado "chase"), pode atacar a qualquer
+	-- momento e nao espera mais o stalk/chase, a lanterna nem a recuperacao. Sandbox segue o original.
+	function Foxy.AlwaysActive()
+		return SherlockHNS ~= nil
+	end
+
 	function Foxy.Recovering(ply)
 		return CurTime() < (ply.RM2FoxyRecoverAt or 0)
 	end
@@ -254,6 +260,11 @@ if SERVER then
 
 		local state = RM2.States.Get(ply)
 
+		if Foxy.AlwaysActive() then
+			if state ~= CHASE then RM2.States.Set(ply, CHASE) end
+			return
+		end
+
 		if state == STALK then
 			if Foxy.IsFlashed(ply, costume) then
 				Foxy.Enrage(ply)
@@ -289,7 +300,7 @@ if SERVER then
 	-- A successful jumpscare ends the chase, once the animation has played out. YAAAAY
 	hook.Remove("RM2_JumpscareKilled", "RM2.Foxy.ReturnOnKill")
 	hook.Add("RM2_JumpscareFinished", "RM2.Foxy.ReturnOnKill", function(ply, ent, victim, killed)
-		if killed and Foxy.IsFoxy(ply) then
+		if killed and Foxy.IsFoxy(ply) and not Foxy.AlwaysActive() then
 			Foxy.ReturnToStalk(ply, "fail")
 		end
 	end)
@@ -426,8 +437,9 @@ RM2.Pill.Register("Pill_RM2_Foxy", {
 	attack = {
 		mode = "trigger",
 		func = function(ply, ent)
-			if RM2.States.Get(ply) ~= STALK then
-				Jumpscare.func(ply, ent)
+			-- Sherlock HnS: sempre ativo, o ataque nao depende mais do estado
+			if (Foxy.AlwaysActive and Foxy.AlwaysActive()) or RM2.States.Get(ply) ~= STALK then
+				return Jumpscare.func(ply, ent)
 			end
 		end,
 	},
@@ -455,5 +467,16 @@ RM2.Pill.Register("Pill_RM2_Foxy", {
 
 	jump = function(ply, ent)
 		ent:PillSound("jump")
+	end,
+
+	-- Sherlock HnS: teclas, recargas e HUD pela Abilities API; mortes pela Kill API.
+	-- Os ramos de dano legado do codigo valem so para Sandbox/NPCs (sem SherlockHNS).
+	-- Sem o Reload: Foxy nao alterna mais entre stalk e chase.
+	hnsConfigure = function(form)
+		form.hnsKillAPI = true
+		form.hnsAbilities = {
+			{ id = "scare", name = "Ataque", key = IN_ATTACK, order = 1, OnUse = form.attack.func },
+		}
+		form.attack, form.reload = nil, nil
 	end,
 })

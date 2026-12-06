@@ -94,9 +94,10 @@ RM2.Pill.Register("Pill_RM2_Bonnie", {
 			scare_alt = "Scare Alt",
 			scaremiss = "Scare Miss",
 
-			imprCharge_start = "Frenzy Start",
-			imprCharge_loop = "Frenzy Sprint",
-			imprCharge_hit = "Scare Miss",
+			-- Sherlock HnS: a investida e a nativa do pill pack (charge), que usa FindVictim + Kill API
+			charge_start = "Frenzy Start",
+			charge_loop = "Frenzy Sprint",
+			charge_hit = "Scare Miss",
 		},
 	},
 
@@ -109,7 +110,7 @@ RM2.Pill.Register("Pill_RM2_Bonnie", {
 		roar = pk_pills.helpers.makeList("LexiVex/TJOC/Freddy_FlashScream#.wav", 3),
 	},
 
-	imprCharge = {
+	charge = {
 		vel = 420,
 		dmg = 1e9,
 		delay = 1.2,
@@ -162,7 +163,9 @@ RM2.Pill.Register("Pill_RM2_Bonnie", {
 
 		ent.FrenzyActive = true
 		ent:PillSound("roar")
-		ent:PillImprChargeAttack()
+		-- Sherlock HnS: o cooldown tambem aparece na HUD de habilidades
+		if pk_pills.setHNSCooldown then pk_pills.setHNSCooldown(ent, "frenzy", frenzyCooldown:GetFloat()) end
+		ent:PillChargeAttack()
 	end,
 
 	flashlight = function(ply, ent)
@@ -171,5 +174,17 @@ RM2.Pill.Register("Pill_RM2_Bonnie", {
 
 	jump = function(ply, ent)
 		ent:PillSound("jump")
+	end,
+
+	-- Sherlock HnS: teclas, recargas e HUD pela Abilities API; mortes pela Kill API (jumpscare e Frenzy).
+	-- Os ramos de dano legado do codigo valem so para Sandbox/NPCs (sem SherlockHNS).
+	hnsConfigure = function(form)
+		form.hnsKillAPI = true
+		form.hnsAbilities = {
+			{ id = "punch", name = "Soco", key = IN_ATTACK, order = 1, OnUse = form.attack.func },
+			{ id = "ping", name = "Ping", key = IN_ATTACK2, order = 2, OnUse = form.attack2.func },
+			{ id = "frenzy", name = "Frenzy", key = IN_RELOAD, order = 3, OnUse = form.reload },
+		}
+		form.attack, form.attack2, form.reload = nil, nil, nil
 	end,
 })

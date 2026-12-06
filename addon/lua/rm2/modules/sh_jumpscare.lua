@@ -65,7 +65,7 @@ function Jumpscare.Attack(overrides)
 	return {
 		mode = "trigger",
 		func = function(ply, ent)
-			Jumpscare.Perform(ply, ent, options)
+			return Jumpscare.Perform(ply, ent, options)
 		end,
 	}
 end
@@ -89,6 +89,24 @@ if SERVER then
 
 	function Jumpscare.FindTarget(ply, ent, options)
 		local origin = ent:WorldSpaceCenter()
+
+		-- Sherlock HnS: o alvo precisa passar por CanTarget (rodada live, times, bystander, force field,
+		-- kill pendente). Sem o gamemode (Sandbox) vale a busca original, inclusive NPCs.
+		if SherlockHNS and SherlockHNS.FindVictim then
+			return SherlockHNS.FindVictim(ply, ply:GetPos(), options.range, {
+				filter = function(target)
+					if target.RM2JumpscaredBy then return false end
+					if hook.Run("RM2_JumpscareShouldTarget", ply, ent, target) == false then return false end
+					local trace = util.TraceLine({
+						start = origin,
+						endpos = target:WorldSpaceCenter(),
+						mask = MASK_SOLID_BRUSHONLY,
+					})
+					return not trace.Hit
+				end,
+			})
+		end
+
 		local closest, closestDistSqr
 
 		for _, target in ipairs(ents.FindInSphere(ply:GetPos(), options.range)) do
@@ -229,6 +247,23 @@ if SERVER then
 	end
 
 	local function KillVictim(ply, ent, victim, options, launchDir)
+		-- Sherlock HnS: a morte passa pela Kill API (revalida rodada/times/force field e avisa
+		-- cooldown, kill feed e estatisticas). O ramo abaixo vale so para Sandbox e NPCs.
+		if SherlockHNS and victim:IsPlayer() then
+			if options.ragdollFallback then
+				EnsureRagdoll(victim, ply)
+			end
+
+			local killed = SherlockHNS.Kill(victim, ply, { reason = "jumpscare", inflictor = ent })
+			if killed then
+				if Jumpscare.WantsDeathMessage(ply) then
+					BroadcastDeathMessage(victim, options)
+				end
+				hook.Run("RM2_JumpscareKilled", ply, ent, victim)
+			end
+			return killed
+		end
+
 		-- Damage must carry a force: some NPCs (Father Grigori) survive
 		-- zero-force damage. Death ragdolls also inherit this force.
 		local force = launchDir * DEFAULT_FORCE
@@ -260,6 +295,7 @@ if SERVER then
 		end
 
 		hook.Run("RM2_JumpscareKilled", ply, ent, victim)
+		return true
 	end
 
 	function Jumpscare.WantsDeathMessage(ply)
@@ -321,8 +357,7 @@ if SERVER then
 
 			-- Only finish the kill if the attacker is still in the same pill.
 			if IsValid(ent) and IsValid(ply) and ply.pk_pill_ent == ent and IsValid(victim) then
-				KillVictim(ply, ent, victim, options, launchDir)
-				killed = true
+				killed = KillVictim(ply, ent, victim, options, launchDir) ~= false
 			end
 			Step()
 		end)

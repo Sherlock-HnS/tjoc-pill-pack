@@ -40,7 +40,14 @@ local function GetSpeed(form, state)
 	return state.moveSpeed or form.moveSpeed or {}
 end
 
-local function ApplySpeed(ply, speed)
+local function ApplySpeed(ply, speed, costume)
+	-- Sherlock HnS: a velocidade do estado entra como base do pill pack (pillMoveSpeed), que aplica os
+	-- overrides de velocidade do servidor e a compatibilizacao (pk_pills.getMoveSpeed).
+	if IsValid(costume) and costume.ApplyMoveSpeed and pk_pills.speedNormSupport then
+		pk_pills.setCostumeMoveSpeed(costume, speed.walk or 200, speed.run or speed.walk or 200, speed.ducked)
+		return
+	end
+
 	local walk = speed.walk or 200
 	ply:SetWalkSpeed(walk)
 	ply:SetRunSpeed(speed.run or walk)
@@ -92,7 +99,7 @@ local function Apply(ply, costume, puppet, form, name, options)
 		end
 	end
 
-	ApplySpeed(ply, GetSpeed(form, state))
+	ApplySpeed(ply, GetSpeed(form, state), costume)
 
 	options = options or {}
 	if RM2.Pill.HasAnim(costume, options.anim) then
@@ -132,7 +139,14 @@ hook.Add("Think", "RM2.States.Speed", function()
 		local walk = speed.walk or 200
 		local run = speed.run or walk
 
-		if math.abs(ply:GetWalkSpeed() - walk) > 0.01 or math.abs(ply:GetRunSpeed() - run) > 0.01 then
+		if costume.ApplyMoveSpeed and pk_pills.speedNormSupport then
+			-- Sherlock HnS: o esperado e o que o pill pack resolve (estado + overrides + compatibilizacao)
+			local sp = pk_pills.getMoveSpeed(costume.formTable, ply)
+			if math.abs(ply:GetWalkSpeed() - sp.walk) > 0.01 or math.abs(ply:GetRunSpeed() - sp.run) > 0.01 then
+				ApplySpeed(ply, speed, costume)
+				costume:ApplyMoveSpeed()
+			end
+		elseif math.abs(ply:GetWalkSpeed() - walk) > 0.01 or math.abs(ply:GetRunSpeed() - run) > 0.01 then
 			ApplySpeed(ply, speed)
 		end
 	end
