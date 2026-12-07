@@ -34,6 +34,6 @@ Teste com motor simulado: `tests/tjoc_test.lua` (usa o `sv_pillaudit.lua` do gam
 | Branch | Uso |
 | --- | --- |
 | `main` | Pack com as pills originais (estado restaurado); é a única branch que publica no Workshop |
-| `conversao-sherlock-api` | Conversão para a Kill API e a Abilities API do gamemode, já mesclada |
+| `conversao-sherlock-api` | Conversão para a Kill API e a Abilities API do gamemode; os commits já estão no histórico da `main` (que depois voltou às pills originais) |
 | `claude/happy-gates-0tglz8`, `claude/inspect-deps`, `claude/pills-import` | Trabalho anterior de importação e adaptação que **não** entrou na `main`; mantidas só para consulta |
 | `claude/kind-hypatia-hq9bn7` | `.gitignore` e organização; sem mudança de pills |
