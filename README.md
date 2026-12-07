@@ -28,3 +28,12 @@ Secrets `STEAM_USER`, `STEAM_PASS`, `STEAM_SHARED_SECRET`. Primeira vez: rodar o
 `addon/` é a raiz do addon. `source/files.json` registra os arquivos do pack original (caminho, tamanho e SHA-256).
 
 Teste com motor simulado: `tests/tjoc_test.lua` (usa o `sv_pillaudit.lua` do gamemode e o `bindHNSButtons` da base).
+
+## Branches
+
+| Branch | Uso |
+| --- | --- |
+| `main` | Pack com as pills originais (estado restaurado); é a única branch que publica no Workshop |
+| `conversao-sherlock-api` | Conversão para a Kill API e a Abilities API do gamemode, já mesclada |
+| `claude/happy-gates-0tglz8`, `claude/inspect-deps`, `claude/pills-import` | Trabalho anterior de importação e adaptação que **não** entrou na `main`; mantidas só para consulta |
+| `claude/kind-hypatia-hq9bn7` | `.gitignore` e organização; sem mudança de pills |
