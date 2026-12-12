@@ -44,7 +44,7 @@ end
 if CLIENT then
 	-- на клиенте свой экземпляр костюма: оборачиваем, как только у его puppet включили tjocFA
 	hook.Add("Think", "TJOC_ForceAnglesCl", function()
-		for _, cost in ipairs(ents.FindByClass("pill_ent_costume")) do
+		for _, cost in ipairs(pk_pills.getCostumes and pk_pills.getCostumes() or ents.FindByClass("pill_ent_costume")) do
 			if not cost.TJOCFAWrapped then
 				local pup = cost.GetPuppet and cost:GetPuppet()
 				if IsValid(pup) and not pup.SetForceAngles and pup:GetNWBool("tjocFA", false) then FAWrap(cost) end

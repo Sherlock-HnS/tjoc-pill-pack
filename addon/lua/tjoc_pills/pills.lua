@@ -545,7 +545,7 @@ if CLIENT then
 
 	hook.Add("PostDrawTranslucentRenderables", "TJOC_EyeGlow", function(depth, sky)
 		if depth or sky then return end
-		for _, ent in ipairs(ents.FindByClass("pill_ent_costume")) do
+		for _, ent in ipairs(pk_pills.getCostumes and pk_pills.getCostumes() or ents.FindByClass("pill_ent_costume")) do
 			-- GetCloakHidden может не быть (старый pill_ent_costume у клиента/сервера) - как в tfl_pill_fx.lua
 			if ent.GetPillForm and EYE_GLOW[ent:GetPillForm()] and not (ent.GetCloakHidden and ent:GetCloakHidden()) then
 				local puppet = ent:GetPuppet()
@@ -653,7 +653,7 @@ if CLIENT then
 
 	hook.Add("Think", "TJOC_FingerCurl", function()
 		local now, dt = CurTime(), FrameTime()
-		for _, ent in ipairs(ents.FindByClass("pill_ent_costume")) do
+		for _, ent in ipairs(pk_pills.getCostumes and pk_pills.getCostumes() or ents.FindByClass("pill_ent_costume")) do
 			local puppet = ent.GetPuppet and ent:GetPuppet()
 			if IsValid(puppet) and ent.GetPillForm then
 				if puppet.tjdCurlMdl and puppet.tjdCurlMdl ~= puppet:GetModel() then
