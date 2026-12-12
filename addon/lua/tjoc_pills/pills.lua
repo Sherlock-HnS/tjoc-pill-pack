@@ -1034,6 +1034,7 @@ local STEP_FOXY = { walk="TJOC.Step.Foxy", run="TJOC.Run.Foxy" }
 -- тяжёлые (Freddy, Chica, Inner): долгий разгон, огромная выносливость; Bonnie и Foxy: разгон почти сразу, бег быстрее
 RegisterDemo({
 	name="TJOC_IgnitedFreddy", printName="Ignited Freddy", model="tjd_freddy", swep="tjoc_hands_freddy", ramp=true, rampTime=6,
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	gait={ Walk=108.6, Run=232.8, Run2=292.1, CrouchWalk=25.3 }, 
 	step=STEP_HEAVY,
 	sounds={
@@ -1162,6 +1163,7 @@ RegisterDemo({
 -- Модель models/fnafxrework/tj_springtrap.mdl (+ vm) - из compile_b26_ignst.bat
 pk_pills.register("TJOC_IgnitedSpringtrap",{
 	printName="Ignited Springtrap",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	model="models/fnafxrework/tj_springtrap.mdl",
 	modelScale="1",
 	loadout={"tjoc_hands_springtrap"},
@@ -1226,6 +1228,7 @@ pk_pills.register("TJOC_IgnitedSpringtrap",{
 -- (анимации процедурные: tools/_b30_creation_build.py). Шаги - события модели (tx.tjoc.foot1/foot2/vent), без способностей.
 pk_pills.register("TJOC_ReignitedCreation",{
 	printName="Reignited Creation",
+	hnsHitbox = {}, -- Hitbox API: caixa = hull da pill (tiros redirecionados)
 	model="models/fnafxrework/tj_creation.mdl",
 	modelScale="1.05",
 	loadout={"tjoc_hands_creation"},
